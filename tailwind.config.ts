@@ -57,6 +57,24 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        status: {
+          online: "hsl(var(--status-online))",
+          offline: "hsl(var(--status-offline))",
+          idle: "hsl(var(--status-idle))",
+        },
+        severity: {
+          critical: "hsl(var(--severity-critical))",
+          high: "hsl(var(--severity-high))",
+          medium: "hsl(var(--severity-medium))",
+          low: "hsl(var(--severity-low))",
+        },
+        category: {
+          productive: "hsl(var(--category-productive))",
+          unproductive: "hsl(var(--category-unproductive))",
+          neutral: "hsl(var(--category-neutral))",
+          communication: "hsl(var(--category-communication))",
+          system: "hsl(var(--category-system))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",

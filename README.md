@@ -1,73 +1,176 @@
-# Welcome to your Lovable project
+# Office-Monitor - Панель управления
 
-## Project info
+Веб-интерфейс администратора для системы мониторинга активности сотрудников Office-Monitor.
 
-**URL**: https://lovable.dev/projects/df9fd3f8-3dd1-4171-8a29-a69a87a26bba
+## 🚀 Технологии
 
-## How can I edit this code?
+- **React 18** с TypeScript (strict mode)
+- **Vite** - быстрая сборка и разработка
+- **shadcn/ui** - современные UI компоненты
+- **Tailwind CSS** - утилитарный CSS фреймворк
+- **TanStack Query** - управление серверным состоянием
+- **TanStack Table** - мощные таблицы данных
+- **Recharts** - графики и визуализация
+- **React Hook Form** + **Zod** - формы и валидация
+- **Axios** - HTTP клиент
+- **React Router v6** - маршрутизация
 
-There are several ways of editing your application.
+## 📋 Возможности
 
-**Use Lovable**
+### ✅ Реализовано (Phase 1)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/df9fd3f8-3dd1-4171-8a29-a69a87a26bba) and start prompting.
+- **Панель управления**
+  - Статистические карточки (сотрудники, алерты, продуктивность, события)
+  - Виджет активных агентов с автообновлением
+  - Виджет последних алертов
+  - График продуктивности за 7 дней
 
-Changes made via Lovable will be committed automatically to this repo.
+- **Управление агентами**
+  - Список всех агентов с фильтрацией по статусу
+  - Конфигурация мониторинга (интервалы скриншотов, включение модулей)
+  - Удаление агентов
+  - Автообновление каждые 30 секунд
 
-**Use your preferred IDE**
+- **Управление сотрудниками**
+  - CRUD операции (создание, редактирование, удаление)
+  - Отслеживание согласия на мониторинг
+  - Фильтрация и поиск
+  - Быстрый переход к отчетам
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- **Алерты**
+  - Список всех алертов с фильтрацией
+  - Цветовая кодировка по серьезности
+  - Счетчик неразрешенных алертов
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- **Система дизайна**
+  - Профессиональная цветовая палитра
+  - Адаптивный дизайн
+  - Темная боковая панель с навигацией
+  - Semantic tokens для всех цветов
 
-Follow these steps:
+### 🔄 В разработке (Phase 2-3)
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+- Детальные отчеты по активности
+- Просмотр скриншотов
+- Форматированный просмотр клавиатурных событий
+- USB события и связанные файловые операции
+- DLP алерты с визуальным выделением
+- Экспорт в PDF/Excel
+- Настройки системы
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## 🛠️ Установка и запуск
 
-# Step 3: Install the necessary dependencies.
-npm i
+```bash
+# Клонирование репозитория
+git clone <repository-url>
+cd frontend
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Установка зависимостей
+npm install
+
+# Создание .env файла (скопируйте из .env.example)
+cp .env.example .env
+
+# Запуск в режиме разработки
 npm run dev
+
+# Сборка для production
+npm run build
+
+# Предпросмотр production сборки
+npm run preview
 ```
 
-**Edit a file directly in GitHub**
+## ⚙️ Конфигурация
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Создайте файл `.env` на основе `.env.example`:
 
-**Use GitHub Codespaces**
+```env
+# Backend API URL
+VITE_API_URL=http://localhost:8080
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+# Feature flags
+VITE_ENABLE_SCREENSHOTS=true
+VITE_ENABLE_KEYLOGGER=true
+VITE_ENABLE_DLP=true
 
-## What technologies are used for this project?
+# Auto-refresh intervals (milliseconds)
+VITE_AGENTS_REFRESH_INTERVAL=30000
+VITE_DASHBOARD_REFRESH_INTERVAL=60000
 
-This project is built with:
+# API Security
+VITE_API_KEY=your-api-key-here
+```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## 📁 Структура проекта
 
-## How can I deploy this project?
+```
+src/
+├── components/          # React компоненты
+│   ├── layout/         # Компоненты макета (Sidebar, Header)
+│   ├── dashboard/      # Виджеты дашборда
+│   ├── agents/         # Компоненты агентов
+│   ├── employees/      # Компоненты сотрудников
+│   └── ui/             # shadcn/ui компоненты
+├── pages/              # Страницы приложения
+├── hooks/              # Custom React hooks
+├── services/           # API сервисы
+├── types/              # TypeScript типы
+├── utils/              # Утилиты и константы
+└── App.tsx             # Главный компонент
+```
 
-Simply open [Lovable](https://lovable.dev/projects/df9fd3f8-3dd1-4171-8a29-a69a87a26bba) and click on Share -> Publish.
+## 🎨 Дизайн-система
 
-## Can I connect a custom domain to my Lovable project?
+Все цвета определены через CSS переменные в `src/index.css`:
 
-Yes, you can!
+- **Статусы**: online (зеленый), offline (красный), idle (желтый)
+- **Серьезность**: critical, high, medium, low
+- **Категории**: productive, unproductive, neutral, communication, system
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## 🔒 Безопасность
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- API ключ передается в заголовке `X-API-Key`
+- Санитизация клавиатурных событий через DOMPurify
+- Валидация всех форм через Zod
+- Защита от XSS атак
+
+## 📡 API интеграция
+
+Базовый URL API: `http://localhost:8080/api`
+
+Все запросы автоматически включают:
+- Заголовок `X-API-Key` для аутентификации
+- Обработку ошибок
+- Таймаут 30 секунд
+
+## 🚢 Деплой
+
+```bash
+# Сборка Docker образа
+docker build -t office-monitor-frontend .
+
+# Запуск контейнера
+docker run -p 80:80 office-monitor-frontend
+```
+
+Приложение будет доступно на `http://localhost`
+
+## 📝 Заметки разработчика
+
+- **Язык UI**: Весь пользовательский интерфейс на русском языке
+- **Язык кода**: Весь код (переменные, функции, комментарии) на английском
+- **TypeScript**: Используется strict mode
+- **Автообновление**: Dashboard обновляется каждые 60 сек, агенты каждые 30 сек
+- **Состояние**: TanStack Query для серверного состояния, локальный state для UI
+
+## 🤝 Вклад
+
+Проект использует:
+- ESLint для линтинга
+- Prettier для форматирования (рекомендуется)
+- Conventional Commits для сообщений коммитов
+
+## 📄 Лицензия
+
+Внутренний корпоративный инструмент

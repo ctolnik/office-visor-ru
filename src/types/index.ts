@@ -1,0 +1,187 @@
+// Agent types
+export interface Agent {
+  computer_name: string;
+  username: string;
+  last_seen: string;
+  status: 'online' | 'offline' | 'idle';
+  ip_address: string;
+  os_version: string;
+  agent_version: string;
+  config: AgentConfig;
+}
+
+export interface AgentConfig {
+  screenshot_interval: number;
+  activity_tracking: boolean;
+  keylogger_enabled: boolean;
+  usb_monitoring: boolean;
+  file_monitoring: boolean;
+  dlp_enabled: boolean;
+}
+
+// Employee types
+export interface Employee {
+  id: string;
+  username: string;
+  full_name: string;
+  department: string;
+  position: string;
+  email: string;
+  consent_given: boolean;
+  consent_date: string | null;
+  created_at: string;
+  is_active: boolean;
+}
+
+// Activity types
+export interface ActivityEvent {
+  timestamp: string;
+  computer_name: string;
+  username: string;
+  window_title: string;
+  process_name: string;
+  duration: number;
+  is_active: boolean;
+  category?: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'system';
+}
+
+export interface ActivitySummary {
+  username: string;
+  start_date: string;
+  end_date: string;
+  total_active_time: number;
+  total_idle_time: number;
+  productive_time: number;
+  unproductive_time: number;
+  neutral_time: number;
+  first_activity: string;
+  last_activity: string;
+  productivity_score: number;
+}
+
+// Keyboard types
+export interface KeyboardEvent {
+  timestamp: string;
+  computer_name: string;
+  username: string;
+  window_title: string;
+  process_name: string;
+  keys: string;
+  formatted_text?: string;
+}
+
+export interface KeyEvent {
+  key: string;
+  timestamp: string;
+  modifiers?: string[];
+}
+
+export interface KeyboardPeriod {
+  start: string;
+  end: string;
+  application: string;
+  window_title: string;
+  formatted_text: string;
+  raw_keys: KeyEvent[];
+}
+
+// USB types
+export interface USBEvent {
+  timestamp: string;
+  computer_name: string;
+  username: string;
+  event_type: 'connected' | 'disconnected';
+  device_name: string;
+  device_id: string;
+  volume_name?: string;
+}
+
+// File types
+export interface FileEvent {
+  timestamp: string;
+  computer_name: string;
+  username: string;
+  event_type: 'copy' | 'move' | 'delete';
+  source_path: string;
+  destination_path?: string;
+  file_size: number;
+  file_hash?: string;
+  is_dlp_alert: boolean;
+}
+
+// Screenshot types
+export interface Screenshot {
+  id: string;
+  timestamp: string;
+  computer_name: string;
+  username: string;
+  storage_path: string;
+  thumbnail_path?: string;
+  file_size: number;
+  resolution: string;
+}
+
+// Alert types
+export interface Alert {
+  id: string;
+  timestamp: string;
+  computer_name: string;
+  username: string;
+  alert_type: 'dlp' | 'suspicious_activity' | 'policy_violation';
+  severity: 'low' | 'medium' | 'high' | 'critical';
+  description: string;
+  details: Record<string, any>;
+  is_resolved: boolean;
+  resolved_at?: string;
+  resolved_by?: string;
+}
+
+// Report types
+export interface DailyReport {
+  employee: Employee;
+  date: string;
+  summary: ActivitySummary;
+  applications: ApplicationUsage[];
+  screenshots: Screenshot[];
+  usb_events: USBEvent[];
+  file_events: FileEvent[];
+  keyboard_periods: KeyboardPeriod[];
+  dlp_alerts: Alert[];
+}
+
+export interface ApplicationUsage {
+  process_name: string;
+  window_title: string;
+  duration: number;
+  count: number;
+  category: string;
+  percentage: number;
+}
+
+// Dashboard types
+export interface DashboardStats {
+  total_employees: number;
+  active_now: number;
+  offline: number;
+  total_alerts: number;
+  unresolved_alerts: number;
+  avg_productivity: number;
+  today_screenshots: number;
+  today_usb_events: number;
+  today_file_events: number;
+}
+
+// API response wrappers
+export interface ApiResponse<T> {
+  data: T;
+  status: string;
+  message?: string;
+}
+
+export interface PaginatedResponse<T> {
+  data: T[];
+  total: number;
+  page: number;
+  page_size: number;
+  total_pages: number;
+}

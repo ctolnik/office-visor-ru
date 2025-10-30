@@ -4,7 +4,7 @@ import { DailyReport, KeyboardEvent, USBEvent, FileEvent, Screenshot, Applicatio
 export const reportsService = {
   // Get complete daily report for employee
   getDailyReport: async (username: string, date: string): Promise<DailyReport> => {
-    const response = await api.get(`/reports/daily/${username}`, {
+    const response = await api.get(`/api/reports/daily/${username}`, {
       params: { date }
     });
     return response.data;
@@ -16,7 +16,7 @@ export const reportsService = {
     start: string, 
     end: string
   ): Promise<KeyboardEvent[]> => {
-    const response = await api.get(`/keyboard/${username}`, {
+    const response = await api.get(`/api/keyboard/${username}`, {
       params: { start_time: start, end_time: end }
     });
     return response.data;
@@ -28,7 +28,7 @@ export const reportsService = {
     start: string, 
     end: string
   ): Promise<USBEvent[]> => {
-    const response = await api.get(`/usb/${username}`, {
+    const response = await api.get(`/api/usb/${username}`, {
       params: { start_time: start, end_time: end }
     });
     return response.data;
@@ -40,7 +40,7 @@ export const reportsService = {
     start: string, 
     end: string
   ): Promise<FileEvent[]> => {
-    const response = await api.get(`/files/${username}`, {
+    const response = await api.get(`/api/files/${username}`, {
       params: { start_time: start, end_time: end }
     });
     return response.data;
@@ -52,7 +52,7 @@ export const reportsService = {
     start: string, 
     end: string
   ): Promise<Screenshot[]> => {
-    const response = await api.get(`/screenshots/${username}`, {
+    const response = await api.get(`/api/screenshots/${username}`, {
       params: { start_time: start, end_time: end }
     });
     return response.data;
@@ -64,7 +64,7 @@ export const reportsService = {
     start: string, 
     end: string
   ): Promise<ApplicationUsage[]> => {
-    const response = await api.get(`/activity/applications/${username}`, {
+    const response = await api.get(`/api/activity/applications/${username}`, {
       params: { start_time: start, end_time: end }
     });
     return response.data;

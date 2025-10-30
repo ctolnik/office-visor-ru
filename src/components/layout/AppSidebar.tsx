@@ -1,7 +1,6 @@
 import { 
   LayoutDashboard, 
   Monitor, 
-  Users, 
   FileText, 
   AlertTriangle, 
   Settings 
@@ -22,7 +21,6 @@ import {
 const menuItems = [
   { title: "Панель управления", url: "/", icon: LayoutDashboard },
   { title: "Агенты", url: "/agents", icon: Monitor },
-  { title: "Сотрудники", url: "/employees", icon: Users },
   { title: "Отчеты", url: "/reports", icon: FileText },
   { title: "Алерты", url: "/alerts", icon: AlertTriangle },
   { title: "Настройки", url: "/settings", icon: Settings },

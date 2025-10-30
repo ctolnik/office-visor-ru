@@ -82,7 +82,7 @@ export interface KeyboardPeriod {
   application: string;
   window_title: string;
   formatted_text: string;
-  raw_keys?: KeyEvent[];
+  raw_keys?: KeyEvent[] | string; // May be JSON string from backend
 }
 
 // USB types

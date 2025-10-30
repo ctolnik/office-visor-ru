@@ -1,7 +1,7 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { KeyboardPeriod } from '@/types';
 import { formatDate } from '@/utils/formatters';
-import { formatKeyboardInput } from '@/utils/keyboardFormatter';
+import { formatKeyboardInput, parseKeyboardEvents } from '@/utils/keyboardFormatter';
 import { Separator } from '@/components/ui/separator';
 
 interface KeyboardViewerProps {
@@ -23,7 +23,11 @@ export default function KeyboardViewer({ periods }: KeyboardViewerProps) {
       <CardContent>
         <div className="space-y-6">
           {periods.map((period, index) => {
-            const formattedHtml = formatKeyboardInput(period.raw_keys || []);
+            // raw_keys may be a JSON string, parse it if needed
+            const rawKeys = typeof period.raw_keys === 'string' 
+              ? parseKeyboardEvents(period.raw_keys)
+              : (period.raw_keys || []);
+            const formattedHtml = formatKeyboardInput(rawKeys);
             
             return (
               <div key={index} className="space-y-2">

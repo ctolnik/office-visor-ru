@@ -3,13 +3,13 @@ import type { Agent, AgentConfig, ApiResponse } from '@/types';
 
 export const agentsService = {
   async getAll(): Promise<Agent[]> {
-    const response = await api.get<ApiResponse<Agent[]>>('/api/agents');
-    return response.data.data;
+    const response = await api.get<Agent[]>('/api/agents');
+    return response.data;
   },
 
   async getConfig(computerName: string): Promise<AgentConfig> {
-    const response = await api.get<ApiResponse<AgentConfig>>(`/api/agents/${computerName}/config`);
-    return response.data.data;
+    const response = await api.get<AgentConfig>(`/api/agents/${computerName}/config`);
+    return response.data;
   },
 
   async updateConfig(computerName: string, config: AgentConfig): Promise<void> {

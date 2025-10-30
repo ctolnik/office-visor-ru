@@ -8,13 +8,13 @@ export const alertsService = {
     severity?: string;
     resolved?: boolean;
   }): Promise<PaginatedResponse<Alert>> {
-    const response = await api.get<ApiResponse<PaginatedResponse<Alert>>>('/api/alerts', { params });
-    return response.data.data;
+    const response = await api.get<PaginatedResponse<Alert>>('/api/alerts', { params });
+    return response.data;
   },
 
   async getUnresolved(): Promise<Alert[]> {
-    const response = await api.get<ApiResponse<Alert[]>>('/api/alerts/unresolved');
-    return response.data.data;
+    const response = await api.get<Alert[]>('/api/alerts/unresolved');
+    return response.data;
   },
 
   async resolve(id: string, resolvedBy: string, notes?: string): Promise<void> {

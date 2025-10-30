@@ -141,6 +141,7 @@ export interface DailyReport {
   username: string;
   date: string;
   summary: ActivitySummary;
+  activity_events: ActivityEvent[];
   applications: ApplicationUsage[];
   screenshots: Screenshot[];
   usb_events: USBEvent[];

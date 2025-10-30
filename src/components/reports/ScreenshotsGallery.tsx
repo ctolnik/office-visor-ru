@@ -1,11 +1,10 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { Screenshot } from '@/types';
 import { formatDate } from '@/utils/formatters';
-import { ChevronLeft, ChevronRight, X } from 'lucide-react';
-import api from '@/services/api';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 interface ScreenshotsGalleryProps {
   screenshots: Screenshot[];
@@ -13,30 +12,14 @@ interface ScreenshotsGalleryProps {
 
 export default function ScreenshotsGallery({ screenshots }: ScreenshotsGalleryProps) {
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
-  const [screenshotUrls, setScreenshotUrls] = useState<Map<string, string>>(new Map());
+  
+  console.log('[ScreenshotsGallery] Rendered with screenshots:', screenshots.length, screenshots);
 
-  // Load presigned URLs for screenshots
-  useEffect(() => {
-    const loadScreenshotUrls = async () => {
-      const urlMap = new Map<string, string>();
-      for (const screenshot of screenshots) {
-        try {
-          const response = await api.get<{ url: string }>(`/screenshot/${screenshot.screenshot_id}`);
-          urlMap.set(screenshot.screenshot_id, response.data.url);
-        } catch (error) {
-          console.error('Failed to load screenshot URL:', screenshot.screenshot_id, error);
-        }
-      }
-      setScreenshotUrls(urlMap);
-    };
-    
-    if (screenshots.length > 0) {
-      loadScreenshotUrls();
-    }
-  }, [screenshots]);
-
+  // Get direct screenshot URL from API endpoint
   const getScreenshotUrl = (screenshotId: string) => {
-    return screenshotUrls.get(screenshotId) || '';
+    const url = `/api/screenshot/${screenshotId}`;
+    console.log('[ScreenshotsGallery] Generated URL:', url, 'for ID:', screenshotId);
+    return url;
   };
 
   const openLightbox = (index: number) => setSelectedIndex(index);

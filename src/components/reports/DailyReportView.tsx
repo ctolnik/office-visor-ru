@@ -22,6 +22,7 @@ export default function DailyReportView({ report }: DailyReportViewProps) {
     username, 
     date, 
     summary, 
+    activity_events = [],
     applications = [], 
     screenshots = [], 
     usb_events = [], 
@@ -88,7 +89,7 @@ export default function DailyReportView({ report }: DailyReportViewProps) {
       )}
 
       {/* Activity Timeline */}
-      <ActivityTimeline activities={[]} date={date} />
+      <ActivityTimeline activities={activity_events} date={date} />
 
       <Separator />
 

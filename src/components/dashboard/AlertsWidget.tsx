@@ -41,7 +41,7 @@ export function AlertsWidget({ alerts }: AlertsWidgetProps) {
       </CardHeader>
       <CardContent>
         <div className="space-y-3">
-          {alerts.length === 0 ? (
+          {!Array.isArray(alerts) || alerts.length === 0 ? (
             <p className="text-sm text-muted-foreground text-center py-4">
               Нет неразрешенных алертов
             </p>

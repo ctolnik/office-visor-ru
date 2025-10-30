@@ -31,7 +31,7 @@ export function ActiveAgentsWidget({ agents }: ActiveAgentsWidgetProps) {
       </CardHeader>
       <CardContent>
         <div className="space-y-3">
-          {agents.length === 0 ? (
+          {!Array.isArray(agents) || agents.length === 0 ? (
             <p className="text-sm text-muted-foreground text-center py-4">
               Нет активных агентов
             </p>

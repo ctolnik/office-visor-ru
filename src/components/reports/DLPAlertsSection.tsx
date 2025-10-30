@@ -65,7 +65,7 @@ export default function DLPAlertsSection({ alerts }: DLPAlertsSectionProps) {
                     </p>
                   </div>
 
-                  {alert.details && Object.keys(alert.details).length > 0 && (
+                  {alert.details && typeof alert.details === 'object' && Object.keys(alert.details).length > 0 && (
                     <div className="mt-3 p-2 bg-white rounded text-xs font-mono">
                       <pre>{JSON.stringify(alert.details, null, 2)}</pre>
                     </div>

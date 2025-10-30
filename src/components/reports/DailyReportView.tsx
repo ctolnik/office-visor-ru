@@ -18,7 +18,17 @@ interface DailyReportViewProps {
 }
 
 export default function DailyReportView({ report }: DailyReportViewProps) {
-  const { employee, date, summary, applications, screenshots, usb_events, file_events, keyboard_periods, dlp_alerts } = report;
+  const { 
+    employee, 
+    date, 
+    summary, 
+    applications = [], 
+    screenshots = [], 
+    usb_events = [], 
+    file_events = [], 
+    keyboard_periods = [], 
+    dlp_alerts = [] 
+  } = report;
 
   return (
     <div id="daily-report-content" className="space-y-6">

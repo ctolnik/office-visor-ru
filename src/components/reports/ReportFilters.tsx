@@ -7,7 +7,7 @@ import { CalendarIcon } from 'lucide-react';
 import { format } from 'date-fns';
 import { ru } from 'date-fns/locale';
 import { cn } from '@/lib/utils';
-import { useEmployees } from '@/hooks/useEmployees';
+import { useUsers } from '@/hooks/useUsers';
 
 interface ReportFiltersProps {
   selectedUsername: string;
@@ -22,18 +22,18 @@ export default function ReportFilters({
   onUsernameChange,
   onDateChange,
 }: ReportFiltersProps) {
-  const { data: employees } = useEmployees();
+  const { data: users } = useUsers();
 
   return (
     <div className="flex flex-col sm:flex-row gap-4">
       <Select value={selectedUsername} onValueChange={onUsernameChange}>
         <SelectTrigger className="w-full sm:w-[280px]">
-          <SelectValue placeholder="Выберите сотрудника" />
+          <SelectValue placeholder="Выберите пользователя" />
         </SelectTrigger>
         <SelectContent>
-          {employees?.map((employee) => (
-            <SelectItem key={employee.id} value={employee.username}>
-              {employee.full_name} ({employee.username})
+          {users?.map((username) => (
+            <SelectItem key={username} value={username}>
+              {username}
             </SelectItem>
           ))}
         </SelectContent>

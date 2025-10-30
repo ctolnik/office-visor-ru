@@ -27,7 +27,11 @@ export default function KeyboardViewer({ periods }: KeyboardViewerProps) {
             const rawKeys = typeof period.raw_keys === 'string' 
               ? parseKeyboardEvents(period.raw_keys)
               : (period.raw_keys || []);
-            const formattedHtml = formatKeyboardInput(rawKeys);
+            
+            // Use formatted_text if raw_keys is empty or use formatted HTML
+            const hasRawKeys = Array.isArray(rawKeys) && rawKeys.length > 0;
+            const formattedHtml = hasRawKeys ? formatKeyboardInput(rawKeys) : '';
+            const displayText = formattedHtml || period.formatted_text || 'Нет данных';
             
             return (
               <div key={index} className="space-y-2">
@@ -41,10 +45,13 @@ export default function KeyboardViewer({ periods }: KeyboardViewerProps) {
                   </div>
                 </div>
                 
-                <div 
-                  className="bg-muted p-4 rounded-lg font-mono text-sm overflow-x-auto"
-                  dangerouslySetInnerHTML={{ __html: formattedHtml }}
-                />
+                <div className="bg-muted p-4 rounded-lg font-mono text-sm overflow-x-auto whitespace-pre-wrap break-words">
+                  {formattedHtml ? (
+                    <div dangerouslySetInnerHTML={{ __html: formattedHtml }} />
+                  ) : (
+                    <span className="text-muted-foreground">{displayText}</span>
+                  )}
+                </div>
                 
                 {index < periods.length - 1 && <Separator className="my-4" />}
               </div>

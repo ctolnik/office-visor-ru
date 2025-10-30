@@ -1,10 +1,11 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { Screenshot } from '@/types';
 import { formatDate } from '@/utils/formatters';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
+import api from '@/services/api';
 
 interface ScreenshotsGalleryProps {
   screenshots: Screenshot[];
@@ -12,6 +13,31 @@ interface ScreenshotsGalleryProps {
 
 export default function ScreenshotsGallery({ screenshots }: ScreenshotsGalleryProps) {
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
+  const [screenshotUrls, setScreenshotUrls] = useState<Map<string, string>>(new Map());
+
+  // Load presigned URLs for screenshots
+  useEffect(() => {
+    const loadScreenshotUrls = async () => {
+      const urlMap = new Map<string, string>();
+      for (const screenshot of screenshots) {
+        try {
+          const response = await api.get<{ url: string }>(`/screenshot/${screenshot.screenshot_id}`);
+          urlMap.set(screenshot.screenshot_id, response.data.url);
+        } catch (error) {
+          console.error('Failed to load screenshot URL:', screenshot.screenshot_id, error);
+        }
+      }
+      setScreenshotUrls(urlMap);
+    };
+    
+    if (screenshots.length > 0) {
+      loadScreenshotUrls();
+    }
+  }, [screenshots]);
+
+  const getScreenshotUrl = (screenshotId: string) => {
+    return screenshotUrls.get(screenshotId) || '';
+  };
 
   const openLightbox = (index: number) => setSelectedIndex(index);
   const closeLightbox = () => setSelectedIndex(null);
@@ -40,22 +66,32 @@ export default function ScreenshotsGallery({ screenshots }: ScreenshotsGalleryPr
         </CardHeader>
         <CardContent>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-            {screenshots.map((screenshot, index) => (
-              <div
-                key={screenshot.id}
-                className="relative aspect-video bg-muted rounded-lg overflow-hidden cursor-pointer hover:ring-2 hover:ring-primary transition-all"
-                onClick={() => openLightbox(index)}
-              >
-                <img
-                  src={screenshot.thumbnail_path || screenshot.storage_path}
-                  alt={`Screenshot ${index + 1}`}
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute bottom-0 left-0 right-0 bg-black/60 text-white text-xs p-2">
-                  {formatDate(screenshot.timestamp, 'HH:mm:ss')}
+            {screenshots.map((screenshot, index) => {
+              const imageUrl = getScreenshotUrl(screenshot.screenshot_id);
+              return (
+                <div
+                  key={screenshot.screenshot_id}
+                  className="relative aspect-video bg-muted rounded-lg overflow-hidden cursor-pointer hover:ring-2 hover:ring-primary transition-all"
+                  onClick={() => openLightbox(index)}
+                >
+                  {imageUrl ? (
+                    <img
+                      src={imageUrl}
+                      alt={`Screenshot ${index + 1}`}
+                      className="w-full h-full object-cover"
+                    />
+                  ) : (
+                    <div className="w-full h-full flex items-center justify-center text-muted-foreground">
+                      Загрузка...
+                    </div>
+                  )}
+                  <div className="absolute bottom-0 left-0 right-0 bg-black/60 text-white text-xs p-2 truncate">
+                    <div>{formatDate(screenshot.timestamp, 'HH:mm:ss')}</div>
+                    <div className="text-[10px] opacity-75">{screenshot.window_title}</div>
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </CardContent>
       </Card>
@@ -69,11 +105,15 @@ export default function ScreenshotsGallery({ screenshots }: ScreenshotsGalleryPr
           {currentScreenshot && (
             <div className="relative w-full h-full flex flex-col">
               <div className="flex-1 flex items-center justify-center bg-black p-4">
-                <img
-                  src={currentScreenshot.storage_path}
-                  alt="Screenshot"
-                  className="max-w-full max-h-full object-contain"
-                />
+                {getScreenshotUrl(currentScreenshot.screenshot_id) ? (
+                  <img
+                    src={getScreenshotUrl(currentScreenshot.screenshot_id)}
+                    alt="Screenshot"
+                    className="max-w-full max-h-full object-contain"
+                  />
+                ) : (
+                  <div className="text-white">Загрузка...</div>
+                )}
               </div>
 
               <div className="bg-background p-4 border-t">

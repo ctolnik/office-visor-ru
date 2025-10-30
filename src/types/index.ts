@@ -111,14 +111,14 @@ export interface FileEvent {
 
 // Screenshot types
 export interface Screenshot {
-  id: string;
   timestamp: string;
   computer_name: string;
   username: string;
-  storage_path: string;
-  thumbnail_path?: string;
+  screenshot_id: string;
+  minio_path: string;
   file_size: number;
-  resolution: string;
+  window_title: string;
+  process_name: string;
 }
 
 // Alert types
@@ -138,7 +138,7 @@ export interface Alert {
 
 // Report types
 export interface DailyReport {
-  employee: Employee;
+  username: string;
   date: string;
   summary: ActivitySummary;
   applications: ApplicationUsage[];

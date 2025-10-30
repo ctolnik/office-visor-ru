@@ -19,7 +19,7 @@ interface DailyReportViewProps {
 
 export default function DailyReportView({ report }: DailyReportViewProps) {
   const { 
-    employee, 
+    username, 
     date, 
     summary, 
     applications = [], 
@@ -41,8 +41,7 @@ export default function DailyReportView({ report }: DailyReportViewProps) {
               <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
                 <div className="flex items-center gap-2">
                   <User className="h-4 w-4" />
-                  <span className="font-medium">{employee.full_name}</span>
-                  <Badge variant="outline">{employee.username}</Badge>
+                  <span className="font-medium">{username}</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Calendar className="h-4 w-4" />

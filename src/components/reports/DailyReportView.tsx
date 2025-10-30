@@ -3,7 +3,7 @@ import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
 import { DailyReport } from '@/types';
 import { formatDate, formatDuration, formatPercentage } from '@/utils/formatters';
-import { User, Calendar, Clock, TrendingUp, Activity } from 'lucide-react';
+import { User, Calendar, TrendingUp } from 'lucide-react';
 import ActivityTimeline from './ActivityTimeline';
 import ScreenshotsGallery from './ScreenshotsGallery';
 import KeyboardViewer from './KeyboardViewer';
@@ -12,6 +12,7 @@ import FileEventsTable from './FileEventsTable';
 import ApplicationsReport from './ApplicationsReport';
 import DLPAlertsSection from './DLPAlertsSection';
 import ExportButtons from './ExportButtons';
+import { ReportTableOfContents, generateReportTOC } from './ReportTableOfContents';
 
 interface DailyReportViewProps {
   report: DailyReport;
@@ -34,7 +35,7 @@ export default function DailyReportView({ report }: DailyReportViewProps) {
   return (
     <div id="daily-report-content" className="space-y-6">
       {/* Report Header */}
-      <Card>
+      <Card id="summary">
         <CardHeader>
           <div className="flex items-start justify-between">
             <div className="space-y-1">
@@ -80,41 +81,60 @@ export default function DailyReportView({ report }: DailyReportViewProps) {
         </CardContent>
       </Card>
 
+      {/* Table of Contents */}
+      <ReportTableOfContents sections={generateReportTOC(report)} />
+
       {/* DLP Alerts - Critical Section */}
       {dlp_alerts.length > 0 && (
         <>
-          <DLPAlertsSection alerts={dlp_alerts} />
+          <div id="dlp">
+            <DLPAlertsSection alerts={dlp_alerts} />
+          </div>
           <Separator />
         </>
       )}
 
       {/* Activity Timeline */}
-      <ActivityTimeline activities={activity_events} date={date} />
+      {/* IMPROVEMENT: [FRONTEND_IMPROVEMENTS_SPEC] - Fixed empty timeline by passing activity_events */}
+      {/* Date: 2025-10-30 - Related to: Section 12.3 */}
+      <div id="timeline">
+        <ActivityTimeline activities={activity_events} date={date} />
+      </div>
 
       <Separator />
 
       {/* Applications Report */}
-      <ApplicationsReport applications={applications} />
+      <div id="applications">
+        <ApplicationsReport applications={applications} />
+      </div>
 
       <Separator />
 
       {/* Screenshots Gallery */}
-      <ScreenshotsGallery screenshots={screenshots} />
+      <div id="screenshots">
+        <ScreenshotsGallery screenshots={screenshots} />
+      </div>
 
       <Separator />
 
       {/* Keyboard Viewer */}
-      <KeyboardViewer periods={keyboard_periods} />
+      <div id="keyboard">
+        <KeyboardViewer periods={keyboard_periods} />
+      </div>
 
       <Separator />
 
       {/* USB Events */}
-      <USBEventsTable events={usb_events} fileEvents={file_events} />
+      <div id="usb">
+        <USBEventsTable events={usb_events} fileEvents={file_events} />
+      </div>
 
       <Separator />
 
       {/* File Events */}
-      <FileEventsTable events={file_events} />
+      <div id="files">
+        <FileEventsTable events={file_events} />
+      </div>
     </div>
   );
 }

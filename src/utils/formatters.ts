@@ -21,6 +21,22 @@ export function formatDuration(seconds: number): string {
     .join(':');
 }
 
+// IMPROVEMENT: [FRONTEND_IMPROVEMENTS_SPEC] - Short duration format for charts
+// Date: 2025-10-30
+// Related to: Section 12.5 - Improved readability for time distribution charts
+export function formatDurationShort(seconds: number): string {
+  if (seconds < 60) {
+    return `${seconds}с`;
+  } else if (seconds < 3600) {
+    const minutes = Math.round(seconds / 60);
+    return `${minutes}м`;
+  } else {
+    const hours = Math.floor(seconds / 3600);
+    const minutes = Math.round((seconds % 3600) / 60);
+    return minutes > 0 ? `${hours}ч ${minutes}м` : `${hours}ч`;
+  }
+}
+
 // Format date with locale
 export function formatDate(date: string | Date, formatStr: string = 'dd.MM.yyyy HH:mm'): string {
   return format(new Date(date), formatStr, { locale: ru });

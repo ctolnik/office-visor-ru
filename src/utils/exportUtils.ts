@@ -32,7 +32,7 @@ export const exportDailyReportToPDF = async (report: DailyReport) => {
     heightLeft -= pdf.internal.pageSize.getHeight();
   }
 
-  pdf.save(`report_${report.employee.username}_${report.date}.pdf`);
+  pdf.save(`report_${report.username}_${report.date}.pdf`);
 };
 
 export const exportTableToExcel = (data: any[], filename: string) => {
@@ -52,7 +52,7 @@ export const exportApplicationsToExcel = (report: DailyReport) => {
     'Процент времени': `${app.percentage.toFixed(1)}%`,
   }));
   
-  exportTableToExcel(data, `applications_${report.employee.username}_${report.date}`);
+  exportTableToExcel(data, `applications_${report.username}_${report.date}`);
 };
 
 export const exportFileEventsToExcel = (report: DailyReport) => {
@@ -66,7 +66,7 @@ export const exportFileEventsToExcel = (report: DailyReport) => {
     'DLP Alert': event.is_dlp_alert ? 'ДА' : 'Нет',
   }));
   
-  exportTableToExcel(data, `file_events_${report.employee.username}_${report.date}`);
+  exportTableToExcel(data, `file_events_${report.username}_${report.date}`);
 };
 
 export const exportUSBEventsToExcel = (report: DailyReport) => {
@@ -78,7 +78,7 @@ export const exportUSBEventsToExcel = (report: DailyReport) => {
     'Имя тома': event.volume_name || '-',
   }));
   
-  exportTableToExcel(data, `usb_events_${report.employee.username}_${report.date}`);
+  exportTableToExcel(data, `usb_events_${report.username}_${report.date}`);
 };
 
 export const printReport = () => {

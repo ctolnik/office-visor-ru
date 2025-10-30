@@ -16,6 +16,8 @@ import { formatDate, getSeverityColor } from "@/utils/formatters";
 export default function Alerts() {
   const [statusFilter, setStatusFilter] = useState<boolean | undefined>(false);
   const { data, isLoading } = useAlerts({ resolved: statusFilter });
+  
+  const alerts = data?.data || [];
 
   const getSeverityText = (severity: string) => {
     switch (severity) {
@@ -54,7 +56,7 @@ export default function Alerts() {
           </p>
         </div>
         <Badge variant="destructive" className="text-lg px-4 py-2">
-          {data?.data.filter(a => !a.is_resolved).length || 0} не разрешено
+          {alerts.filter(a => !a.is_resolved).length} не разрешено
         </Badge>
       </div>
 
@@ -93,14 +95,14 @@ export default function Alerts() {
             </TableRow>
           </TableHeader>
           <TableBody>
-            {!data?.data.length ? (
+            {!alerts.length ? (
               <TableRow>
                 <TableCell colSpan={7} className="text-center py-8 text-muted-foreground">
                   Алерты не найдены
                 </TableCell>
               </TableRow>
             ) : (
-              data.data.map((alert) => (
+              alerts.map((alert) => (
                 <TableRow key={alert.id}>
                   <TableCell>{formatDate(alert.timestamp, 'dd.MM.yyyy HH:mm')}</TableCell>
                   <TableCell>

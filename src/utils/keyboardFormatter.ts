@@ -8,7 +8,11 @@ import type { KeyEvent } from '@/types';
  * - Ctrl+C: [Ctrl+C] badge
  * - Ctrl+V: [Ctrl+V] badge
  */
-export function formatKeyboardInput(events: KeyEvent[]): string {
+export function formatKeyboardInput(events: KeyEvent[] | undefined | null): string {
+  if (!events || events.length === 0) {
+    return '';
+  }
+
   let output = '';
   let buffer: string[] = [];
 

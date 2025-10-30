@@ -23,7 +23,7 @@ export default function KeyboardViewer({ periods }: KeyboardViewerProps) {
       <CardContent>
         <div className="space-y-6">
           {periods.map((period, index) => {
-            const formattedHtml = formatKeyboardInput(period.raw_keys);
+            const formattedHtml = formatKeyboardInput(period.raw_keys || []);
             
             return (
               <div key={index} className="space-y-2">

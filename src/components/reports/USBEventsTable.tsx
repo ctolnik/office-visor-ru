@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import {
   Table,
   TableBody,
@@ -95,6 +95,9 @@ export default function USBEventsTable({ events, fileEvents }: USBEventsTablePro
         <DialogContent className="max-w-5xl max-h-[80vh] overflow-y-auto">
           <DialogHeader>
             <DialogTitle>Файлы скопированные на устройство</DialogTitle>
+            <DialogDescription className="sr-only">
+              Список файлов скопированных на USB устройство
+            </DialogDescription>
           </DialogHeader>
           <FileEventsTable events={filteredFileEvents} compact />
         </DialogContent>

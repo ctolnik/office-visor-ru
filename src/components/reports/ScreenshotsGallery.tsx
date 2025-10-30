@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Dialog, DialogContent } from '@/components/ui/dialog';
+import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { Screenshot } from '@/types';
 import { formatDate } from '@/utils/formatters';
@@ -63,6 +63,9 @@ export default function ScreenshotsGallery({ screenshots }: ScreenshotsGalleryPr
       {/* Lightbox Modal */}
       <Dialog open={selectedIndex !== null} onOpenChange={closeLightbox}>
         <DialogContent className="max-w-6xl h-[90vh] p-0">
+          <DialogTitle className="sr-only">
+            Скриншот {(selectedIndex ?? 0) + 1} из {screenshots.length}
+          </DialogTitle>
           {currentScreenshot && (
             <div className="relative w-full h-full flex flex-col">
               <div className="flex-1 flex items-center justify-center bg-black p-4">

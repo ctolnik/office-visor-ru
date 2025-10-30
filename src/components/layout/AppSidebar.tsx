@@ -17,6 +17,7 @@ import {
   SidebarMenuItem,
   useSidebar,
 } from "@/components/ui/sidebar";
+import { BRANDING } from "@/config/branding";
 
 const menuItems = [
   { title: "Панель управления", url: "/", icon: LayoutDashboard },
@@ -35,7 +36,7 @@ export function AppSidebar() {
       <SidebarContent>
         <div className="p-4 border-b">
           <h2 className={`font-bold ${isCollapsed ? 'text-center text-sm' : 'text-lg'}`}>
-            {isCollapsed ? 'OM' : 'Office-Monitor'}
+            {isCollapsed ? 'GA' : BRANDING.orgName}
           </h2>
         </div>
         

@@ -2,6 +2,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Monitor } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import { format } from "date-fns";
 import { formatRelativeTime, getStatusColor } from "@/utils/formatters";
 import type { Agent } from "@/types";
 
@@ -11,6 +12,7 @@ interface ActiveAgentsWidgetProps {
 
 export function ActiveAgentsWidget({ agents }: ActiveAgentsWidgetProps) {
   const navigate = useNavigate();
+  const today = format(new Date(), 'yyyy-MM-dd');
 
   const getStatusText = (status: string) => {
     switch (status) {
@@ -19,6 +21,10 @@ export function ActiveAgentsWidget({ agents }: ActiveAgentsWidgetProps) {
       case 'idle': return 'Простой';
       default: return status;
     }
+  };
+
+  const handleAgentClick = (agent: Agent) => {
+    navigate(`/reports?username=${agent.username}&date=${today}`);
   };
 
   return (
@@ -39,8 +45,8 @@ export function ActiveAgentsWidget({ agents }: ActiveAgentsWidgetProps) {
             agents.slice(0, 5).map((agent) => (
               <div
                 key={agent.computer_name}
-                className="flex items-center justify-between p-3 rounded-lg border hover:bg-muted/50 cursor-pointer transition-colors"
-                onClick={() => navigate(`/reports?username=${agent.username}`)}
+                className="flex items-center justify-between p-3 rounded-lg border hover:bg-muted cursor-pointer transition-colors"
+                onClick={() => handleAgentClick(agent)}
               >
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-2">

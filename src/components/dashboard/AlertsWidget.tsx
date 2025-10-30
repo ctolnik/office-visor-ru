@@ -31,6 +31,10 @@ export function AlertsWidget({ alerts }: AlertsWidgetProps) {
     }
   };
 
+  const handleAlertClick = (alert: Alert) => {
+    navigate(`/alerts?id=${alert.id}`);
+  };
+
   return (
     <Card>
       <CardHeader>
@@ -50,7 +54,7 @@ export function AlertsWidget({ alerts }: AlertsWidgetProps) {
               <div
                 key={alert.id}
                 className="p-3 rounded-lg border hover:bg-muted/50 cursor-pointer transition-colors"
-                onClick={() => navigate('/alerts')}
+                onClick={() => handleAlertClick(alert)}
               >
                 <div className="flex items-start justify-between gap-2 mb-2">
                   <Badge className={getSeverityColor(alert.severity)}>

@@ -33,6 +33,33 @@ export interface Employee {
   is_active: boolean;
 }
 
+// Settings types
+export interface ApplicationCategory {
+  id: string;
+  process_name: string;
+  process_pattern?: string;
+  category: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'system';
+  created_at: string;
+  updated_at: string;
+  is_active: boolean;
+}
+
+export const CATEGORY_LABELS = {
+  productive: 'Продуктивные',
+  unproductive: 'Непродуктивные',
+  neutral: 'Нейтральные',
+  communication: 'Коммуникация',
+  system: 'Системные',
+} as const;
+
+export const CATEGORY_COLORS = {
+  productive: 'text-green-600 bg-green-50',
+  unproductive: 'text-red-600 bg-red-50',
+  neutral: 'text-gray-600 bg-gray-50',
+  communication: 'text-blue-600 bg-blue-50',
+  system: 'text-purple-600 bg-purple-50',
+} as const;
+
 // Activity types
 export interface ActivityEvent {
   timestamp: string;

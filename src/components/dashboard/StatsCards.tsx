@@ -1,6 +1,7 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Users, AlertTriangle, TrendingUp, Activity } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import type { DashboardStats } from "@/types";
 
 interface StatsCardsProps {
@@ -8,13 +9,18 @@ interface StatsCardsProps {
 }
 
 export function StatsCards({ stats }: StatsCardsProps) {
+  const navigate = useNavigate();
+  
   const productivityColor = 
     stats.avg_productivity >= 75 ? 'text-green-600' :
     stats.avg_productivity >= 50 ? 'text-amber-600' : 'text-red-600';
 
   return (
     <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-      <Card>
+      <Card 
+        className="cursor-pointer hover:shadow-lg transition-shadow"
+        onClick={() => navigate('/employees')}
+      >
         <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
           <CardTitle className="text-sm font-medium">Сотрудники</CardTitle>
           <Users className="h-4 w-4 text-muted-foreground" />
@@ -29,7 +35,10 @@ export function StatsCards({ stats }: StatsCardsProps) {
         </CardContent>
       </Card>
 
-      <Card>
+      <Card 
+        className="cursor-pointer hover:shadow-lg transition-shadow"
+        onClick={() => navigate('/alerts')}
+      >
         <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
           <CardTitle className="text-sm font-medium">Алерты</CardTitle>
           <AlertTriangle className="h-4 w-4 text-muted-foreground" />
@@ -46,7 +55,10 @@ export function StatsCards({ stats }: StatsCardsProps) {
         </CardContent>
       </Card>
 
-      <Card>
+      <Card 
+        className="cursor-pointer hover:shadow-lg transition-shadow"
+        onClick={() => navigate('/reports')}
+      >
         <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
           <CardTitle className="text-sm font-medium">Продуктивность</CardTitle>
           <TrendingUp className="h-4 w-4 text-muted-foreground" />

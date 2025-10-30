@@ -9,7 +9,7 @@ import {
 } from '@/components/ui/table';
 import { Badge } from '@/components/ui/badge';
 import { ApplicationUsage } from '@/types';
-import { formatDuration } from '@/utils/formatters';
+import { formatDuration, formatDurationShort } from '@/utils/formatters';
 import { PieChart, Pie, Cell, ResponsiveContainer, Legend, Tooltip, BarChart, Bar, XAxis, YAxis, CartesianGrid } from 'recharts';
 import { COLORS } from '@/utils/constants';
 
@@ -63,7 +63,7 @@ export default function ApplicationsReport({ applications }: ApplicationsReportP
                     cx="50%"
                     cy="50%"
                     labelLine={false}
-                    label={(entry) => `${entry.name} (${entry.value}s)`}
+                    label={(entry) => `${entry.name}: ${formatDurationShort(entry.value)}`}
                     outerRadius={80}
                     fill="#8884d8"
                     dataKey="value"
@@ -72,7 +72,7 @@ export default function ApplicationsReport({ applications }: ApplicationsReportP
                       <Cell key={`cell-${index}`} fill={getCategoryColor(entry.category)} />
                     ))}
                   </Pie>
-                  <Tooltip formatter={(value: number) => formatDuration(value)} />
+                  <Tooltip formatter={(value: number) => formatDurationShort(value)} />
                   <Legend />
                 </PieChart>
               </ResponsiveContainer>
@@ -121,7 +121,7 @@ export default function ApplicationsReport({ applications }: ApplicationsReportP
                 <TableRow key={index}>
                   <TableCell className="font-medium">{app.process_name}</TableCell>
                   <TableCell className="max-w-xs truncate">{app.window_title}</TableCell>
-                  <TableCell>{formatDuration(app.duration)}</TableCell>
+                  <TableCell>{formatDurationShort(app.duration)}</TableCell>
                   <TableCell>{app.count}</TableCell>
                   <TableCell>
                     <Badge variant="outline" className="capitalize">

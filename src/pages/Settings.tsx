@@ -1,5 +1,5 @@
-import { Settings as SettingsIcon } from "lucide-react";
-import { Card, CardContent } from "@/components/ui/card";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { ApplicationCategoriesTab } from '@/components/settings/ApplicationCategoriesTab';
 
 export default function Settings() {
   return (
@@ -11,16 +11,18 @@ export default function Settings() {
         </p>
       </div>
 
-      <Card>
-        <CardContent className="flex flex-col items-center justify-center py-16">
-          <SettingsIcon className="h-16 w-16 text-muted-foreground mb-4" />
-          <h3 className="text-lg font-semibold mb-2">Раздел в разработке</h3>
-          <p className="text-muted-foreground text-center max-w-md">
-            Здесь будут настройки категорий приложений, пороги DLP, 
-            время хранения данных и другие системные параметры.
-          </p>
-        </CardContent>
-      </Card>
+      <Tabs defaultValue="categories" className="space-y-6">
+        <TabsList>
+          <TabsTrigger value="categories">Категории приложений</TabsTrigger>
+          <TabsTrigger value="general" disabled>Общие</TabsTrigger>
+          <TabsTrigger value="dlp" disabled>DLP правила</TabsTrigger>
+          <TabsTrigger value="notifications" disabled>Уведомления</TabsTrigger>
+        </TabsList>
+
+        <TabsContent value="categories">
+          <ApplicationCategoriesTab />
+        </TabsContent>
+      </Tabs>
     </div>
   );
 }

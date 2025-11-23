@@ -9,16 +9,16 @@ interface ActivityTimelineProps {
 
 // Generate hourly data for timeline
 function generateHourlyData(summary: DailyActivitySummary) {
-  // For now, we'll distribute time evenly across work hours (08:00-24:00)
+  // Distribute time across standard work hours (09:00-18:00)
   // In production, this would come from backend with actual hourly breakdown
   const hours = [];
-  const workHours = 16;
+  const standardWorkHours = 9; // 09:00-18:00
   
-  const avgActivePerHour = summary.active_seconds / workHours;
-  const avgIdlePerHour = summary.idle_seconds / workHours;
-  const avgOfflinePerHour = summary.offline_seconds / workHours;
+  const avgActivePerHour = summary.active_seconds / standardWorkHours;
+  const avgIdlePerHour = summary.idle_seconds / standardWorkHours;
+  const avgOfflinePerHour = summary.offline_seconds / standardWorkHours;
 
-  for (let hour = 8; hour < 24; hour++) {
+  for (let hour = 9; hour <= 18; hour++) {
     hours.push({
       hour: `${hour}:00`,
       active: Math.round(avgActivePerHour / 60), // Convert to minutes
@@ -64,7 +64,7 @@ export function ActivityTimeline({ summary }: ActivityTimelineProps) {
           </BarChart>
         </ResponsiveContainer>
         <p className="text-xs text-muted-foreground mt-4">
-          * График показывает распределение времени активности в течение рабочего дня (08:00-24:00)
+          * График показывает распределение времени активности в течение стандартного рабочего дня (09:00-18:00)
         </p>
       </CardContent>
     </Card>

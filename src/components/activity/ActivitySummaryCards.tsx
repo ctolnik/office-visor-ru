@@ -7,12 +7,18 @@ interface ActivitySummaryCardsProps {
   summary: DailyActivitySummary;
 }
 
-const WORK_DAY_SECONDS = 16 * 3600; // 16 hours (08:00-24:00)
+const STANDARD_WORK_DAY_SECONDS = 9 * 3600; // 9 hours (09:00-18:00)
 
 export function ActivitySummaryCards({ summary }: ActivitySummaryCardsProps) {
-  const activePercent = ((summary.active_seconds / WORK_DAY_SECONDS) * 100).toFixed(1);
-  const idlePercent = ((summary.idle_seconds / WORK_DAY_SECONDS) * 100).toFixed(1);
-  const offlinePercent = ((summary.offline_seconds / WORK_DAY_SECONDS) * 100).toFixed(1);
+  // Calculate total tracked time
+  const totalSeconds = summary.active_seconds + summary.idle_seconds + summary.offline_seconds;
+  
+  // Use actual tracked time if it's more than standard work day (flexible schedule)
+  const workDaySeconds = Math.max(totalSeconds, STANDARD_WORK_DAY_SECONDS);
+  
+  const activePercent = ((summary.active_seconds / workDaySeconds) * 100).toFixed(1);
+  const idlePercent = ((summary.idle_seconds / workDaySeconds) * 100).toFixed(1);
+  const offlinePercent = ((summary.offline_seconds / workDaySeconds) * 100).toFixed(1);
 
   return (
     <div className="grid gap-4 md:grid-cols-3">
@@ -26,7 +32,7 @@ export function ActivitySummaryCards({ summary }: ActivitySummaryCardsProps) {
             {formatDuration(summary.active_seconds)}
           </div>
           <p className="text-xs text-muted-foreground mt-1">
-            {activePercent}% от рабочего дня
+            {activePercent}% от учтённого времени
           </p>
         </CardContent>
       </Card>
@@ -41,7 +47,7 @@ export function ActivitySummaryCards({ summary }: ActivitySummaryCardsProps) {
             {formatDuration(summary.idle_seconds)}
           </div>
           <p className="text-xs text-muted-foreground mt-1">
-            {idlePercent}% от рабочего дня
+            {idlePercent}% от учтённого времени
           </p>
         </CardContent>
       </Card>
@@ -56,7 +62,7 @@ export function ActivitySummaryCards({ summary }: ActivitySummaryCardsProps) {
             {formatDuration(summary.offline_seconds)}
           </div>
           <p className="text-xs text-muted-foreground mt-1">
-            {offlinePercent}% от рабочего дня
+            {offlinePercent}% от учтённого времени
           </p>
         </CardContent>
       </Card>

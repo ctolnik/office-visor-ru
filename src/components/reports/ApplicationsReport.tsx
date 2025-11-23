@@ -17,8 +17,48 @@ interface ApplicationsReportProps {
   applications: ApplicationUsage[];
 }
 
+// Group applications by normalized name (remove .exe, group similar processes)
+function groupApplications(applications: ApplicationUsage[]): ApplicationUsage[] {
+  const grouped = new Map<string, ApplicationUsage>();
+
+  applications.forEach((app) => {
+    // Normalize name: remove .exe/.EXE and convert to lowercase
+    const normalizedName = app.process_name
+      .toLowerCase()
+      .replace(/\.exe$/i, '')
+      .trim();
+
+    if (grouped.has(normalizedName)) {
+      const existing = grouped.get(normalizedName)!;
+      // Sum duration and count
+      existing.duration += app.duration;
+      existing.count += app.count;
+    } else {
+      // Create new entry with normalized display name
+      grouped.set(normalizedName, {
+        ...app,
+        process_name: normalizedName.charAt(0).toUpperCase() + normalizedName.slice(1),
+      });
+    }
+  });
+
+  // Recalculate percentages
+  const totalDuration = Array.from(grouped.values()).reduce(
+    (sum, app) => sum + app.duration,
+    0
+  );
+
+  return Array.from(grouped.values()).map((app) => ({
+    ...app,
+    percentage: totalDuration > 0 ? (app.duration / totalDuration) * 100 : 0,
+  }));
+}
+
 export default function ApplicationsReport({ applications }: ApplicationsReportProps) {
-  const topApps = [...applications]
+  // Group applications by normalized name
+  const groupedApplications = groupApplications(applications);
+
+  const topApps = [...groupedApplications]
     .sort((a, b) => b.duration - a.duration)
     .slice(0, 10);
 
@@ -29,7 +69,7 @@ export default function ApplicationsReport({ applications }: ApplicationsReportP
   }));
 
   const barData = topApps.map(app => ({
-    name: app.process_name.replace('.exe', ''),
+    name: app.process_name, // Already normalized
     duration: app.duration / 3600,
     category: app.category,
   }));
@@ -117,7 +157,7 @@ export default function ApplicationsReport({ applications }: ApplicationsReportP
               </TableRow>
             </TableHeader>
             <TableBody>
-              {applications.map((app, index) => (
+              {groupedApplications.map((app, index) => (
                 <TableRow key={index}>
                   <TableCell className="font-medium">{app.process_name}</TableCell>
                   <TableCell className="max-w-xs truncate">{app.window_title}</TableCell>

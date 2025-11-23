@@ -3,7 +3,9 @@ import {
   Monitor, 
   FileText, 
   AlertTriangle, 
-  Settings 
+  Settings,
+  Users,
+  Activity
 } from "lucide-react";
 import { NavLink } from "react-router-dom";
 import {
@@ -21,8 +23,10 @@ import { BRANDING } from "@/config/branding";
 
 const menuItems = [
   { title: "Панель управления", url: "/", icon: LayoutDashboard },
-  { title: "Агенты", url: "/agents", icon: Monitor },
+  { title: "Сотрудники", url: "/employees", icon: Users },
+  { title: "Активность", url: "/activity", icon: Activity },
   { title: "Отчеты", url: "/reports", icon: FileText },
+  { title: "Агенты", url: "/agents", icon: Monitor },
   { title: "Алерты", url: "/alerts", icon: AlertTriangle },
   { title: "Настройки", url: "/settings", icon: Settings },
 ];

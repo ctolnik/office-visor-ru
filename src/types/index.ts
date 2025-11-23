@@ -23,6 +23,7 @@ export interface AgentConfig {
 export interface Employee {
   id: string;
   username: string;
+  computer_name?: string;  // Added for activity tracking
   full_name: string;
   department: string;
   position: string;
@@ -58,6 +59,49 @@ export const CATEGORY_COLORS = {
   neutral: 'text-gray-600 bg-gray-50',
   communication: 'text-blue-600 bg-blue-50',
   system: 'text-purple-600 bg-purple-50',
+} as const;
+
+// Activity Tracking Types
+export interface DailyActivitySummary {
+  date: string;
+  computer_name: string;
+  username: string;
+  active_seconds: number;
+  idle_seconds: number;
+  offline_seconds: number;
+  top_programs: ProgramUsage[];
+}
+
+export interface ProgramUsage {
+  process_name: string;
+  friendly_name: string;
+  duration_sec: number;
+  window_titles?: string[];
+}
+
+export interface ProcessCatalogEntry {
+  id: string;
+  friendly_name: string;
+  process_names: string[];
+  window_title_patterns: string[];
+  category: 'browsing' | 'work' | 'communication' | 'development' | 'other';
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+}
+
+export const PROCESS_CATEGORIES = {
+  browsing: 'Браузер',
+  work: 'Работа',
+  communication: 'Коммуникация',
+  development: 'Разработка',
+  other: 'Другое',
+} as const;
+
+export const ACTIVITY_STATUS_COLORS = {
+  active: '#10b981',
+  idle: '#f59e0b',
+  offline: '#6b7280',
 } as const;
 
 // Activity types

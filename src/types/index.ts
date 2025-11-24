@@ -104,6 +104,17 @@ export const ACTIVITY_STATUS_COLORS = {
   offline: '#6b7280',
 } as const;
 
+export interface ActivitySegment {
+  timestamp_start: string;
+  timestamp_end: string;
+  duration_sec: number;
+  state: 'active' | 'idle' | 'offline';
+  process_name: string;
+  window_title: string;
+  computer_name: string;
+  username: string;
+}
+
 // Activity types
 export interface ActivityEvent {
   timestamp: string;

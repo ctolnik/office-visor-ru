@@ -10,7 +10,7 @@ import {
 } from '@/components/ui/table';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { ChevronDown, ChevronRight } from 'lucide-react';
+import { ChevronDown, ChevronRight, FileX } from 'lucide-react';
 import { formatDuration } from '@/utils/formatters';
 import type { ProgramUsage } from '@/types';
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
@@ -21,6 +21,28 @@ interface TopProgramsTableProps {
 }
 
 export function TopProgramsTable({ programs, activeSeconds }: TopProgramsTableProps) {
+  // Handle empty state
+  if (!programs || programs.length === 0) {
+    return (
+      <Card>
+        <CardHeader>
+          <CardTitle>Топ программ</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <div className="flex flex-col items-center justify-center py-12 text-center">
+            <FileX className="h-12 w-12 text-muted-foreground mb-4" />
+            <p className="text-muted-foreground mb-2">
+              Нет данных о программах
+            </p>
+            <p className="text-sm text-muted-foreground">
+              Использование программ не зафиксировано за выбранный период
+            </p>
+          </div>
+        </CardContent>
+      </Card>
+    );
+  }
+
   return (
     <Card>
       <CardHeader>
@@ -39,7 +61,9 @@ export function TopProgramsTable({ programs, activeSeconds }: TopProgramsTablePr
           </TableHeader>
           <TableBody>
             {programs.map((program, index) => {
-              const percentage = ((program.duration_sec / activeSeconds) * 100).toFixed(1);
+              const percentage = activeSeconds > 0 
+                ? ((program.duration_sec / activeSeconds) * 100).toFixed(1) 
+                : '0.0';
               return (
                 <ProgramRow
                   key={index}

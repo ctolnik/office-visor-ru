@@ -1,21 +1,26 @@
 import { useState } from 'react';
 import { format } from 'date-fns';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { useActivitySummary } from '@/hooks/useActivity';
+import { Switch } from '@/components/ui/switch';
+import { Label } from '@/components/ui/label';
+import { useActivitySummary, useActivitySegments } from '@/hooks/useActivity';
 import { useEmployees } from '@/hooks/useEmployees';
 import { ActivitySummaryCards } from '@/components/activity/ActivitySummaryCards';
-import { ActivityTimeline } from '@/components/activity/ActivityTimeline';
+import { ActivityTimelineV2 } from '@/components/activity/ActivityTimelineV2';
 import { TopProgramsTable } from '@/components/activity/TopProgramsTable';
 import { ActivityFilters } from '@/components/activity/ActivityFilters';
+import { DatabaseNotInitializedError } from '@/components/common/DatabaseNotInitializedError';
 import { Skeleton } from '@/components/ui/skeleton';
 import { AlertCircle, Download } from 'lucide-react';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 import { exportActivityToPDF, exportActivityToExcel } from '@/utils/exportActivityUtils';
+import { mockActivitySummary, generateMockSegments } from '@/utils/mockActivityData';
 
 export default function ActivityReport() {
   const [selectedComputerName, setSelectedComputerName] = useState('');
   const [selectedDate, setSelectedDate] = useState<Date>(new Date());
+  const [useMockData, setUseMockData] = useState(false);
   
   const { data: employees } = useEmployees();
   const dateStr = format(selectedDate, 'yyyy-MM-dd');
@@ -25,15 +30,28 @@ export default function ActivityReport() {
     dateStr
   );
 
+  const { data: segments, isLoading: segmentsLoading } = useActivitySegments(
+    selectedComputerName,
+    dateStr,
+    !!summary && !useMockData
+  );
+
+  // Use mock data if enabled or if there's a DATABASE_NOT_INITIALIZED error
+  const displaySummary = useMockData ? mockActivitySummary : summary;
+  const displaySegments = useMockData ? generateMockSegments(dateStr) : segments || [];
+  
+  // Check for DATABASE_NOT_INITIALIZED error
+  const isDatabaseNotInitialized = error && (error as any).message === 'DATABASE_NOT_INITIALIZED';
+
   const handleExportPDF = () => {
-    if (summary) {
-      exportActivityToPDF(summary);
+    if (displaySummary) {
+      exportActivityToPDF(displaySummary);
     }
   };
 
   const handleExportExcel = () => {
-    if (summary) {
-      exportActivityToExcel(summary);
+    if (displaySummary) {
+      exportActivityToExcel(displaySummary);
     }
   };
 
@@ -46,18 +64,32 @@ export default function ActivityReport() {
             Детальная информация о работе сотрудника за день
           </p>
         </div>
-        {summary && (
-          <div className="flex gap-2">
-            <Button variant="outline" onClick={handleExportExcel}>
-              <Download className="h-4 w-4 mr-2" />
-              Excel
-            </Button>
-            <Button variant="outline" onClick={handleExportPDF}>
-              <Download className="h-4 w-4 mr-2" />
-              PDF
-            </Button>
+        <div className="flex items-center gap-4">
+          {/* Mock data toggle for development */}
+          <div className="flex items-center gap-2">
+            <Switch
+              id="mock-data"
+              checked={useMockData}
+              onCheckedChange={setUseMockData}
+            />
+            <Label htmlFor="mock-data" className="text-sm">
+              Демо-данные
+            </Label>
           </div>
-        )}
+          
+          {displaySummary && (
+            <div className="flex gap-2">
+              <Button variant="outline" onClick={handleExportExcel}>
+                <Download className="h-4 w-4 mr-2" />
+                Excel
+              </Button>
+              <Button variant="outline" onClick={handleExportPDF}>
+                <Download className="h-4 w-4 mr-2" />
+                PDF
+              </Button>
+            </div>
+          )}
+        </div>
       </div>
 
       <ActivityFilters
@@ -78,7 +110,7 @@ export default function ActivityReport() {
         </Card>
       )}
 
-      {selectedComputerName && isLoading && (
+      {selectedComputerName && isLoading && !useMockData && (
         <div className="space-y-6">
           <div className="grid gap-4 md:grid-cols-3">
             <Skeleton className="h-32" />
@@ -90,7 +122,19 @@ export default function ActivityReport() {
         </div>
       )}
 
-      {selectedComputerName && error && (
+      {selectedComputerName && isDatabaseNotInitialized && !useMockData && (
+        <>
+          <DatabaseNotInitializedError />
+          <Alert>
+            <AlertCircle className="h-4 w-4" />
+            <AlertDescription>
+              Используйте переключатель "Демо-данные" для просмотра примера отчета.
+            </AlertDescription>
+          </Alert>
+        </>
+      )}
+
+      {selectedComputerName && error && !isDatabaseNotInitialized && !useMockData && (
         <Alert variant="destructive">
           <AlertCircle className="h-4 w-4" />
           <AlertDescription>
@@ -99,15 +143,21 @@ export default function ActivityReport() {
         </Alert>
       )}
 
-      {selectedComputerName && summary && (
+      {selectedComputerName && displaySummary && (
         <div className="space-y-6">
-          <ActivitySummaryCards summary={summary} />
-          <ActivityTimeline summary={summary} />
-          <TopProgramsTable programs={summary.top_programs} activeSeconds={summary.active_seconds} />
+          <ActivitySummaryCards summary={displaySummary} />
+          <ActivityTimelineV2 
+            segments={displaySegments} 
+            loading={segmentsLoading && !useMockData} 
+          />
+          <TopProgramsTable 
+            programs={displaySummary.top_programs} 
+            activeSeconds={displaySummary.active_seconds} 
+          />
         </div>
       )}
 
-      {selectedComputerName && !isLoading && !error && !summary && (
+      {selectedComputerName && !isLoading && !error && !summary && !useMockData && (
         <Card>
           <CardContent className="flex flex-col items-center justify-center py-12">
             <p className="text-muted-foreground text-center mb-4">

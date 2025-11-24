@@ -2,14 +2,14 @@ import api from './api';
 import type { ApplicationCategory } from '@/types';
 
 export const settingsService = {
-  // Get all categories (using alias endpoint)
+  // Get all categories
   async getApplicationCategories(params?: {
     category?: string;
     search?: string;
     active_only?: boolean;
   }) {
     const response = await api.get<{ data: ApplicationCategory[]; total: number }>(
-      '/api/settings/app-categories',
+      '/api/categories',
       { params }
     );
     return response.data;

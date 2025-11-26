@@ -69,21 +69,9 @@ export function getSeverityColor(severity: string): string {
 // Get status color class
 export function getStatusColor(status: string): string {
   const colors = {
-    online: 'text-green-600 bg-green-50',
-    offline: 'text-red-600 bg-red-50',
-    idle: 'text-amber-600 bg-amber-50',
+    online: 'text-category-productive bg-category-productive/10',
+    offline: 'text-category-neutral bg-category-neutral/10',
+    idle: 'text-category-entertainment bg-category-entertainment/10',
   };
   return colors[status as keyof typeof colors] || colors.offline;
-}
-
-// Get category color class
-export function getCategoryColor(category: string): string {
-  const colors = {
-    productive: 'text-green-600 bg-green-50',
-    unproductive: 'text-red-600 bg-red-50',
-    neutral: 'text-gray-600 bg-gray-50',
-    communication: 'text-blue-600 bg-blue-50',
-    system: 'text-gray-600 bg-gray-50',
-  };
-  return colors[category as keyof typeof colors] || colors.neutral;
 }

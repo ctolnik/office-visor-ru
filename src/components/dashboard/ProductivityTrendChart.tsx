@@ -13,7 +13,7 @@ const mockData = [
   { date: '27.10', score: 79 },
 ];
 
-export function ProductivityChart() {
+export function ProductivityTrendChart() {
   return (
     <Card>
       <CardHeader>

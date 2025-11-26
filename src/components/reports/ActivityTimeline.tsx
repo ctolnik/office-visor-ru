@@ -1,6 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { ActivityEvent } from '@/types';
-import { getCategoryColor } from '@/utils/formatters';
+import { getCategoryBgClass, type AppCategory } from '@/utils/categoryUtils';
 import { format, parseISO, startOfDay, differenceInMinutes } from 'date-fns';
 
 interface ActivityTimelineProps {
@@ -53,7 +53,7 @@ export default function ActivityTimeline({ activities, date }: ActivityTimelineP
           <div className="relative h-12 bg-muted rounded">
             {activities.map((event, idx) => {
               const { position, width } = getPositionAndWidth(event);
-              const colorClass = getCategoryColor(event.category || 'neutral');
+              const colorClass = getCategoryBgClass((event.category || 'neutral') as AppCategory);
               
               return (
                 <div
@@ -73,7 +73,7 @@ export default function ActivityTimeline({ activities, date }: ActivityTimelineP
           <div className="flex flex-wrap gap-4 text-sm">
             {Object.keys(groupedActivities).map((category) => (
               <div key={category} className="flex items-center gap-2">
-                <div className={`w-4 h-4 rounded ${getCategoryColor(category)}`} />
+                <div className={`w-4 h-4 rounded ${getCategoryBgClass(category as AppCategory)}`} />
                 <span className="capitalize">{category}</span>
                 <span className="text-muted-foreground">
                   ({groupedActivities[category].length})

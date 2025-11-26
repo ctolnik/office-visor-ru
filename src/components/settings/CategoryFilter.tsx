@@ -5,7 +5,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
-import { CATEGORY_LABELS } from '@/types';
+import { CATEGORY_LABELS } from '@/utils/categoryUtils';
 
 interface CategoryFilterProps {
   value: string[];

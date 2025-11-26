@@ -1,6 +1,5 @@
 import { Card, CardContent } from '@/components/ui/card';
-import { getCategoryChartColor } from '@/utils/categoryUtils';
-import { CATEGORY_LABELS, CATEGORY_DESCRIPTIONS } from '@/types';
+import { getCategoryChartColor, CATEGORY_LABELS, CATEGORY_DESCRIPTIONS } from '@/utils/categoryUtils';
 
 export function CategoryLegend() {
   const categories: Array<'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment'> = [

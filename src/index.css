@@ -49,12 +49,18 @@ All colors MUST be HSL.
     --severity-medium: 43 96% 56%;
     --severity-low: 217 91% 60%;
 
-    /* Category colors */
-    --category-productive: 142 71% 45%;
-    --category-unproductive: 0 84% 60%;
-    --category-neutral: 215 16% 47%;
-    --category-communication: 217 91% 60%;
-    --category-system: 220 9% 46%;
+    /* Category colors - WCAG AA compliant */
+    --category-productive: 142 71% 45%;        /* Green - work, productivity */
+    --category-unproductive: 0 84% 60%;        /* Red - entertainment, distractions */
+    --category-neutral: 215 16% 47%;           /* Gray - browsers, neutral apps */
+    --category-communication: 217 91% 60%;     /* Blue - messengers, teams */
+    --category-entertainment: 25 95% 53%;      /* Orange - entertainment */
+    --category-system: 220 9% 46%;             /* Dark gray - system apps */
+    
+    /* Activity state colors - enhanced contrast */
+    --activity-active: 142 71% 45%;            /* Green - active work */
+    --activity-idle: 43 96% 56%;               /* Yellow - idle state */
+    --activity-offline: 215 16% 47%;           /* Gray - offline */
 
     /* DLP alert */
     --dlp-background: 0 100% 97%;

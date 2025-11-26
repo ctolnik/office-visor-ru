@@ -1,51 +1,69 @@
 import type { DailyActivitySummary, ActivitySegment } from '@/types';
 
 export const mockActivitySummary: DailyActivitySummary = {
-  date: "2025-11-23",
-  computer_name: "PC001",
-  username: "ivanov",
-  active_seconds: 16080,   // 4ч 28мин
-  idle_seconds: 21840,     // 6ч 4мин
-  offline_seconds: 48600,  // 13ч 30мин
+  date: new Date().toISOString().split('T')[0],
+  computer_name: 'DEMO-PC',
+  username: 'demo.user',
+  active_seconds: 25200, // 7 hours
+  idle_seconds: 3600,    // 1 hour
+  offline_seconds: 0,
+  productive_time: 14400,   // 4 hours
+  unproductive_time: 3600,  // 1 hour
+  neutral_time: 7200,       // 2 hours
+  productivity_score: 57.1, // 4h / 7h = 57.1%
   top_programs: [
     {
-      process_name: "chrome.exe",
-      friendly_name: "Google Chrome",
-      duration_sec: 8100,  // 2ч 15мин
+      process_name: 'code.exe',
+      friendly_name: 'Visual Studio Code',
+      duration_sec: 12600, // 3.5 hours
+      category: 'productive',
       window_titles: [
-        "Почта — mail.yandex.ru",
-        "Документы — docs.google.com",
-        "GitHub — github.com"
-      ]
+        'main.ts - Visual Studio Code',
+        'App.tsx - Visual Studio Code',
+        'README.md - Visual Studio Code',
+      ],
     },
     {
-      process_name: "1C.exe",
-      friendly_name: "1С Предприятие",
-      duration_sec: 5400,  // 1ч 30мин
-      window_titles: []
+      process_name: 'chrome.exe',
+      friendly_name: 'Google Chrome',
+      duration_sec: 7200, // 2 hours
+      category: 'neutral',
+      window_titles: [
+        'GitHub - Google Chrome',
+        'Stack Overflow - Google Chrome',
+        'Documentation - Google Chrome',
+      ],
     },
     {
-      process_name: "WINWORD.EXE",
-      friendly_name: "Microsoft Word",
-      duration_sec: 2700,  // 45мин
+      process_name: 'outlook.exe',
+      friendly_name: 'Microsoft Outlook',
+      duration_sec: 3600, // 1 hour
+      category: 'productive',
       window_titles: [
-        "Договор_2025.docx",
-        "Отчет_ноябрь.docx"
-      ]
-    }
-  ]
+        'Inbox - Outlook',
+        'Calendar - Outlook',
+      ],
+    },
+    {
+      process_name: 'slack.exe',
+      friendly_name: 'Slack',
+      duration_sec: 1800, // 30 minutes
+      category: 'communication',
+      window_titles: ['#general - Slack', '#dev-team - Slack'],
+    },
+  ],
 };
 
 // Generate mock segments for timeline (30-minute intervals)
-export function generateMockSegments(date: string = "2025-11-23"): ActivitySegment[] {
+export function generateMockSegments(date: string = new Date().toISOString().split('T')[0]): ActivitySegment[] {
   const segments: ActivitySegment[] = [];
   
   // Work day from 9:00 to 18:00
   const programs = [
-    { name: "chrome.exe", title: "Почта — mail.yandex.ru" },
-    { name: "chrome.exe", title: "GitHub — github.com" },
-    { name: "1C.exe", title: "1С Предприятие 8.3" },
-    { name: "WINWORD.EXE", title: "Отчет_ноябрь.docx" },
+    { name: 'code.exe', title: 'Visual Studio Code', category: 'productive' as const },
+    { name: 'chrome.exe', title: 'GitHub - Google Chrome', category: 'neutral' as const },
+    { name: 'outlook.exe', title: 'Inbox - Outlook', category: 'productive' as const },
+    { name: 'slack.exe', title: '#dev-team - Slack', category: 'communication' as const },
   ];
 
   let hour = 9;
@@ -66,9 +84,7 @@ export function generateMockSegments(date: string = "2025-11-23"): ActivitySegme
     
     // Determine state based on time
     let state: 'active' | 'idle' | 'offline';
-    if (hour === 9 && minute === 0) {
-      state = 'active';
-    } else if (hour === 13 && minute === 0) {
+    if (hour === 13 && minute === 0) {
       state = 'idle'; // Lunch break
     } else if (hour === 15 && minute === 30) {
       state = 'idle'; // Coffee break
@@ -87,8 +103,9 @@ export function generateMockSegments(date: string = "2025-11-23"): ActivitySegme
       state,
       process_name: program.name,
       window_title: program.title,
-      computer_name: "PC001",
-      username: "ivanov"
+      category: program.category,
+      computer_name: 'DEMO-PC',
+      username: 'demo.user',
     });
     
     // Move to next 30-minute interval

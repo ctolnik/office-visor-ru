@@ -12,6 +12,8 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { ChevronDown, ChevronRight, FileX } from 'lucide-react';
 import { formatDuration } from '@/utils/formatters';
+import { getCategoryBgClass } from '@/utils/categoryUtils';
+import { CATEGORY_LABELS } from '@/types';
 import type { ProgramUsage } from '@/types';
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 
@@ -54,6 +56,7 @@ export function TopProgramsTable({ programs, activeSeconds }: TopProgramsTablePr
             <TableRow>
               <TableHead className="w-12">#</TableHead>
               <TableHead>Программа</TableHead>
+              <TableHead>Категория</TableHead>
               <TableHead>Время работы</TableHead>
               <TableHead>% от активности</TableHead>
               <TableHead className="w-24">Детали</TableHead>
@@ -98,6 +101,13 @@ function ProgramRow({ program, index, percentage }: ProgramRowProps) {
           <div className="font-medium">{program.friendly_name}</div>
           <div className="text-xs text-muted-foreground">{program.process_name}</div>
         </TableCell>
+        <TableCell>
+          {program.category && (
+            <Badge variant="outline" className={getCategoryBgClass(program.category)}>
+              {CATEGORY_LABELS[program.category]}
+            </Badge>
+          )}
+        </TableCell>
         <TableCell>{formatDuration(program.duration_sec)}</TableCell>
         <TableCell>
           <Badge variant="outline">{percentage}%</Badge>
@@ -120,7 +130,7 @@ function ProgramRow({ program, index, percentage }: ProgramRowProps) {
       </TableRow>
       {hasDetails && isOpen && (
         <TableRow>
-          <TableCell colSpan={5} className="bg-muted/50">
+          <TableCell colSpan={6} className="bg-muted/50">
             <div className="py-2 px-4">
               <p className="text-sm font-medium mb-2">Посещенные страницы/документы:</p>
               <ul className="space-y-1">

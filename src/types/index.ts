@@ -39,7 +39,7 @@ export interface ApplicationCategory {
   id: string;
   process_name: string;
   process_pattern?: string;
-  category: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'system';
+  category: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment' | 'system';
   created_at: string;
   updated_at: string;
   is_active: boolean;
@@ -50,15 +50,17 @@ export const CATEGORY_LABELS = {
   unproductive: 'Непродуктивные',
   neutral: 'Нейтральные',
   communication: 'Коммуникация',
+  entertainment: 'Развлечения',
   system: 'Системные',
 } as const;
 
-export const CATEGORY_COLORS = {
-  productive: 'text-green-600 bg-green-50',
-  unproductive: 'text-red-600 bg-red-50',
-  neutral: 'text-gray-600 bg-gray-50',
-  communication: 'text-blue-600 bg-blue-50',
-  system: 'text-purple-600 bg-purple-50',
+export const CATEGORY_DESCRIPTIONS = {
+  productive: 'Работа: IDE, Office, Email',
+  unproductive: 'Отвлечения: YouTube, соц. сети, игры',
+  neutral: 'Нейтральные: Браузеры и прочее',
+  communication: 'Общение: Teams, Slack, Telegram',
+  entertainment: 'Развлечения: Игры, медиа',
+  system: 'Системные приложения',
 } as const;
 
 // Activity Tracking Types
@@ -69,6 +71,10 @@ export interface DailyActivitySummary {
   active_seconds: number;
   idle_seconds: number;
   offline_seconds: number;
+  productive_time?: number;
+  unproductive_time?: number;
+  neutral_time?: number;
+  productivity_score?: number;
   top_programs: ProgramUsage[];
 }
 
@@ -76,6 +82,7 @@ export interface ProgramUsage {
   process_name: string;
   friendly_name: string;
   duration_sec: number;
+  category?: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment' | 'system';
   window_titles?: string[];
 }
 
@@ -113,6 +120,7 @@ export interface ActivitySegment {
   window_title: string;
   computer_name: string;
   username: string;
+  category?: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment' | 'system';
 }
 
 // Activity types
@@ -124,7 +132,7 @@ export interface ActivityEvent {
   process_name: string;
   duration: number;
   is_active: boolean;
-  category?: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'system';
+  category?: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment' | 'system';
 }
 
 export interface ActivitySummary {

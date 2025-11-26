@@ -10,6 +10,10 @@ import { ActivitySummaryCards } from '@/components/activity/ActivitySummaryCards
 import { ActivityTimelineV2 } from '@/components/activity/ActivityTimelineV2';
 import { TopProgramsTable } from '@/components/activity/TopProgramsTable';
 import { ActivityFilters } from '@/components/activity/ActivityFilters';
+import { ProductivityChart } from '@/components/activity/ProductivityChart';
+import { ApplicationsChart } from '@/components/activity/ApplicationsChart';
+import { ProductivityScoreWidget } from '@/components/activity/ProductivityScoreWidget';
+import { CategoryLegend } from '@/components/activity/CategoryLegend';
 import { DatabaseNotInitializedError } from '@/components/common/DatabaseNotInitializedError';
 import { Skeleton } from '@/components/ui/skeleton';
 import { AlertCircle, Download } from 'lucide-react';
@@ -146,10 +150,30 @@ export default function ActivityReport() {
       {selectedComputerName && displaySummary && (
         <div className="space-y-6">
           <ActivitySummaryCards summary={displaySummary} />
+          
+          {/* Productivity Score Widget */}
+          {displaySummary.productivity_score !== undefined && (
+            <ProductivityScoreWidget summary={displaySummary} />
+          )}
+          
+          {/* Charts Row */}
+          <div className="grid gap-6 md:grid-cols-2">
+            <ApplicationsChart programs={displaySummary.top_programs} />
+            {(displaySummary.productive_time || displaySummary.unproductive_time || displaySummary.neutral_time) && (
+              <ProductivityChart summary={displaySummary} />
+            )}
+          </div>
+          
+          {/* Category Legend */}
+          <CategoryLegend />
+          
+          {/* Timeline */}
           <ActivityTimelineV2 
             segments={displaySegments} 
             loading={segmentsLoading && !useMockData} 
           />
+          
+          {/* Detailed Table */}
           <TopProgramsTable 
             programs={displaySummary.top_programs} 
             activeSeconds={displaySummary.active_seconds} 

@@ -1,9 +1,9 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
-import { ACTIVITY_STATUS_COLORS } from '@/types';
+import { Skeleton } from '@/components/ui/skeleton';
+import { getActivityStateColor } from '@/utils/categoryUtils';
 import type { ActivitySegment } from '@/types';
-import { format, parseISO } from 'date-fns';
-import { ru } from 'date-fns/locale';
+import { parseISO } from 'date-fns';
 
 interface ActivityTimelineV2Props {
   segments: ActivitySegment[];
@@ -91,7 +91,7 @@ export function ActivityTimelineV2({ segments, loading }: ActivityTimelineV2Prop
           <CardTitle>Временная шкала активности</CardTitle>
         </CardHeader>
         <CardContent>
-          <div className="h-32 bg-muted animate-pulse rounded" />
+          <Skeleton className="h-32" />
         </CardContent>
       </Card>
     );
@@ -115,16 +115,16 @@ export function ActivityTimelineV2({ segments, loading }: ActivityTimelineV2Prop
               ))}
             </div>
             
-            {/* Timeline bars */}
+            {/* Timeline bars with enhanced contrast */}
             <TooltipProvider>
               <div className="flex gap-0.5 h-12">
                 {workHourIntervals.map((interval, index) => (
                   <Tooltip key={index}>
                     <TooltipTrigger asChild>
                       <div
-                        className="flex-1 rounded-sm cursor-pointer transition-opacity hover:opacity-80"
+                        className="flex-1 rounded-sm cursor-pointer transition-all hover:opacity-80 hover:scale-105 shadow-sm"
                         style={{
-                          backgroundColor: ACTIVITY_STATUS_COLORS[interval.state],
+                          backgroundColor: getActivityStateColor(interval.state),
                         }}
                       />
                     </TooltipTrigger>
@@ -162,28 +162,28 @@ export function ActivityTimelineV2({ segments, loading }: ActivityTimelineV2Prop
             </TooltipProvider>
           </div>
 
-          {/* Legend */}
-          <div className="flex gap-6 justify-center text-sm">
+          {/* Legend with enhanced contrast */}
+          <div className="flex items-center justify-center gap-6 text-sm">
             <div className="flex items-center gap-2">
-              <div
-                className="w-4 h-4 rounded"
-                style={{ backgroundColor: ACTIVITY_STATUS_COLORS.active }}
+              <div 
+                className="w-4 h-4 rounded shadow-sm" 
+                style={{ backgroundColor: getActivityStateColor('active') }} 
               />
-              <span>Активность</span>
+              <span className="font-medium">Активность</span>
             </div>
             <div className="flex items-center gap-2">
-              <div
-                className="w-4 h-4 rounded"
-                style={{ backgroundColor: ACTIVITY_STATUS_COLORS.idle }}
+              <div 
+                className="w-4 h-4 rounded shadow-sm" 
+                style={{ backgroundColor: getActivityStateColor('idle') }} 
               />
-              <span>Простой</span>
+              <span className="font-medium">Простой</span>
             </div>
             <div className="flex items-center gap-2">
-              <div
-                className="w-4 h-4 rounded"
-                style={{ backgroundColor: ACTIVITY_STATUS_COLORS.offline }}
+              <div 
+                className="w-4 h-4 rounded shadow-sm" 
+                style={{ backgroundColor: getActivityStateColor('offline') }} 
               />
-              <span>Отсутствие</span>
+              <span className="font-medium">Offline</span>
             </div>
           </div>
 

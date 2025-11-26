@@ -73,7 +73,13 @@ export default {
           unproductive: "hsl(var(--category-unproductive))",
           neutral: "hsl(var(--category-neutral))",
           communication: "hsl(var(--category-communication))",
+          entertainment: "hsl(var(--category-entertainment))",
           system: "hsl(var(--category-system))",
+        },
+        activity: {
+          active: "hsl(var(--activity-active))",
+          idle: "hsl(var(--activity-idle))",
+          offline: "hsl(var(--activity-offline))",
         },
       },
       borderRadius: {

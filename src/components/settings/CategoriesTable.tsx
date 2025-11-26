@@ -18,7 +18,8 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Trash2 } from 'lucide-react';
 import { useUpdateCategory, useDeleteCategory } from '@/hooks/useSettings';
-import { CATEGORY_LABELS, CATEGORY_COLORS } from '@/types';
+import { getCategoryBgClass } from '@/utils/categoryUtils';
+import { CATEGORY_LABELS } from '@/types';
 import type { ApplicationCategory } from '@/types';
 
 interface CategoriesTableProps {
@@ -117,7 +118,7 @@ export function CategoriesTable({
                 <SelectContent>
                   {Object.entries(CATEGORY_LABELS).map(([key, label]) => (
                     <SelectItem key={key} value={key}>
-                      <Badge className={CATEGORY_COLORS[key as keyof typeof CATEGORY_COLORS]}>
+                      <Badge className={getCategoryBgClass(key as any)}>
                         {label}
                       </Badge>
                     </SelectItem>

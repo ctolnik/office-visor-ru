@@ -45,23 +45,6 @@ export interface ApplicationCategory {
   is_active: boolean;
 }
 
-export const CATEGORY_LABELS = {
-  productive: 'Продуктивные',
-  unproductive: 'Непродуктивные',
-  neutral: 'Нейтральные',
-  communication: 'Коммуникация',
-  entertainment: 'Развлечения',
-  system: 'Системные',
-} as const;
-
-export const CATEGORY_DESCRIPTIONS = {
-  productive: 'Работа: IDE, Office, Email',
-  unproductive: 'Отвлечения: YouTube, соц. сети, игры',
-  neutral: 'Нейтральные: Браузеры и прочее',
-  communication: 'Общение: Teams, Slack, Telegram',
-  entertainment: 'Развлечения: Игры, медиа',
-  system: 'Системные приложения',
-} as const;
 
 // Activity Tracking Types
 export interface DailyActivitySummary {
@@ -105,11 +88,6 @@ export const PROCESS_CATEGORIES = {
   other: 'Другое',
 } as const;
 
-export const ACTIVITY_STATUS_COLORS = {
-  active: '#10b981',
-  idle: '#f59e0b',
-  offline: '#6b7280',
-} as const;
 
 export interface ActivitySegment {
   timestamp_start: string;

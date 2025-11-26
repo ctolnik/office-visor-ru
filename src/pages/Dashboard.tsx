@@ -1,7 +1,7 @@
 import { StatsCards } from "@/components/dashboard/StatsCards";
 import { ActiveAgentsWidget } from "@/components/dashboard/ActiveAgentsWidget";
 import { AlertsWidget } from "@/components/dashboard/AlertsWidget";
-import { ProductivityChart } from "@/components/dashboard/ProductivityChart";
+import { ProductivityTrendChart } from "@/components/dashboard/ProductivityTrendChart";
 import { useDashboardStats, useActiveAgents } from "@/hooks/useDashboard";
 import { useUnresolvedAlerts } from "@/hooks/useAlerts";
 import { Loader2 } from "lucide-react";
@@ -35,7 +35,7 @@ export default function Dashboard() {
         {unresolvedAlerts && <AlertsWidget alerts={unresolvedAlerts} />}
       </div>
 
-      <ProductivityChart />
+      <ProductivityTrendChart />
     </div>
   );
 }

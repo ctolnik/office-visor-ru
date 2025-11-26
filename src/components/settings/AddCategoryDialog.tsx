@@ -18,7 +18,7 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import { useCreateCategory } from '@/hooks/useSettings';
-import { CATEGORY_LABELS } from '@/types';
+import { CATEGORY_LABELS } from '@/utils/categoryUtils';
 
 interface AddCategoryDialogProps {
   open: boolean;

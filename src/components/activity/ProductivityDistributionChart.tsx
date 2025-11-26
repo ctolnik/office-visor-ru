@@ -15,7 +15,7 @@ interface ProductivityChartProps {
   summary: DailyActivitySummary;
 }
 
-export function ProductivityChart({ summary }: ProductivityChartProps) {
+export function ProductivityDistributionChart({ summary }: ProductivityChartProps) {
   const productivityData = [
     {
       name: 'Продуктивное',

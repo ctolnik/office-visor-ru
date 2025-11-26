@@ -5,6 +5,30 @@
 export type AppCategory = 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment' | 'system';
 
 /**
+ * Category labels for UI display
+ */
+export const CATEGORY_LABELS = {
+  productive: 'Продуктивные',
+  unproductive: 'Непродуктивные',
+  neutral: 'Нейтральные',
+  communication: 'Коммуникация',
+  entertainment: 'Развлечения',
+  system: 'Системные',
+} as const;
+
+/**
+ * Category descriptions
+ */
+export const CATEGORY_DESCRIPTIONS = {
+  productive: 'Работа: IDE, Office, Email',
+  unproductive: 'Отвлечения: YouTube, соц. сети, игры',
+  neutral: 'Нейтральные: Браузеры и прочее',
+  communication: 'Общение: Teams, Slack, Telegram',
+  entertainment: 'Развлечения: Игры, медиа',
+  system: 'Системные приложения',
+} as const;
+
+/**
  * Get Tailwind CSS color class for a category
  */
 export function getCategoryColor(category?: AppCategory): string {

@@ -18,8 +18,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Trash2 } from 'lucide-react';
 import { useUpdateCategory, useDeleteCategory } from '@/hooks/useSettings';
-import { getCategoryBgClass } from '@/utils/categoryUtils';
-import { CATEGORY_LABELS } from '@/types';
+import { getCategoryBgClass, CATEGORY_LABELS } from '@/utils/categoryUtils';
 import type { ApplicationCategory } from '@/types';
 
 interface CategoriesTableProps {

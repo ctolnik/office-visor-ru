@@ -12,8 +12,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { ChevronDown, ChevronRight, FileX } from 'lucide-react';
 import { formatDuration } from '@/utils/formatters';
-import { getCategoryBgClass } from '@/utils/categoryUtils';
-import { CATEGORY_LABELS } from '@/types';
+import { getCategoryBgClass, CATEGORY_LABELS } from '@/utils/categoryUtils';
 import type { ProgramUsage } from '@/types';
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 

@@ -10,7 +10,7 @@ import { ActivitySummaryCards } from '@/components/activity/ActivitySummaryCards
 import { ActivityTimelineV2 } from '@/components/activity/ActivityTimelineV2';
 import { TopProgramsTable } from '@/components/activity/TopProgramsTable';
 import { ActivityFilters } from '@/components/activity/ActivityFilters';
-import { ProductivityChart } from '@/components/activity/ProductivityChart';
+import { ProductivityDistributionChart } from '@/components/activity/ProductivityDistributionChart';
 import { ApplicationsChart } from '@/components/activity/ApplicationsChart';
 import { ProductivityScoreWidget } from '@/components/activity/ProductivityScoreWidget';
 import { CategoryLegend } from '@/components/activity/CategoryLegend';
@@ -160,7 +160,7 @@ export default function ActivityReport() {
           <div className="grid gap-6 md:grid-cols-2">
             <ApplicationsChart programs={displaySummary.top_programs} />
             {(displaySummary.productive_time || displaySummary.unproductive_time || displaySummary.neutral_time) && (
-              <ProductivityChart summary={displaySummary} />
+              <ProductivityDistributionChart summary={displaySummary} />
             )}
           </div>
           

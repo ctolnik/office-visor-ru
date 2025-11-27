@@ -3,17 +3,29 @@
  */
 
 export type AppCategory = 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment' | 'system';
+export type ProcessCategory = 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment';
 
 /**
  * Category labels for UI display
  */
-export const CATEGORY_LABELS = {
+export const CATEGORY_LABELS: Record<AppCategory, string> = {
   productive: 'Продуктивные',
   unproductive: 'Непродуктивные',
   neutral: 'Нейтральные',
   communication: 'Коммуникация',
   entertainment: 'Развлечения',
   system: 'Системные',
+} as const;
+
+/**
+ * Category labels for UI display (excluding 'system' for process catalog)
+ */
+export const PROCESS_CATEGORY_LABELS: Record<ProcessCategory, string> = {
+  productive: 'Продуктивные',
+  unproductive: 'Непродуктивные',
+  neutral: 'Нейтральные',
+  communication: 'Коммуникация',
+  entertainment: 'Развлечения',
 } as const;
 
 /**

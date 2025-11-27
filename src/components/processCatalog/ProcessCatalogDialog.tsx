@@ -20,7 +20,7 @@ import {
 import { Badge } from '@/components/ui/badge';
 import { X } from 'lucide-react';
 import { useCreateProcessCatalog, useUpdateProcessCatalog } from '@/hooks/useProcessCatalog';
-import { PROCESS_CATEGORIES } from '@/types';
+import { PROCESS_CATEGORY_LABELS, type ProcessCategory } from '@/utils/categoryUtils';
 import type { ProcessCatalogEntry } from '@/types';
 
 interface ProcessCatalogDialogProps {
@@ -35,7 +35,7 @@ export function ProcessCatalogDialog({ open, onOpenChange, entry }: ProcessCatal
   const [processInput, setProcessInput] = useState('');
   const [windowPatterns, setWindowPatterns] = useState<string[]>([]);
   const [patternInput, setPatternInput] = useState('');
-  const [category, setCategory] = useState<'browsing' | 'work' | 'communication' | 'development' | 'other'>('other');
+  const [category, setCategory] = useState<ProcessCategory>('neutral');
 
   const createMutation = useCreateProcessCatalog();
   const updateMutation = useUpdateProcessCatalog();
@@ -50,7 +50,7 @@ export function ProcessCatalogDialog({ open, onOpenChange, entry }: ProcessCatal
       setFriendlyName('');
       setProcessNames([]);
       setWindowPatterns([]);
-      setCategory('other');
+      setCategory('neutral');
     }
   }, [entry, open]);
 
@@ -194,12 +194,12 @@ export function ProcessCatalogDialog({ open, onOpenChange, entry }: ProcessCatal
 
             <div className="space-y-2">
               <Label htmlFor="category">Категория *</Label>
-              <Select value={category} onValueChange={(val) => setCategory(val as typeof category)}>
+              <Select value={category} onValueChange={(val) => setCategory(val as ProcessCategory)}>
                 <SelectTrigger>
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
-                  {(Object.entries(PROCESS_CATEGORIES) as [typeof category, string][]).map(([key, label]) => (
+                  {(Object.entries(PROCESS_CATEGORY_LABELS) as [ProcessCategory, string][]).map(([key, label]) => (
                     <SelectItem key={key} value={key}>
                       {label}
                     </SelectItem>

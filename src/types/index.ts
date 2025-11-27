@@ -74,19 +74,11 @@ export interface ProcessCatalogEntry {
   friendly_name: string;
   process_names: string[];
   window_title_patterns: string[];
-  category: 'browsing' | 'work' | 'communication' | 'development' | 'other';
+  category: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment';
   is_active: boolean;
   created_at: string;
   updated_at: string;
 }
-
-export const PROCESS_CATEGORIES = {
-  browsing: 'Браузер',
-  work: 'Работа',
-  communication: 'Коммуникация',
-  development: 'Разработка',
-  other: 'Другое',
-} as const;
 
 
 export interface ActivitySegment {

@@ -12,7 +12,7 @@ import { Pencil, Trash2 } from 'lucide-react';
 import { format } from 'date-fns';
 import { ru } from 'date-fns/locale';
 import { useDeleteProcessCatalog } from '@/hooks/useProcessCatalog';
-import { PROCESS_CATEGORIES } from '@/types';
+import { PROCESS_CATEGORY_LABELS, getCategoryBgClass } from '@/utils/categoryUtils';
 import type { ProcessCatalogEntry } from '@/types';
 
 interface ProcessCatalogTableProps {
@@ -62,8 +62,8 @@ export function ProcessCatalogTable({ entries, onEdit }: ProcessCatalogTableProp
               </div>
             </TableCell>
             <TableCell>
-              <Badge variant="outline">
-                {PROCESS_CATEGORIES[entry.category]}
+              <Badge variant="outline" className={getCategoryBgClass(entry.category)}>
+                {PROCESS_CATEGORY_LABELS[entry.category]}
               </Badge>
             </TableCell>
             <TableCell className="text-sm text-muted-foreground">

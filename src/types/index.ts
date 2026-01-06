@@ -35,14 +35,31 @@ export interface Employee {
 }
 
 // Settings types
-export interface ApplicationCategory {
+export interface CategoryType {
   id: string;
-  process_name: string;
-  process_pattern?: string;
-  category: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment' | 'system';
+  key: string;
+  name: string;
+  color?: string;
+  sort_order?: number;
+  is_active: boolean;
   created_at: string;
   updated_at: string;
-  is_active: boolean;
+}
+
+export interface CreateCategoryType {
+  key: string;
+  name: string;
+  color?: string;
+  sort_order?: number;
+  is_active?: boolean;
+}
+
+export interface UpdateCategoryType {
+  key?: string;
+  name?: string;
+  color?: string;
+  sort_order?: number;
+  is_active?: boolean;
 }
 
 
@@ -65,7 +82,7 @@ export interface ProgramUsage {
   process_name: string;
   friendly_name: string;
   duration_sec: number;
-  category?: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment' | 'system';
+  category?: string;
   window_titles?: string[];
 }
 
@@ -74,10 +91,27 @@ export interface ProcessCatalogEntry {
   friendly_name: string;
   process_names: string[];
   window_title_patterns: string[];
-  category: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment';
+  category_id: string;
+  category?: CategoryType;
   is_active: boolean;
   created_at: string;
   updated_at: string;
+}
+
+export interface CreateProcessCatalogEntry {
+  friendly_name: string;
+  process_names: string[];
+  window_title_patterns: string[];
+  category_id: string;
+  is_active?: boolean;
+}
+
+export interface UpdateProcessCatalogEntry {
+  friendly_name?: string;
+  process_names?: string[];
+  window_title_patterns?: string[];
+  category_id?: string;
+  is_active?: boolean;
 }
 
 
@@ -90,7 +124,7 @@ export interface ActivitySegment {
   window_title: string;
   computer_name: string;
   username: string;
-  category?: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment' | 'system';
+  category?: string;
 }
 
 // Activity types
@@ -102,7 +136,7 @@ export interface ActivityEvent {
   process_name: string;
   duration: number;
   is_active: boolean;
-  category?: 'productive' | 'unproductive' | 'neutral' | 'communication' | 'entertainment' | 'system';
+  category?: string;
 }
 
 export interface ActivitySummary {

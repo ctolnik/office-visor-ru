@@ -1,0 +1,610 @@
+2026-02-06 14:48:49.636262 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 14:48:49.637838 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 14:48:49.639093 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 14:48:49.639389 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 14:48:49.639833 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 14:48:49.640493 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 14:49:00.196341 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 14:49:00.196608 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 14:49:00.196814 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 14:49:00.196991 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 14:49:00.197418 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 14:49:00.198075 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 14:49:37.330040 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 14:49:37.357612 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 14:54:01.759478 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 14:54:01.759756 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 14:54:01.759977 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 14:54:01.760155 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 14:54:01.760543 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 14:54:01.761505 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 14:54:12.325739 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 4 times)
+2026-02-06 14:54:12.326018 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 14:54:12.326230 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 14:54:12.326411 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 14:54:12.326809 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 14:54:12.328522 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 14:54:15.848301 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 14:54:15.875600 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 14:59:12.907620 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 14:59:12.907895 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 14:59:12.908113 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 14:59:12.908288 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 14:59:12.908683 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 14:59:12.909526 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 14:59:23.471809 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 14:59:23.472100 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 14:59:23.472315 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 14:59:23.472493 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 14:59:23.472977 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 14:59:23.473704 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 14:59:48.494914 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 14:59:48.527449 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:04:24.041353 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 15:04:24.041614 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:04:24.041821 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:04:24.041992 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:04:24.042490 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:04:24.043152 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:04:25.982138 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:04:29.600706 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 15:04:29.602102 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:04:29.603502 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:04:29.604725 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:04:29.605961 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:04:29.606978 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:05:21.475191 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:06:34.096838 agentless ERROR: agent_request.c(621): execute_http_by_curl: GET https://[::1]:31004/redfish/v1/Sms/1/Systems/1/EthernetInterfaces/0000:3a:00.0_0000:3b:00.0/Sff/Diagnostic request failed, response code : 401
+2026-02-06 15:09:34.170482 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 15:09:34.170767 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:09:34.170990 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:09:34.171170 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:09:34.172109 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:09:34.172816 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:09:39.724433 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 15:09:39.724703 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:09:39.724908 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:09:39.725593 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:09:39.726171 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:09:39.727628 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:09:57.728221 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:09:57.757896 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:12:49.723334 NetConfig : ERROR: cache_ipv4_info.c(60): cache_gateway_info: strncat_s fail, ret = 162   (repeated 2601 times)
+2026-02-06 15:12:49.723638 NetConfig ERROR: netport.c(734): cache_ipv6_info: snprintf_s fail, ret = -1
+2026-02-06 15:12:52.029091 NetConfig ERROR: cache_ipv4_info.c(60): cache_gateway_info: strncat_s fail, ret = 162
+2026-02-06 15:13:00.230530 NetConfig : ERROR: cache_ipv4_info.c(60): cache_gateway_info: strncat_s fail, ret = 162   (repeated 95 times)
+2026-02-06 15:13:00.230929 NetConfig ERROR: netport.c(734): cache_ipv6_info: snprintf_s fail, ret = -1
+2026-02-06 15:14:41.291957 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 15:14:41.295085 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:14:41.295630 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:14:41.295988 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:14:41.296434 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:14:41.297402 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:14:46.860693 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 15:14:46.861159 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:14:46.861486 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:14:46.861697 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:14:46.862080 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:14:46.862739 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:15:31.567270 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:15:31.597318 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:19:52.427000 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 3 times)
+2026-02-06 15:19:52.427277 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:19:52.427499 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:19:52.427678 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:19:52.428048 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:19:52.428712 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:19:58.001525 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 4 times)
+2026-02-06 15:19:58.001800 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:19:58.002019 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:19:58.002197 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:19:58.002732 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:19:58.004094 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:20:08.964872 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:20:08.995527 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:24:58.569609 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 17 times)
+2026-02-06 15:24:58.570707 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:24:58.571788 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:24:58.572147 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:24:58.572599 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:24:58.573276 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:25:09.135416 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 15:25:09.136257 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:25:09.136521 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:25:09.136703 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:25:09.137091 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:25:09.137853 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:25:41.896890 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:25:41.931374 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:30:09.704812 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 15:30:09.706332 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:30:09.706860 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:30:09.707111 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:30:09.708269 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:30:09.708975 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:30:19.393042 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:30:20.263296 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 15:30:20.264919 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:30:20.266410 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:30:20.267697 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:30:20.268253 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:30:20.269682 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:31:13.851582 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:35:24.837121 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 15:35:24.837392 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:35:24.837602 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:35:24.837786 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:35:24.838205 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:35:24.838932 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:35:35.406602 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 15:35:35.408320 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:35:35.408717 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:35:35.408957 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:35:35.409401 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:35:35.410579 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:35:51.231889 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:35:51.261284 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:40:36.985757 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 15:40:36.986136 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:40:36.986470 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:40:36.986688 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:40:36.987086 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:40:36.988103 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:40:42.546842 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 15:40:42.548252 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:40:42.549818 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:40:42.551097 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:40:42.552332 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:40:42.553038 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:41:05.807589 redfish ERROR: redfish_http.c(3893): handle_action:action fail, ret:403
+2026-02-06 15:41:25.589182 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:41:25.619666 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:45:48.117162 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 15:45:48.118605 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:45:48.119199 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:45:48.119622 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:45:48.120070 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:45:48.120763 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:45:53.688840 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 4 times)
+2026-02-06 15:45:53.690383 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:45:53.691734 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:45:53.692018 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:45:53.692723 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:45:53.693417 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:46:03.482318 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:46:03.514029 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:50:59.256737 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 15:50:59.257014 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:50:59.257225 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:50:59.257400 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:50:59.257796 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:50:59.259570 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:51:04.818364 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 15:51:04.818794 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:51:04.819046 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:51:04.819221 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:51:04.819602 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:51:04.820611 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:51:36.955028 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:51:36.983880 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:56:09.398363 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 15:56:09.402818 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:56:09.403068 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:56:09.403242 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:56:09.404876 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:56:09.405577 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:56:13.903677 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:56:14.978907 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 15:56:14.979178 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 15:56:14.979389 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 15:56:14.979566 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 15:56:14.980075 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 15:56:14.980753 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 15:57:09.477606 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 15:58:54.094063 redfish ERROR: redfish_util.c(1329): get_labels_data: num_of_labels is 1, g_strv_length(str_arr) is 1.
+2026-02-06 15:58:54.094379 redfish ERROR: redfish_util.c(1432): read_history_data_from_file: get data fail, line is 2026/02/01 12:08:.
+2026-02-06 16:01:16.572128 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 16:01:16.572416 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:01:16.572645 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:01:16.572822 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:01:16.574331 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:01:16.575281 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:01:27.131321 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 16:01:27.131602 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:01:27.131826 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:01:27.132009 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:01:27.132413 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:01:27.133094 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:01:48.312818 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:01:48.346078 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:06:27.707376 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 16:06:27.708695 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:06:27.709169 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:06:27.709405 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:06:27.709969 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:06:27.710930 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:06:35.648512 agentless ERROR: agent_request.c(621): execute_http_by_curl: GET https://[::1]:31004/redfish/v1/Sms/1/Systems/1/Summary request failed, response code : 401
+2026-02-06 16:06:38.291312 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 16:06:38.291682 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:06:38.291934 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:06:38.292110 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:06:38.292501 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:06:38.293173 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:07:21.907721 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:07:21.938152 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:11:38.858363 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 16:11:38.862216 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:11:38.862977 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:11:38.860184 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:11:38.860725 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:11:38.861360 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:11:49.435119 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 4 times)
+2026-02-06 16:11:49.435386 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:11:49.435599 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:11:49.435777 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:11:49.436121 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:11:49.436759 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:11:59.666827 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:11:59.697152 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:16:54.005204 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 16:16:54.006541 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:16:54.007088 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:16:54.007355 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:16:54.008442 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:16:54.009155 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:16:59.570228 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 16:16:59.570606 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:16:59.570852 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:16:59.571029 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:16:59.571421 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:16:59.572245 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:17:32.241666 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:17:32.271493 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:22:01.141881 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 16:22:01.142223 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:22:01.142477 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:22:01.142659 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:22:01.143054 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:22:01.143719 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:22:06.710542 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 4 times)
+2026-02-06 16:22:06.710810 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:22:06.711026 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:22:06.711204 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:22:06.712711 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:22:06.714417 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:22:11.098789 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:22:11.117037 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:27:12.286446 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 16:27:12.286705 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:27:12.286912 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:27:12.287082 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:27:12.287565 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:27:12.288242 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:27:17.855862 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 16:27:17.856141 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:27:17.856360 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:27:17.856534 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:27:17.857571 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:27:17.859108 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:27:44.696046 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:27:44.725287 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:32:23.425112 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 11 times)
+2026-02-06 16:32:23.426391 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:32:23.426896 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:32:23.427394 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:32:23.428320 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:32:23.429040 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:32:29.006638 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 16:32:29.006930 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:32:29.007156 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:32:29.007335 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:32:29.008613 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:32:29.009331 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:33:18.229259 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:33:18.261458 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:37:33.594671 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 16:37:33.595021 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:37:33.595238 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:37:33.595416 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:37:33.595827 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:37:33.597174 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:37:44.160041 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 4 times)
+2026-02-06 16:37:44.160417 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:37:44.160658 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:37:44.160830 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:37:44.161225 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:37:44.161918 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:37:55.013681 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:37:55.046658 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:42:45.749195 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 16:42:45.749458 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:42:45.749673 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:42:45.749846 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:42:45.750205 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:42:45.750975 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:42:56.309025 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 16:42:56.309348 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:42:56.309615 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:42:56.309844 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:42:56.310254 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:42:56.310941 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:43:29.290202 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:43:29.319313 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:47:56.884695 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 16:47:56.884976 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:47:56.885200 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:47:56.885374 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:47:56.885903 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:47:56.886913 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:48:06.602196 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:48:07.448128 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 16:48:07.448411 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:48:07.448631 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:48:07.448828 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:48:07.449677 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:48:07.450376 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:49:02.143174 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:53:08.013762 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 16:53:08.014040 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:53:08.014245 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:53:08.014412 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:53:08.014780 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:53:08.015915 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:53:13.574561 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 16:53:13.574829 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:53:13.575037 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:53:13.575228 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:53:13.575746 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:53:13.576388 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:53:39.559427 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:53:39.592493 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:58:18.149143 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 4 times)
+2026-02-06 16:58:18.149454 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:58:18.149716 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:58:18.149932 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:58:18.150366 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:58:18.151055 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:58:23.714976 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 16:58:23.716505 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 16:58:23.717920 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 16:58:23.719239 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 16:58:23.719896 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 16:58:23.720562 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 16:59:11.412680 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 16:59:11.430653 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:03:25.288010 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 16 times)
+2026-02-06 17:03:25.288286 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:03:25.288503 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:03:25.288676 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:03:25.289120 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:03:25.289803 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:03:30.873147 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 4 times)
+2026-02-06 17:03:30.873420 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:03:30.873678 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:03:30.874244 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:03:30.874693 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:03:30.875354 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:03:49.883895 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:03:49.915426 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:06:33.964116 agentless ERROR: agent_request.c(621): execute_http_by_curl: GET https://[::1]:31004/redfish/v1/Sms/1/Systems/1/EthernetInterfaces/0000:19:03.0_0000:1a:00.2/Statistics request failed, response code : 401
+2026-02-06 17:08:36.451030 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 17:08:36.451333 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:08:36.451590 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:08:36.451799 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:08:36.452295 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:08:36.453159 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:08:42.011256 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 17:08:42.011532 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:08:42.011758 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:08:42.011936 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:08:42.012424 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:08:42.013075 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:09:22.822831 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:09:22.853813 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:13:31.732322 NetConfig : ERROR: cache_ipv4_info.c(60): cache_gateway_info: strncat_s fail, ret = 162   (repeated 239 times)
+2026-02-06 17:13:31.733092 NetConfig ERROR: netport.c(734): cache_ipv6_info: snprintf_s fail, ret = -1
+2026-02-06 17:13:35.325016 NetConfig ERROR: cache_ipv4_info.c(60): cache_gateway_info: strncat_s fail, ret = 162
+2026-02-06 17:13:42.577389 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 17:13:42.577664 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:13:42.577881 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:13:42.578057 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:13:42.579452 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:13:42.581083 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:13:53.144924 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 4 times)
+2026-02-06 17:13:53.145204 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:13:53.145425 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:13:53.145600 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:13:53.146251 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:13:53.147042 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:14:00.014383 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:14:00.049463 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:18:53.726961 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 17:18:53.727238 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:18:53.727460 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:18:53.727635 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:18:53.728015 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:18:53.728989 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:19:04.284286 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 17:19:04.284557 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:19:04.284772 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:19:04.284950 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:19:04.285345 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:19:04.286317 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:19:32.981745 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:19:33.009975 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:24:04.853051 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 17:24:04.853328 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:24:04.853546 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:24:04.853723 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:24:04.854191 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:24:04.855089 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:24:10.345407 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:24:15.413653 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 17:24:15.415605 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:24:15.416537 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:24:15.416790 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:24:15.417221 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:24:15.418012 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:25:05.842673 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:29:15.987751 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 17:29:15.988036 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:29:15.988262 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:29:15.988448 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:29:15.988895 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:29:15.989995 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:29:21.563559 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 17:29:21.565127 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:29:21.566496 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:29:21.567665 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:29:21.568205 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:29:21.568914 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:29:43.249738 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:29:43.279283 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:34:27.150266 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 17:34:27.150545 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:34:27.150755 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:34:27.150938 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:34:27.151323 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:34:27.151991 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:34:32.713690 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 17:34:32.715063 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:34:32.716935 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:34:32.718284 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:34:32.719899 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:34:32.721594 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:35:16.071450 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:35:16.096937 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:35:24.577293 redfish ERROR: redfish_util.c(1420): read_history_data_from_file: empty file, file path is /opt/pme/pram/LomCard_bwu_webview_1.dat.
+2026-02-06 17:39:38.295378 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 17:39:38.296677 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:39:38.297146 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:39:38.297451 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:39:38.297896 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:39:38.298580 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:39:43.859865 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 4 times)
+2026-02-06 17:39:43.860245 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:39:43.860489 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:39:43.860766 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:39:43.862240 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:39:43.862952 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:39:53.532360 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:39:53.566453 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:44:49.430687 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 6 times)
+2026-02-06 17:44:49.432178 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:44:49.432731 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:44:49.432985 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:44:49.433640 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:44:49.434341 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:44:54.993355 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 9 times)
+2026-02-06 17:44:54.993641 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:44:54.993965 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:44:54.994142 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:44:54.994526 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:44:54.995212 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:45:26.513887 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:45:26.546867 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:49:55.573271 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 17:49:55.574413 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:49:55.574697 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:49:55.575624 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:49:55.576070 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:49:55.576783 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:50:03.751167 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:50:06.137815 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 17:50:06.138933 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:50:06.139263 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:50:06.139473 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:50:06.139840 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:50:06.140517 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:50:59.233116 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:55:06.701208 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 17:55:06.701484 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:55:06.701695 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:55:06.701869 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:55:06.702651 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:55:06.703384 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:55:17.256504 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 17:55:17.256781 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 17:55:17.257004 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 17:55:17.257178 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 17:55:17.258499 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 17:55:17.259202 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 17:55:36.673941 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 17:55:36.707336 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 18:00:17.822637 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 18:00:17.822921 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 18:00:17.823138 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 18:00:17.823313 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 18:00:17.824787 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 18:00:17.825860 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 18:00:28.376981 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 18:00:28.377250 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 18:00:28.377468 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 18:00:28.377648 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 18:00:28.378150 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 18:00:28.378827 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 18:01:09.615322 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 18:01:09.650032 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 18:05:32.952995 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 18:05:32.953260 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 18:05:32.953701 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 18:05:32.954025 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 18:05:32.954567 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 18:05:32.955259 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 18:05:39.510554 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 4 times)
+2026-02-06 18:05:39.510837 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 18:05:39.511062 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 18:05:39.512738 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 18:05:39.513257 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 18:05:39.514447 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 18:05:46.992630 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 18:05:47.021332 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 18:06:33.250130 agentless ERROR: agent_request.c(621): execute_http_by_curl: GET https://[::1]:31004/redfish/v1/Sms/1/Systems/1/EthernetInterfaces/0000:19:03.0_0000:1a:00.0/Statistics request failed, response code : 401
+2026-02-06 18:10:40.095396 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 10 times)
+2026-02-06 18:10:40.095705 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 18:10:40.095976 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 18:10:40.096190 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 18:10:40.096685 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 18:10:40.097991 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 18:10:45.658227 Snmp : ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal  (repeated 5 times)
+2026-02-06 18:10:45.658503 Snmp ERROR: keyGen.c(146): get_snmp_pwd_key Fail to generate pwdkey Key.ret = (-1)
+2026-02-06 18:10:45.658722 Snmp ERROR: snmp_user_method.c(518): get_snmp_info: Failed to get auth key
+2026-02-06 18:10:45.658901 Snmp ERROR: snmp_user_method.c(1330): AddSnmpUserPassword:1330:get_snmp_info failed!
+2026-02-06 18:10:45.659349 User ERROR: uuser.c(548): Call Snmp.AddSnmpUserPassword return -1
+2026-02-06 18:10:45.660021 User ERROR: syn.c(1205): syn_snmp_passwd:add user's password to snmp faild.ret = -1
+2026-02-06 18:11:13.203468 CpuMem ERROR: npu_dump.c(98): Get the NPU object list failed.
+2026-02-06 18:11:15.077191 PcieSwitch ERROR: pcie_switch.c(208): Dump pcie switch action info failed!
+2026-02-06 18:11:15.080611 PcieSwitch ERROR: pcie_switch.c(214): Dump pcie switch key regs info failed!
+2026-02-06 18:11:15.082485 PcieSwitch ERROR: pcie_switch.c(220): Dump pcie switch eeprom info failed!
+2026-02-06 18:11:15.084645 PcieSwitch ERROR: pcie_switch.c(226): Dump retimer regs info failed!
+2026-02-06 18:11:15.086977 PcieSwitch ERROR: dal_file.c(128): dal_check_real_path:file real path is illegal!
+2026-02-06 18:11:15.088683 PcieSwitch ERROR: pcie_switch.c(107): [dump_switch_obj_info]dal_check_real_path fail, ret = 131087.
+2026-02-06 18:11:16.165798 diagnose ERROR: blackbox.c(1873): prt_sol_arg:begin solread,filename is /dev/shm/systemcom.dat.cur is 0,index is 0,len is 2097152
+2026-02-06 18:11:16.217034 ipmi_app ERROR: ipmbeth_chan_check.c(225): ipmi_app_dump_info end.
+2026-02-06 18:11:16.403616 diagnose ERROR: blackbox.c(1873): prt_sol_arg:begin solread,filename is /dev/shm/bmccom.dat.cur is 0,index is 1,len is 4194304
+2026-02-06 18:11:16.584839 diagnose ERROR: blackbox.c(1873): prt_sol_arg:begin solread,filename is /dev/shm/raidcom.dat.cur is 0,index is 2,len is 524288
+2026-02-06 18:11:16.799468 card_manage ERROR: card_collect_log.c(1127): sl200_card_dump_reg_info: sl200 card is not present
+2026-02-06 18:11:16.799740 card_manage ERROR: card_manage_module.c(704): Dump PcieCard info failed.
+2026-02-06 18:11:16.801346 card_manage ERROR: card_manage_module.c(704): Dump PassThroughCard info failed.
+2026-02-06 18:11:16.834906 card_manage ERROR: card_manage_module.c(763): Dump repeater reg info failed, ret is -1.
+2026-02-06 18:11:16.836229 card_manage ERROR: card_manage_module.c(769): Dump SAS reg info failed, ret is -1.
+2026-02-06 18:11:16.839155 card_manage ERROR: asset_locator.c(1863): nfc_chip_dump_info: Get AssetLocateBoard failed. ret=-2009
+2026-02-06 18:11:17.193691 PowerMgnt ERROR: power_black_box.c(561): [get_psu_black_box_data]:get ps0 blackbox information end
+2026-02-06 18:11:18.272951 PowerMgnt ERROR: power_black_box.c(561): [get_psu_black_box_data]:get ps1 blackbox information end
+2026-02-06 18:11:18.293618 NetConfig : ERROR: cache_ipv4_info.c(60): cache_gateway_info: strncat_s fail, ret = 162   (repeated 95 times)
+2026-02-06 18:11:18.295622 NetConfig ERROR: net_config_dump.c(1026): net_dump_info: net_dump_info start
+2026-02-06 18:11:18.298024 NetConfig ERROR: net_lsw.c(904): dump_all_net_lsw_reg: Get LSWConfig failed
+2026-02-06 18:11:18.299708 NetConfig ERROR: net_config_dump.c(1040): Dump lsw reg info failed
+2026-02-06 18:11:18.426508 NetConfig ERROR: net_config_dump.c(445): __print_ipv4_info: __print_ipv4_backup_ipaddr_info fail, ret = -1
+2026-02-06 18:11:18.459158 NetConfig ERROR: net_config_dump.c(710): __get_ncsi_packets_info: not target businessport
+2026-02-06 18:11:18.752697 redfish ERROR: redfish_provider.c(7031): get memory object failed,ret = -2009, device num = 255
+2026-02-06 18:11:18.773155 PowerMgnt ERROR: power_bbu_module.c(2286): dump_power_export_data_query get BBUModule object list error:-2009
+2026-02-06 18:11:18.777363 PowerMgnt ERROR: power_info.c(2348): onepower-4 protery Protocol module :1
+2026-02-06 18:11:18.777863 PowerMgnt ERROR: power_info.c(2348): onepower-5 protery Protocol module :1
+2026-02-06 18:11:19.397891 PowerMgnt ERROR: power_monitor_schedule.c(125): [init_psu_input_channel]:ps0 channel_tag:0--input_channel_num:1
+2026-02-06 18:11:22.981967 BMC : ERROR: csr_init.c(1658): old_do_decrypt: BIO_flush failed  (repeated 3 times)
+2026-02-06 18:11:22.982235 BMC ERROR: nand_flash.c(1588): dump_get_nandflash_info START !
+2026-02-06 18:11:22.983003 BMC ERROR: nand_flash.c(1613): dump_get_nandflash_info END, result:0!
+2026-02-06 18:11:23.078108 PowerMgnt ERROR: power_monitor_schedule.c(125): [init_psu_input_channel]:ps1 channel_tag:0--input_channel_num:1
+2026-02-06 18:11:25.139242 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal
+2026-02-06 18:11:25.157995 Snmp ERROR: dal_file.c(232): dal_check_real_path2 : resolved path is illegal

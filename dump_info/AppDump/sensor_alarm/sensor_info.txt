@@ -1,0 +1,207 @@
+sensor id  | sensor name      | value      | unit         | status | lnr        | lc         | lnc        | unc      | uc         | unr        | phys   | nhys   | lun   
+0x3        | PCH Temp         | 57.000     | degrees C    | ok     | na         | na         | na         | 86.000   | na         | na         | 2.000  | 2.000  | 0
+0x4        | CPU1 Core Rem    | 48.000     | degrees C    | ok     | na         | na         | na         | na       | na         | na         | 2.000  | 2.000  | 0
+0x5        | CPU2 Core Rem    | 50.000     | degrees C    | ok     | na         | na         | na         | na       | na         | na         | 2.000  | 2.000  | 0
+0x6        | CPU1 DTS         | -47.000    | unspecified  | ok     | na         | na         | na         | -1.000   | na         | na         | 2.000  | 2.000  | 0
+0x7        | CPU2 DTS         | -45.000    | unspecified  | ok     | na         | na         | na         | -1.000   | na         | na         | 2.000  | 2.000  | 0
+0x9        | Cpu1 Margin      | -36.000    | unspecified  | ok     | na         | na         | na         | na       | na         | na         | 2.000  | 2.000  | 0
+0xa        | Cpu2 Margin      | -35.000    | unspecified  | ok     | na         | na         | na         | na       | na         | na         | 2.000  | 2.000  | 0
+0xe        | CPU1 MEM Temp    | 32.000     | degrees C    | ok     | na         | na         | na         | 95.000   | na         | na         | 2.000  | 2.000  | 0
+0xf        | CPU2 MEM Temp    | 33.000     | degrees C    | ok     | na         | na         | na         | 95.000   | na         | na         | 2.000  | 2.000  | 0
+0xb        | SYS 3.3V         | 3.240      | Volts        | ok     | na         | 3.000      | na         | na       | 3.630      | na         | 0.180  | 0.180  | 0
+0xc        | SYS 5V           | 5.050      | Volts        | ok     | na         | 4.550      | na         | na       | 5.500      | na         | 0.250  | 0.250  | 0
+0x12       | SYS 12V_1        | 12.100     | Volts        | ok     | na         | 10.890     | na         | na       | 13.310     | na         | 0.440  | 0.440  | 0
+0xd        | SYS 12V_2        | 12.100     | Volts        | ok     | na         | 10.890     | na         | na       | 13.310     | na         | 0.440  | 0.440  | 0
+0x10       | CPU1 DDR VPP1    | 2.380      | Volts        | ok     | na         | 2.240      | na         | na       | 2.740      | na         | 0.160  | 0.160  | 0
+0x11       | CPU1 DDR VPP2    | 2.380      | Volts        | ok     | na         | 2.240      | na         | na       | 2.740      | na         | 0.160  | 0.160  | 0
+0x13       | CPU2 DDR VPP1    | 2.380      | Volts        | ok     | na         | 2.240      | na         | na       | 2.740      | na         | 0.160  | 0.160  | 0
+0x14       | CPU2 DDR VPP2    | 2.380      | Volts        | ok     | na         | 2.240      | na         | na       | 2.740      | na         | 0.160  | 0.160  | 0
+0x19       | FAN1 Speed       | 5760.000   | RPM          | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x1b       | FAN2 Speed       | 5760.000   | RPM          | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x1d       | FAN3 Speed       | 5760.000   | RPM          | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x1f       | FAN4 Speed       | 5880.000   | RPM          | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x25       | Power            | 408.000    | Watts        | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x15       | CPU Power        | 186.000    | Watts        | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x16       | MEM Power        | 65.000     | Watts        | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x17       | FAN Power        | 21.000     | Watts        | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x18       | Disks Temp       | na         | degrees C    | na     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x23       | HDD MAX Temp     | na         | degrees C    | na     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x24       | SSD MAX Temp     | 24.000     | degrees C    | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x26       | 1711 Core Temp   | 48.000     | degrees C    | ok     | na         | na         | na         | 105.000  | na         | na         | 2.000  | 2.000  | 0
+0x2        | Outlet Temp      | 35.000     | degrees C    | ok     | na         | na         | na         | 75.000   | na         | na         | 2.000  | 2.000  | 0
+0x1        | Inlet Temp       | 19.000     | degrees C    | ok     | na         | na         | na         | 46.000   | 48.000     | na         | 2.000  | 2.000  | 0
+0x21       | Power1           | 192.000    | Watts        | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x27       | PS1 VIN          | 230.000    | Volts        | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x28       | PS1 IIn          | 0.900      | Amps         | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x29       | PS1 IOut         | 14.000     | Amps         | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x2a       | PS1 POut         | 175.000    | Watts        | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x2b       | PS1 Temp         | 48.000     | degrees C    | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x2c       | PS1 Inlet Temp   | 25.000     | degrees C    | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x22       | Power2           | 216.000    | Watts        | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x2d       | PS2 VIN          | 228.000    | Volts        | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x2e       | PS2 IIn          | 1.000      | Amps         | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x2f       | PS2 IOut         | 17.000     | Amps         | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x30       | PS2 POut         | 203.000    | Watts        | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x31       | PS2 Temp         | 46.000     | degrees C    | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x32       | PS2 Inlet Temp   | 22.000     | degrees C    | ok     | na         | na         | na         | na       | na         | na         | 0.000  | 0.000  | 0
+0x33       | CPU1 VCore       | 1.760      | Volts        | ok     | na         | 1.230      | na         | na       | 2.040      | na         | 0.020  | 0.020  | 0
+0x34       | CPU2 VCore       | 1.750      | Volts        | ok     | na         | 1.230      | na         | na       | 2.040      | na         | 0.020  | 0.020  | 0
+0x35       | CPU1 DDR VDDQ    | 1.220      | Volts        | ok     | na         | 1.140      | na         | na       | 1.260      | na         | 0.020  | 0.020  | 0
+0x36       | CPU1 DDR VDDQ2   | 1.220      | Volts        | ok     | na         | 1.140      | na         | na       | 1.260      | na         | 0.020  | 0.020  | 0
+0x37       | CPU2 DDR VDDQ    | 1.220      | Volts        | ok     | na         | 1.140      | na         | na       | 1.260      | na         | 0.020  | 0.020  | 0
+0x38       | CPU2 DDR VDDQ2   | 1.220      | Volts        | ok     | na         | 1.140      | na         | na       | 1.260      | na         | 0.020  | 0.020  | 0
+0x39       | CPU1 VDDQ Temp   | 33.000     | degrees C    | ok     | na         | na         | na         | 120.000  | na         | na         | 2.000  | 2.000  | 0
+0x3a       | CPU2 VDDQ Temp   | 33.000     | degrees C    | ok     | na         | na         | na         | 120.000  | na         | na         | 2.000  | 2.000  | 0
+0x3b       | CPU1 VRD Temp    | 39.000     | degrees C    | ok     | na         | na         | na         | 120.000  | na         | na         | 2.000  | 2.000  | 0
+0x3c       | CPU2 VRD Temp    | 40.000     | degrees C    | ok     | na         | na         | na         | 120.000  | na         | na         | 2.000  | 2.000  | 0
+0x3d       | CPU1 VSA         | 0.880      | Volts        | ok     | na         | 0.450      | na         | na       | 1.210      | na         | 0.020  | 0.020  | 0
+0x3e       | CPU2 VSA         | 0.870      | Volts        | ok     | na         | 0.450      | na         | na       | 1.210      | na         | 0.020  | 0.020  | 0
+0x3f       | CPU1 VCCIO       | 0.990      | Volts        | ok     | na         | 0.840      | na         | na       | 1.160      | na         | 0.020  | 0.020  | 0
+0x40       | CPU2 VCCIO       | 0.990      | Volts        | ok     | na         | 0.840      | na         | na       | 1.160      | na         | 0.020  | 0.020  | 0
+0x41       | PCH VPVNN        | 0.990      | Volts        | ok     | na         | 0.730      | na         | na       | 1.150      | na         | 0.020  | 0.020  | 0
+0x42       | PCH PRIM 1V05    | 1.040      | Volts        | ok     | na         | 0.910      | na         | na       | 1.190      | na         | 0.020  | 0.020  | 0
+0x4b       | PCIe RAID3 Temp  | 57.000     | degrees C    | ok     | na         | na         | na         | 110.000  | na         | na         | 2.000  | 2.000  | 0
+0x4c       | Raid3 BBU Temp   | na         | degrees C    | na     | na         | na         | na         | 55.000   | na         | na         | 2.000  | 2.000  | 0
+0x43       | LOM P1 Link Down | 0x0        | discrete     | 0x8100 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x44       | LOM P2 Link Down | 0x0        | discrete     | 0x8100 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x45       | PCH Status       | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x46       | CPU1 UPI Link    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x47       | CPU1 Prochot     | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x48       | CPU2 UPI Link    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x49       | CPU2 Prochot     | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x4a       | System Notice    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x4d       | System Error     | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x4f       | CPU1 Status      | 0x0        | discrete     | 0x8080 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x50       | CPU2 Status      | 0x0        | discrete     | 0x8080 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x51       | CPU1 Memory      | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x52       | CPU2 Memory      | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x53       | FAN1 Status      | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x54       | FAN2 Status      | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x55       | FAN3 Status      | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x56       | FAN4 Status      | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x57       | DIMM000          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x58       | DIMM001          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x59       | DIMM010          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x5a       | DIMM011          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x5b       | DIMM020          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x5c       | DIMM021          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x5d       | DIMM030          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x5e       | DIMM031          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x5f       | DIMM040          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x60       | DIMM041          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x61       | DIMM050          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x62       | DIMM051          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x63       | DIMM100          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x64       | DIMM101          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x65       | DIMM110          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x66       | DIMM111          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x67       | DIMM120          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x68       | DIMM121          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x69       | DIMM130          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x6a       | DIMM131          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x6b       | DIMM140          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x6c       | DIMM141          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x6d       | DIMM150          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x6e       | DIMM151          | 0x0        | discrete     | 0x8040 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x6f       | RTC Battery      | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x70       | PCIE Status      | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x71       | ACPI State       | 0x0        | discrete     | 0x8001 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x72       | SysFWProgress    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x73       | Power Button     | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x74       | SysRestart       | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x8        | Boot Error       | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x75       | Watchdog2        | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x76       | Mngmnt Health    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x77       | UID Button       | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x78       | PwrOk Sig. Drop  | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x79       | PwrOn TimeOut    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x7a       | PwrCap Status    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x7b       | HDD Backplane    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x7c       | HDD BP Status    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x7d       | Riser1 Card      | 0x0        | discrete     | 0x8002 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x7e       | Riser2 Card      | 0x0        | discrete     | 0x8002 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x7f       | Riser3 Card      | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x80       | SAS Cable        | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x81       | FAN1 Presence    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x82       | FAN2 Presence    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x83       | FAN3 Presence    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x84       | FAN4 Presence    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x85       | RAID Presence    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x86       | CPU Usage        | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x87       | Memory Usage     | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x88       | LCD Status       | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x89       | LCD Presence     | 0x0        | discrete     | 0x8001 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x8a       | PS Redundancy    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x8b       | BMC Boot Up      | 0x0        | discrete     | 0x8002 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x8c       | BMC Time Hopping | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x8d       | NTP Sync Failed  | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x8e       | SEL Status       | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x8f       | Op. Log Full     | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x90       | Sec. Log Full    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x91       | Host Loss        | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x92       | NIC1 Presence    | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x93       | DISK44           | 0x0        | discrete     | 0x8001 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x94       | DISK45           | 0x0        | discrete     | 0x8001 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x95       | DISK46           | 0x0        | discrete     | 0x8001 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x96       | DISK47           | 0x0        | discrete     | 0x8001 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x97       | DISK0            | 0x0        | discrete     | 0x8001 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x98       | DISK1            | 0x0        | discrete     | 0x8001 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x99       | DISK2            | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x9a       | DISK3            | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x9b       | DISK4            | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x9c       | DISK5            | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x9d       | DISK6            | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x9e       | DISK7            | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x9f       | DISK8            | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xa0       | DISK9            | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xa1       | DISK10           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xa2       | DISK11           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xa3       | DISK12           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xa4       | DISK13           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xa5       | DISK14           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xa6       | DISK15           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xa7       | DISK16           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xa8       | DISK17           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xa9       | DISK18           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xaa       | DISK19           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xab       | DISK20           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xac       | DISK21           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xad       | DISK22           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xae       | DISK23           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xaf       | DISK24           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xb0       | DISK40           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xb1       | DISK41           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xb2       | DISK42           | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xb3       | PS1 Status       | 0x0        | discrete     | 0x8001 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xb4       | PS1 Fan Status   | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xb5       | PS1 Temp Status  | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xb6       | PS2 Status       | 0x0        | discrete     | 0x8001 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xb7       | PS2 Fan Status   | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xb8       | PS2 Temp Status  | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xb9       | LOM P3 Link Down | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0xba       | LOM P4 Link Down | 0x0        | discrete     | 0x8100 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+0x4e       | PCIe3 Card BBU   | 0x0        | discrete     | 0x8000 | na         | na         | na         | na       | na         | na         | na     | na     | 0
+
+********** Detailed Voltage Object Information **********
+name                             | value     
+rtc_volt_monitor                 | 99        
+vcc_3v3_monitor                  | 108       
+VPP_2V5_ABC_monitor              | 119       
+VPP_2V5_DEF_monitor              | 119       
+VPP_2V5_GHJ_monitor              | 119       
+VPP_2V5_KLM_monitor              | 119       
+vcc_5v0_monitor                  | 101       
+vcc_12v0_monitor                 | 110       
+vcc_12v0_monitor2                | 110       
+cpu1_volt_monitor                | 176       
+cpu2_volt_monitor                | 175       
+cpu1mem012_volt_monitor          | 122       
+cpu1mem345_volt_monitor          | 122       
+cpu2mem012_volt_monitor          | 122       
+cpu2mem345_volt_monitor          | 122       
+cpu1_vsa_volt_monitor            | 88        
+cpu2_vsa_volt_monitor            | 87        
+cpu1_vccio_volt_monitor          | 99        
+cpu2_vccio_volt_monitor          | 99        
+pch_vpvnn_volt_monitor           | 99        
+pch_prim_volt_monitor            | 104       

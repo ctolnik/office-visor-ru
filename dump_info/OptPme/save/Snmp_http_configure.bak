@@ -1,0 +1,8 @@
+server {
+listen *:80 reuseport;
+listen [::]:80 reuseport;
+server_name localhost;
+location = / {
+    rewrite ^(.*)$  https://$host:443$1 permanent;
+}
+}

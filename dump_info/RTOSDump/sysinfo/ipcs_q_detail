@@ -1,0 +1,297 @@
+
+Message Queue msqid=32768
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2558
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:16 1970  
+
+
+
+Message Queue msqid=65537
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2047	lrpid=2535
+send_time=Fri Feb  6 18:11:59 2026  
+rcv_time=Fri Feb  6 18:11:59 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=98306
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2610
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=131075
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2052	lrpid=2515
+send_time=Fri Feb  6 18:11:59 2026  
+rcv_time=Fri Feb  6 18:11:59 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=163844
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2047	lrpid=2543
+send_time=Fri Feb  6 18:11:56 2026  
+rcv_time=Fri Feb  6 18:11:56 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=196613
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2540
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=229382
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2598
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=262151
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2047	lrpid=2577
+send_time=Fri Feb  6 18:11:59 2026  
+rcv_time=Fri Feb  6 18:11:59 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=294920
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2527
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=327689
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2047	lrpid=2586
+send_time=Fri Feb  6 18:11:58 2026  
+rcv_time=Fri Feb  6 18:11:58 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=360458
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2631
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=393227
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2553
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=425996
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2516
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=458765
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2555
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=491534
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2533
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=524303
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2569
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=557072
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2047	lrpid=2636
+send_time=Fri Feb  6 18:11:59 2026  
+rcv_time=Fri Feb  6 18:11:59 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=589841
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2055	lrpid=2521
+send_time=Thu Feb  5 13:32:15 2026  
+rcv_time=Thu Feb  5 13:32:15 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=622610
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2047	lrpid=2643
+send_time=Fri Feb  6 18:11:59 2026  
+rcv_time=Fri Feb  6 18:11:59 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=655379
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2517
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=688148
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2590
+send_time=Mon Feb  2 18:08:54 2026  
+rcv_time=Mon Feb  2 18:08:54 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=720917
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2047	lrpid=2562
+send_time=Fri Feb  6 13:06:46 2026  
+rcv_time=Fri Feb  6 13:06:46 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=753686
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2547
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=786455
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2541
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=819224
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2589
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=851993
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2619
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:17 1970  
+
+
+
+Message Queue msqid=884762
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2047	lrpid=2544
+send_time=Fri Feb  6 18:11:48 2026  
+rcv_time=Fri Feb  6 18:11:48 2026  
+change_time=Thu Jan  1 00:00:18 1970  
+
+
+
+Message Queue msqid=917531
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2538
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:18 1970  
+
+
+
+Message Queue msqid=950300
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2632
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:18 1970  
+
+
+
+Message Queue msqid=983069
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=2523
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan  1 00:00:18 1970  
+
+
+
+Message Queue msqid=1015838
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=0	lrpid=0
+send_time=Not set                   
+rcv_time=Not set                   
+change_time=Fri Feb  6 05:34:30 2026  
+
+
+
+Message Queue msqid=1048607
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=2018	lrpid=3652
+send_time=Mon Feb  2 18:08:48 2026  
+rcv_time=Mon Feb  2 18:08:48 2026  
+change_time=Thu Jan 29 12:29:51 2026  
+
+
+
+Message Queue msqid=1081376
+uid=0	gid=103	cuid=0	cgid=0	mode=0660
+cbytes=0	qbytes=16384	qnum=0	lspid=0	lrpid=0
+send_time=Not set                   
+rcv_time=Not set                   
+change_time=Fri Feb  6 05:26:25 2026  
+
+

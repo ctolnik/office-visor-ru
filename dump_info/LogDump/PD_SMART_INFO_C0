@@ -1,0 +1,14 @@
+Physical Drive SMART information attached to RAID Controller 0
+
+Device Id                      : 3
+Slot Number                    : 1
+Interface Type                 : SAS
+SMART Health Status            : ASC = 0x00  ASCQ = 0x00
+
+
+Device Id                      : 4
+Slot Number                    : 0
+Interface Type                 : SAS
+SMART Health Status            : ASC = 0x00  ASCQ = 0x00
+
+

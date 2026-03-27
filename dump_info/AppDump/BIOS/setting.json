@@ -1,0 +1,7 @@
+{
+ "BootTypeOrder0": "HardDiskDrive",
+"BootTypeOrder1": "DVDROMDrive",
+"BootTypeOrder2": "PXE",
+"BootTypeOrder3": "Others",
+"BootType": "UEFIBoot" 
+}

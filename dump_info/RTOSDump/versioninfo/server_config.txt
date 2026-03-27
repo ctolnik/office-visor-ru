@@ -1,0 +1,353 @@
+---------------------------------------------------------------------------------Cpu  info----------------------------------------------------------------------------
+slot(col 1), presence(col 2),version(col 3), processor ID(col 4), core count(col 5), thread count(col 6),          memory technology(col 7), L1 cache(col 8), L2 cache(col 9), L3 cache(col 10),          part number(col 11), device name(col 12), location(col 13), SN(col 14)
+Cpu1 , present , Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, 57-06-05-00-FF-FB-EB-BF, 24 cores, 48 threads, 64-bit Capable| Multi-Core| Hardware Thread| Execute Protection| Enhanced Virtualization| Power/Performance Control, 1536 K, 24576 K, 36608 K, 41020896, CPU1, mainboard, 42E6FE277DB5F862
+Cpu2 , present , Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, 57-06-05-00-FF-FB-EB-BF, 24 cores, 48 threads, 64-bit Capable| Multi-Core| Hardware Thread| Execute Protection| Enhanced Virtualization| Power/Performance Control, 1536 K, 24576 K, 36608 K, 41020896, CPU2, mainboard, 42FF1328E5CB908A
+
+--------------------------------------------------------------------------------Memory info----------------------------------------------------------------------------
+slot(col 1), dimm location(col 2), dimm name(col 3),manufacturer(col 4),     size(col 5), speed(col 6), current speed(col 7), memory type(col 8), SN(col 9),     minimum voltage(col 10), rank(col 11), bit width(col 12), memory technology(col 13),     bom number(col 14), part number(col 15),remaining service life(col 16),     firmware version(col 17), medium temp(col 18), controller temp(col 19),     volatile capacity(col 20), persistent capacity(col 21), health(col 22)  
+Memory000 , mainboard, DIMM000, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249AD0, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory001 , mainboard, DIMM001, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249AEA, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory010 , mainboard, DIMM010, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249AB8, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory011 , mainboard, DIMM011, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249AD2, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory020 , mainboard, DIMM020, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249AB9, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory021 , mainboard, DIMM021, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249AE9, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory030 , mainboard, DIMM030, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F2498A6, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory031 , mainboard, DIMM031, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249AD7, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory040 , mainboard, DIMM040, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F2498A8, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory041 , mainboard, DIMM041, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F2498C1, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory050 , mainboard, DIMM050, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249B42, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory051 , mainboard, DIMM051, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F24986D, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory100 , mainboard, DIMM100, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F24A46F, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory101 , mainboard, DIMM101, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249BE5, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory110 , mainboard, DIMM110, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249FEB, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory111 , mainboard, DIMM111, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F24A45C, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory120 , mainboard, DIMM120, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F24A486, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory121 , mainboard, DIMM121, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249865, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory130 , mainboard, DIMM130, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F24A409, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory131 , mainboard, DIMM131, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249D39, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory140 , mainboard, DIMM140, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249C49, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory141 , mainboard, DIMM141, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F24A3C3, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory150 , mainboard, DIMM150, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249D83, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+Memory151 , mainboard, DIMM151, Micron,  65536 MB,  3200 MT/s,  2666 MT/s, DDR4, 3F249D57, 1200 mV, 2 rank, 72 bit, Synchronous| Registered (Buffered), N/A, 36ASF8G72PZ-3G2E1, Unknown, N/A, Unknown, Unknown, Unknown, Unknown, OK
+
+---------------------------------------------------------------------------------Card info----------------------------------------------------------------------------
+Pcie Card Info
+Slot | Vender Id  | Device Id  | Sub Vender Id   | Sub Device Id   | Segment Number  | Bus Number   | Device Number  | Function Number  | Card Desc                                | Board Id   | PCB Version    | CPLD Version   | Sub Card Bom Id  | PartNum 
+1    | 0x8086     | 0x159b     | 0x8086          | 0x0003          | 0x00            | 0x3b         | 0x00           | 0x00             | Ethernet Network Adapter E810-XXV-2      | N/A        | N/A            | N/A            | N/A              | 06310219
+3    | 0x1000     | 0x0016     | 0x1000          | 0x9a61          | 0x00            | 0x5e         | 0x00           | 0x00             | MegaRAID 9460-8i                         | N/A        | N/A            | N/A            | N/A              | N/A     
+4    | 0x8086     | 0x159b     | 0x8086          | 0x0003          | 0x00            | 0x86         | 0x00           | 0x00             | Ethernet Network Adapter E810-XXV-2      | N/A        | N/A            | N/A            | N/A              | 06310219
+
+
+Riser Card Info
+Slot | BoardId                          | Name       | Manufacturer                     | Type                              | PartNum  | PcbVer
+1    | 0x0095                           | BC11PRCG   | Sitronics group JSC              | Riser(X16*1+X8*1)                | 03024PKS | .A    
+2    | 0x0095                           | BC11PRCG   | Sitronics group JSC              | Riser(X16*1+X8*1)                | 03024PKS | .A    
+
+
+HDD Backplane Info
+Slot | BoardId                          | Name       | Manufacturer                     | PCB Ver    | Logic Ver  | Type                                     | Part Num
+5    | 0x00c5                           | BC11RHBC   | Sitronics group JSC              | .C         | 1.15       | 4*2.5 SAS/SATA/NVME, Rear                | 03024BPV 
+1    | 0x0075                           | BC11THBH   | Sitronics group JSC              | .B         | 1.15       | 25*2.5 SAS/SATA, Expander                | 03024MSH 
+
+
+Main board Info
+BoardId                          | Name       | PCB Ver    | Bom Id     | Location        | Device Name     | Part Number     
+0x0017                           | Mainboard  | .A         | 0          | chassis         | Mainboard       | 0302021706      
+
+
+
+---------------------------------------------------------------------------------Fan  info----------------------------------------------------------------------------
+Fan                      | Presence          | PWM      | Speed(RPM)         | Maximum rpm range  | Model             |  PartNum           |  DeviceName        |  Location        
+Fan1           | present           | 45%      | 5760               | 15000              | 02311VSF 8038+    |  02311VSF          |  Fan1              |  chassis          
+Fan2           | present           | 45%      | 5760               | 15000              | 02311VSF 8038+    |  02311VSF          |  Fan2              |  chassis          
+Fan3           | present           | 45%      | 5760               | 15000              | 02311VSF 8038+    |  02311VSF          |  Fan3              |  chassis          
+Fan4           | present           | 45%      | 5760               | 15000              | 02311VSF 8038+    |  02311VSF          |  Fan4              |  chassis          
+
+---------------------------------------------------------------------------------PSU  info----------------------------------------------------------------------------
+Slot   |  presence  |  Manufacturer     |  Type                              |  SN                                |  Version                    |  Rated Power   |  InputMode  |  PartNum           |  DeviceName        |  Vin     
+1      |  present   |  XFUSION          |  PAC2000S12-B1                     |  210231Y019XCNA011542              |  DC:102 PFC:102             |  2000          |  AC        |  0231Y019          |  PSU1              |  231.00  
+2      |  present   |  XFUSION          |  PAC2000S12-B1                     |  210231Y019XCNB004439              |  DC:102 PFC:102             |  2000          |  AC        |  0231Y019          |  PSU2              |  229.00  
+
+--------------------------------------------------------------------------------Storage info----------------------------------------------------------------------------
+Current SmBiosStatus = 3
+==============================
+Current BiosBootStage = 1
+==============================
+RAID Controller #0 Information
+==============================
+Controller Name                               : AVAGO MegaRAID SAS 9460-8i
+Controller Type                               : SAS3508
+Component Name                                : PCIe Card 3 (9460-8i)
+Support Out-of-Band Management                : Yes
+Controller Mode                               : JBOD
+Controller Health                             : Normal
+Firmware Version                              : 5.230.00-3996
+NVDATA Version                                : 5.2300.00-0006
+Hardware Revision                             : N/A
+Memory Size                                   : 2048 MB
+Device Interface                              : SAS_12G
+SAS Address                                   : 500062b210bfed00
+Minimum Strip Size Supported                  : 64 KB
+Maximum Strip Size Supported                  : 1 MB
+Host bus link Width                           : 0 bit(s)/link(s)
+Controller Cache Is Pinned                    : No
+Maintain PD Fail History across Reboot        : No
+Copyback Enabled                              : Yes
+Copyback Enabled on SMART error               : No
+JBOD Enabled                                  : No
+DDR ECC Count                                 : 0
+Primary Boot Device                           : None
+
+BBU Status                                    : Absent
+
+PHY Status                                    : 
+	PHY #0 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #1 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #2 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #3 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #4 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #5 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #6 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #7 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+
+Logical Drive Information
+-------------------------
+No Logical Drive in this controller.
+
+
+Disk Array Information
+--------------------------
+No Disk Array in this controller.
+Physical Drives Information
+--------------------------
+ID                                       : 0
+Device Name                              : Disk0
+Manufacturer                             : SAMSUNG
+Serial Number                            : S5G1NC0TC13245
+Model                                    : MZILT960HBHQ/007
+Firmware Version                         : GXA0
+Health Status                            : Normal
+Firmware State                           : ONLINE(EPD)
+Power State                              : Spun Up
+Media Type                               : SSD
+Interface Type                           : SAS
+Capable Speed                            : 12.0 Gbps
+Negotiated Speed                         : 12.0 Gbps
+Drive Temperature                        : 24
+Capacity                                 : 893.750 GB
+Hot Spare                                : None
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 99%
+Power-On Hours                           : 18918
+SAS Address(0)                           : 5002538b72cd1a02
+SAS Address(1)                           : 0000000000000000
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : 0
+Other Error Count                        : 0
+
+
+
+ID                                       : 1
+Device Name                              : Disk1
+Manufacturer                             : SAMSUNG
+Serial Number                            : S5G1NC0TC14292
+Model                                    : MZILT960HBHQ/007
+Firmware Version                         : GXA0
+Health Status                            : Normal
+Firmware State                           : ONLINE(EPD)
+Power State                              : Spun Up
+Media Type                               : SSD
+Interface Type                           : SAS
+Capable Speed                            : 12.0 Gbps
+Negotiated Speed                         : 12.0 Gbps
+Drive Temperature                        : 24
+Capacity                                 : 893.750 GB
+Hot Spare                                : None
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 99%
+Power-On Hours                           : 18918
+SAS Address(0)                           : 5002538b72cd87d2
+SAS Address(1)                           : 0000000000000000
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : 0
+Other Error Count                        : 0
+
+
+
+RAID Controller #1 Information
+==============================
+Controller Name                               : MD RAID
+Controller Type                               : MD RAID
+Component Name                                : MD RAID
+Support Out-of-Band Management                : No
+Physical Drives Information
+--------------------------
+None of physical drives is in position.
+Pass Through Drives Information
+==============================
+ID                                       : 44
+Device Name                              : Disk44
+Manufacturer                             : YunHight
+Serial Number                            : S02U10A2390001CP
+Model                                    : YPCB1D004T1KT0S00
+Firmware Version                         : YHT0101
+Health Status                            : Normal
+Firmware State                           : N/A
+Power State                              : N/A
+Media Type                               : SSD
+Interface Type                           : PCIe
+Capable Speed                            : 64.0 Gbps
+Negotiated Speed                         : 32.0 Gbps
+Drive Temperature                        : 36
+Capacity                                 : 3.493 TB
+Hot Spare                                : N/A
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 100%
+Power-On Hours                           : 16040
+SAS Address(0)                           : N/A
+SAS Address(1)                           : N/A
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : N/A
+Other Error Count                        : N/A
+
+
+
+ID                                       : 45
+Device Name                              : Disk45
+Manufacturer                             : YunHight
+Serial Number                            : S02U10A23900015C
+Model                                    : YPCB1D004T1KT0S00
+Firmware Version                         : YHT0101
+Health Status                            : Normal
+Firmware State                           : N/A
+Power State                              : N/A
+Media Type                               : SSD
+Interface Type                           : PCIe
+Capable Speed                            : 64.0 Gbps
+Negotiated Speed                         : 32.0 Gbps
+Drive Temperature                        : 38
+Capacity                                 : 3.493 TB
+Hot Spare                                : N/A
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 100%
+Power-On Hours                           : 16040
+SAS Address(0)                           : N/A
+SAS Address(1)                           : N/A
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : N/A
+Other Error Count                        : N/A
+
+
+
+ID                                       : 46
+Device Name                              : Disk46
+Manufacturer                             : YunHight
+Serial Number                            : S02U10A2390001AJ
+Model                                    : YPCB1D004T1KT0S00
+Firmware Version                         : YHT0101
+Health Status                            : Normal
+Firmware State                           : N/A
+Power State                              : N/A
+Media Type                               : SSD
+Interface Type                           : PCIe
+Capable Speed                            : 64.0 Gbps
+Negotiated Speed                         : 32.0 Gbps
+Drive Temperature                        : 38
+Capacity                                 : 3.493 TB
+Hot Spare                                : N/A
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 100%
+Power-On Hours                           : 16040
+SAS Address(0)                           : N/A
+SAS Address(1)                           : N/A
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : N/A
+Other Error Count                        : N/A
+
+
+
+ID                                       : 47
+Device Name                              : Disk47
+Manufacturer                             : YunHight
+Serial Number                            : S02U10A23900018A
+Model                                    : YPCB1D004T1KT0S00
+Firmware Version                         : YHT0101
+Health Status                            : Normal
+Firmware State                           : N/A
+Power State                              : N/A
+Media Type                               : SSD
+Interface Type                           : PCIe
+Capable Speed                            : 64.0 Gbps
+Negotiated Speed                         : 32.0 Gbps
+Drive Temperature                        : 37
+Capacity                                 : 3.493 TB
+Hot Spare                                : N/A
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 100%
+Power-On Hours                           : 16040
+SAS Address(0)                           : N/A
+SAS Address(1)                           : N/A
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : N/A
+Other Error Count                        : N/A
+
+
+

@@ -1,0 +1,12 @@
+Filesystem           1K-blocks      Used Available Use% Mounted on
+/dev/nvm_active         364681    143381    197953  42% /
+tmpfs                   417524         0    417524   0% /dev
+tmpfs                   417524     27484    390040   7% /dev/shm
+none                     98304      5512     92792   6% /tmp
+/dev/mmcblk0p1          999320     87748    842760   9% /data
+/dev/mmcblk0gp3         122835     14744     98917  13% /data/backup
+/dev/pramdisk0           11891      2804      9087  24% /opt/pme/pram
+/dev/loop0               45905     40396      2191  95% /opt/pme/extern/profile
+/dev/loop1               13293      9344      2989  76% /opt/pme/extern/web
+/dev/mapper/mmcblksp   3578016   1633564   1944452  46% /data/sp
+/dev/mmcblk0p5          313940     70140    243800  22% /data/ibma

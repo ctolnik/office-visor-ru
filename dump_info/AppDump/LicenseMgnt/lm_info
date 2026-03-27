@@ -1,0 +1,24 @@
+
+----- ALM Info -----
+ALM Version : AdaptiveLMV100R005C10SPC056
+
+----- Device Info -----
+Product ESN : 23CB271817990EF1D4FFA8F94E08FC2A2D311C80
+
+----- License Info -----
+License Status : Undefined
+License Revoke Ticket : 
+
+----- License FeatureKey Info -----
+Data Acquisition :
+    CurrentState : Undefined
+    ControlValue : 0
+    RemoteControlValue : 0
+
+----- License Alarm Info -----
+RemainGraceDays : 0
+RemainCommissioningDays : 0
+ProductESNInvalid : 0
+FileError : 255
+ProductESNNotMatch : 255
+ProductVerNotMatch : 255

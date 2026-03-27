@@ -1,0 +1,290 @@
+Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       
+tcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN      
+tcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN      
+tcp        0      0 127.0.0.1:8210          0.0.0.0:*               LISTEN      
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      
+tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      
+tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      
+tcp        0      0 127.0.0.1:30080         0.0.0.0:*               LISTEN      
+tcp        0      0 127.0.0.1:30081         0.0.0.0:*               LISTEN      
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50094         TIME_WAIT   
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50096         TIME_WAIT   
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50084         TIME_WAIT   
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50068         TIME_WAIT   
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50088         TIME_WAIT   
+tcp        0      0 127.0.0.1:50076         127.0.0.1:30080         TIME_WAIT   
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50080         TIME_WAIT   
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50082         TIME_WAIT   
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50090         TIME_WAIT   
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50070         TIME_WAIT   
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50092         TIME_WAIT   
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50078         TIME_WAIT   
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50072         TIME_WAIT   
+tcp        0      0 127.0.0.1:30080         127.0.0.1:50086         TIME_WAIT   
+tcp        0      0 127.0.0.1:50074         127.0.0.1:30080         TIME_WAIT   
+tcp        0      0 :::80                   :::*                    LISTEN      
+tcp        0      0 :::80                   :::*                    LISTEN      
+tcp        0      0 :::8208                 :::*                    LISTEN      
+tcp        0      0 :::2198                 :::*                    LISTEN      
+tcp        0      0 :::22                   :::*                    LISTEN      
+tcp        0      0 :::2199                 :::*                    LISTEN      
+tcp        0      0 ::1:40443               :::*                    LISTEN      
+tcp        0      0 :::443                  :::*                    LISTEN      
+tcp        0      0 ::1:40443               :::*                    LISTEN      
+tcp        0      0 :::443                  :::*                    LISTEN      
+tcp        0      0 ::1:31004               :::*                    LISTEN      
+tcp        0      0 2a02:5501:0:2005:3673:79ff:fe2d:9f0f:443 2a02:5501:33:2:e72e:a50b:39a2:a401:51240 ESTABLISHED 
+tcp        0      0 ::1:46348               ::1:31004               ESTABLISHED 
+tcp        0      0 ::1:46304               ::1:31004               TIME_WAIT   
+tcp        0      0 2a02:5501:0:2005:3673:79ff:fe2d:9f0f:33094 2a02:5501:0:6001::2:5140 ESTABLISHED 
+tcp        0      0 ::1:31004               ::1:46348               ESTABLISHED 
+tcp        0      0 2a02:5501:0:2005:3673:79ff:fe2d:9f0f:37389 2a02:5501:0:6001::2:5140 ESTABLISHED 
+udp        0      0 0.0.0.0:1900            0.0.0.0:*                           
+udp        0      0 10.77.232.2:161         0.0.0.0:*                           
+udp        0      0 :::1900                 :::*                                
+udp        0      0 ::1:36735               ::1:623                 ESTABLISHED 
+udp        0      0 :::623                  :::*                                
+udp        0      0 :::664                  :::*                                
+udp        0      0 :::161                  :::*                                
+udp        0      0 ::1:47317               ::1:664                 ESTABLISHED 
+udp        0      0 ::1:31000               :::*                                
+udp        0      0 ::1:31001               :::*                                
+udp        0      0 ::1:31002               :::*                                
+udp        0      0 ::1:31003               :::*                                
+Active UNIX domain sockets (servers and established)
+Proto RefCnt Flags       Type       State         I-Node Path
+unix  2      [ ACC ]     STREAM     LISTENING       3856 /opt/pme/pram/pme_rpc/50000
+unix  2      [ ACC ]     STREAM     LISTENING       7891 /opt/pme/pram/pme_rpc/50013
+unix  2      [ ACC ]     STREAM     LISTENING       7898 /opt/pme/pram/pme_rpc/50009
+unix  2      [ ACC ]     STREAM     LISTENING       8482 /opt/pme/pram/pme_rpc/50015
+unix  2      [ ACC ]     STREAM     LISTENING       7944 /opt/pme/pram/pme_rpc/50004
+unix  2      [ ACC ]     STREAM     LISTENING       7064 /opt/pme/pram/pme_rpc/50020
+unix  2      [ ACC ]     STREAM     LISTENING       6082 /opt/pme/pram/pme_rpc/50030
+unix  2      [ ACC ]     STREAM     LISTENING       6087 /opt/pme/pram/pme_rpc/50018
+unix  2      [ ACC ]     STREAM     LISTENING       9219 /opt/pme/pram/pme_rpc/50024
+unix  2      [ ACC ]     STREAM     LISTENING       9225 /opt/pme/pram/pme_rpc/50006
+unix  2      [ ACC ]     STREAM     LISTENING       8137 /opt/pme/pram/pme_rpc/50005
+unix  2      [ ACC ]     STREAM     LISTENING       9231 /opt/pme/pram/pme_rpc/50012
+unix  2      [ ACC ]     STREAM     LISTENING       8142 /opt/pme/pram/pme_rpc/50028
+unix  2      [ ACC ]     STREAM     LISTENING       8158 /opt/pme/pram/pme_rpc/50001
+unix  2      [ ACC ]     STREAM     LISTENING       8720 /opt/pme/pram/pme_rpc/50025
+unix  2      [ ACC ]     STREAM     LISTENING       9239 /opt/pme/pram/pme_rpc/50007
+unix  2      [ ACC ]     STREAM     LISTENING       8747 /opt/pme/pram/pme_rpc/50003
+unix  2      [ ACC ]     STREAM     LISTENING       8787 /opt/pme/pram/pme_rpc/50026
+unix  2      [ ACC ]     STREAM     LISTENING       8821 /opt/pme/pram/pme_rpc/50011
+unix  2      [ ACC ]     STREAM     LISTENING      11479 /opt/pme/pram/pme_rpc/50002
+unix  2      [ ACC ]     STREAM     LISTENING       9380 /opt/pme/pram/pme_rpc/50029
+unix  2      [ ACC ]     STREAM     LISTENING      11637 /opt/pme/pram/pme_rpc/50008
+unix  2      [ ACC ]     STREAM     LISTENING      11029 /opt/pme/pram/pme_rpc/50023
+unix  2      [ ACC ]     STREAM     LISTENING      11034 /opt/pme/pram/pme_rpc/50021
+unix  2      [ ACC ]     STREAM     LISTENING      11723 /opt/pme/pram/pme_rpc/50017
+unix  2      [ ACC ]     STREAM     LISTENING       9398 /opt/pme/pram/pme_rpc/50019
+unix  2      [ ACC ]     STREAM     LISTENING      12902 /opt/pme/pram/pme_rpc/50016
+unix  2      [ ACC ]     STREAM     LISTENING      12934 /opt/pme/pram/pme_rpc/50010
+unix  2      [ ACC ]     STREAM     LISTENING      11801 /opt/pme/pram/pme_rpc/50014
+unix  2      [ ACC ]     STREAM     LISTENING      11115 /opt/pme/pram/pme_rpc/50022
+unix  2      [ ACC ]     STREAM     LISTENING       9546 /opt/pme/pram/pme_rpc/50027
+unix  2      [ ACC ]     STREAM     LISTENING      11204 /opt/pme/pram/maint_debug/33333.md
+unix  2      [ ACC ]     STREAM     LISTENING       5522 /var/run/syslog-ng/syslog-ng.ctl
+unix  2      [ ACC ]     STREAM     LISTENING       5519 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       8783 
+unix  3      [ ]         STREAM     CONNECTED     135826741 
+unix  3      [ ]         STREAM     CONNECTED       5525 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       9235 
+unix  3      [ ]         STREAM     CONNECTED       8140 
+unix  3      [ ]         STREAM     CONNECTED       9237 
+unix  3      [ ]         STREAM     CONNECTED       6080 
+unix  3      [ ]         STREAM     CONNECTED       7889 
+unix  3      [ ]         STREAM     CONNECTED       5577 
+unix  3      [ ]         STREAM     CONNECTED      11112 
+unix  3      [ ]         STREAM     CONNECTED       7943 
+unix  3      [ ]         STREAM     CONNECTED       5035 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       5003 /dev/log
+unix  3      [ ]         STREAM     CONNECTED      11633 
+unix  3      [ ]         STREAM     CONNECTED       8156 
+unix  3      [ ]         STREAM     CONNECTED       8786 
+unix  3      [ ]         STREAM     CONNECTED       4894 
+unix  3      [ ]         STREAM     CONNECTED       9395 
+unix  3      [ ]         STREAM     CONNECTED      11478 
+unix  3      [ ]         STREAM     CONNECTED       5027 /dev/log
+unix  3      [ ]         STREAM     CONNECTED     1704237 
+unix  3      [ ]         STREAM     CONNECTED      11114 
+unix  3      [ ]         STREAM     CONNECTED       5025 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       7894 
+unix  3      [ ]         STREAM     CONNECTED       3853 
+unix  3      [ ]         STREAM     CONNECTED       9218 
+unix  3      [ ]         STREAM     CONNECTED       5023 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       4991 /dev/log
+unix  3      [ ]         STREAM     CONNECTED      11635 
+unix  3      [ ]         STREAM     CONNECTED       7167 
+unix  3      [ ]         STREAM     CONNECTED       5048 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       6078 
+unix  3      [ ]         STREAM     CONNECTED       7895 
+unix  3      [ ]         STREAM     CONNECTED       3854 
+unix  3      [ ]         STREAM     CONNECTED       6293 
+unix  3      [ ]         STREAM     CONNECTED      12899 
+unix  3      [ ]         STREAM     CONNECTED       7887 
+unix  3      [ ]         STREAM     CONNECTED       5037 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       4895 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       9545 
+unix  3      [ ]         STREAM     CONNECTED      12901 
+unix  3      [ ]         STREAM     CONNECTED       5019 /dev/log
+unix  3      [ ]         STREAM     CONNECTED      11799 
+unix  3      [ ]         STREAM     CONNECTED       9217 
+unix  3      [ ]         STREAM     CONNECTED       8481 
+unix  3      [ ]         STREAM     CONNECTED       5575 
+unix  3      [ ]         STREAM     CONNECTED       6085 
+unix  3      [ ]         STREAM     CONNECTED       7060 
+unix  3      [ ]         STREAM     CONNECTED       4989 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       9230 
+unix  3      [ ]         STREAM     CONNECTED       8155 
+unix  3      [ ]         STREAM     CONNECTED      11475 
+unix  3      [ ]         STREAM     CONNECTED      21050 
+unix  3      [ ]         STREAM     CONNECTED       9396 
+unix  3      [ ]         STREAM     CONNECTED       8717 
+unix  3      [ ]         STREAM     CONNECTED       8154 
+unix  3      [ ]         STREAM     CONNECTED       5006 
+unix  3      [ ]         STREAM     CONNECTED       9544 
+unix  3      [ ]         STREAM     CONNECTED       8785 
+unix  3      [ ]         STREAM     CONNECTED       8157 
+unix  3      [ ]         STREAM     CONNECTED       8819 
+unix  3      [ ]         STREAM     CONNECTED       6217 
+unix  3      [ ]         STREAM     CONNECTED       6079 
+unix  3      [ ]         STREAM     CONNECTED       8138 
+unix  3      [ ]         STREAM     CONNECTED       7888 
+unix  3      [ ]         STREAM     CONNECTED       3851 
+unix  3      [ ]         STREAM     CONNECTED       9543 
+unix  3      [ ]         STREAM     CONNECTED       5007 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       3849 
+unix  3      [ ]         STREAM     CONNECTED       6212 
+unix  3      [ ]         STREAM     CONNECTED      11720 
+unix  3      [ ]         STREAM     CONNECTED       4999 /dev/log
+unix  3      [ ]         STREAM     CONNECTED      11033 
+unix  3      [ ]         STREAM     CONNECTED       9227 
+unix  3      [ ]         STREAM     CONNECTED      11028 
+unix  3      [ ]         STREAM     CONNECTED      12931 
+unix  3      [ ]         STREAM     CONNECTED       7942 
+unix  3      [ ]         STREAM     CONNECTED       5523 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       7061 
+unix  3      [ ]         STREAM     CONNECTED      12930 
+unix  3      [ ]         STREAM     CONNECTED       9238 
+unix  3      [ ]         STREAM     CONNECTED       7897 
+unix  3      [ ]         STREAM     CONNECTED       5050 /dev/log
+unix  3      [ ]         STREAM     CONNECTED      11032 
+unix  3      [ ]         STREAM     CONNECTED       9222 
+unix  3      [ ]         STREAM     CONNECTED       4995 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       6084 
+unix  3      [ ]         STREAM     CONNECTED       8135 
+unix  3      [ ]         STREAM     CONNECTED       5021 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       9542 
+unix  3      [ ]         STREAM     CONNECTED       7168 
+unix  3      [ ]         STREAM     CONNECTED      11477 
+unix  3      [ ]         STREAM     CONNECTED       4891 
+unix  3      [ ]         STREAM     CONNECTED       8818 
+unix  3      [ ]         STREAM     CONNECTED       9221 
+unix  3      [ ]         STREAM     CONNECTED       5581 
+unix  3      [ ]         STREAM     CONNECTED       5012 
+unix  3      [ ]         STREAM     CONNECTED       6225 
+unix  3      [ ]         STREAM     CONNECTED       9394 
+unix  3      [ ]         STREAM     CONNECTED      53371 
+unix  3      [ ]         STREAM     CONNECTED       6233 
+unix  3      [ ]         STREAM     CONNECTED      11721 
+unix  3      [ ]         STREAM     CONNECTED       8743 
+unix  3      [ ]         STREAM     CONNECTED       5013 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       5579 
+unix  3      [ ]         STREAM     CONNECTED       3847 
+unix  3      [ ]         STREAM     CONNECTED      11026 
+unix  3      [ ]         STREAM     CONNECTED       3845 
+unix  3      [ ]         STREAM     CONNECTED       6243 
+unix  3      [ ]         STREAM     CONNECTED       9223 
+unix  3      [ ]         STREAM     CONNECTED       8479 
+unix  3      [ ]         STREAM     CONNECTED       4994 
+unix  3      [ ]         STREAM     CONNECTED     1702406 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       6083 
+unix  3      [ ]         STREAM     CONNECTED      12932 
+unix  3      [ ]         STREAM     CONNECTED       9236 
+unix  3      [ ]         STREAM     CONNECTED       7896 
+unix  3      [ ]         STREAM     CONNECTED       3855 
+unix  3      [ ]         STREAM     CONNECTED      12898 
+unix  3      [ ]         STREAM     CONNECTED      11722 
+unix  3      [ ]         STREAM     CONNECTED       8480 
+unix  3      [ ]         STREAM     CONNECTED       5031 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       5041 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       8718 
+unix  3      [ ]         STREAM     CONNECTED       8745 
+unix  3      [ ]         STREAM     CONNECTED      11797 
+unix  3      [ ]         STREAM     CONNECTED       8746 
+unix  3      [ ]         STREAM     CONNECTED       6238 
+unix  3      [ ]         STREAM     CONNECTED      53370 
+unix  3      [ ]         STREAM     CONNECTED       8136 
+unix  3      [ ]         STREAM     CONNECTED       5585 
+unix  3      [ ]         STREAM     CONNECTED       5033 /dev/log
+unix  3      [ ]         STREAM     CONNECTED      11025 
+unix  3      [ ]         STREAM     CONNECTED       5009 /dev/log
+unix  3      [ ]         STREAM     CONNECTED      11719 
+unix  3      [ ]         STREAM     CONNECTED       3843 
+unix  3      [ ]         STREAM     CONNECTED       8784 
+unix  3      [ ]         STREAM     CONNECTED       4998 
+unix  3      [ ]         STREAM     CONNECTED      11031 
+unix  3      [ ]         STREAM     CONNECTED      11634 
+unix  3      [ ]         STREAM     CONNECTED       5017 /dev/log
+unix  3      [ ]         STREAM     CONNECTED     135826742 
+unix  3      [ ]         STREAM     CONNECTED       9228 
+unix  3      [ ]         STREAM     CONNECTED       6081 
+unix  3      [ ]         STREAM     CONNECTED       9376 
+unix  3      [ ]         STREAM     CONNECTED       7063 
+unix  3      [ ]         STREAM     CONNECTED       7940 
+unix  3      [ ]         STREAM     CONNECTED       9378 
+unix  3      [ ]         STREAM     CONNECTED       7890 
+unix  3      [ ]         STREAM     CONNECTED       5044 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       6257 
+unix  3      [ ]         STREAM     CONNECTED      11798 
+unix  3      [ ]         STREAM     CONNECTED       5040 
+unix  3      [ ]         STREAM     CONNECTED      11111 
+unix  3      [ ]         STREAM     CONNECTED       9397 
+unix  3      [ ]         STREAM     CONNECTED       9377 
+unix  3      [ ]         STREAM     CONNECTED      12933 
+unix  3      [ ]         STREAM     CONNECTED       5015 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       5053 
+unix  3      [ ]         STREAM     CONNECTED       8744 
+unix  3      [ ]         STREAM     CONNECTED       5587 
+unix  3      [ ]         STREAM     CONNECTED       6086 
+unix  3      [ ]         STREAM     CONNECTED       7062 
+unix  3      [ ]         STREAM     CONNECTED       9379 
+unix  3      [ ]         STREAM     CONNECTED       8133 
+unix  3      [ ]         STREAM     CONNECTED       5583 
+unix  3      [ ]         STREAM     CONNECTED       8716 
+unix  3      [ ]         STREAM     CONNECTED       8478 
+unix  3      [ ]         STREAM     CONNECTED       5043 /dev/log
+unix  3      [ ]         STREAM     CONNECTED      53372 
+unix  3      [ ]         STREAM     CONNECTED      53373 
+unix  3      [ ]         STREAM     CONNECTED      11800 
+unix  3      [ ]         STREAM     CONNECTED       8141 
+unix  3      [ ]         STREAM     CONNECTED       8820 
+unix  3      [ ]         STREAM     CONNECTED       8817 
+unix  3      [ ]         STREAM     CONNECTED       8139 
+unix  3      [ ]         STREAM     CONNECTED      11476 
+unix  3      [ ]         STREAM     CONNECTED       5001 /dev/log
+unix  3      [ ]         STREAM     CONNECTED     150799 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       4987 /dev/log
+unix  3      [ ]         STREAM     CONNECTED     149438 
+unix  3      [ ]         STREAM     CONNECTED      11030 
+unix  3      [ ]         STREAM     CONNECTED      21049 
+unix  3      [ ]         STREAM     CONNECTED       8134 
+unix  3      [ ]         STREAM     CONNECTED       5056 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       5029 /dev/log
+unix  3      [ ]         STREAM     CONNECTED       3852 
+unix  3      [ ]         STREAM     CONNECTED       5054 /dev/log
+unix  3      [ ]         STREAM     CONNECTED      11636 
+unix  3      [ ]         STREAM     CONNECTED       6279 
+unix  3      [ ]         STREAM     CONNECTED      11113 
+unix  3      [ ]         STREAM     CONNECTED       8719 
+unix  3      [ ]         STREAM     CONNECTED       5047 
+unix  3      [ ]         STREAM     CONNECTED       6265 
+unix  3      [ ]         STREAM     CONNECTED       9224 
+unix  3      [ ]         STREAM     CONNECTED       7941 
+unix  3      [ ]         STREAM     CONNECTED       3832 
+unix  3      [ ]         STREAM     CONNECTED      12900 
+unix  3      [ ]         STREAM     CONNECTED      11027 
+unix  3      [ ]         STREAM     CONNECTED       9229 

@@ -1,0 +1,78 @@
+           CPU0       CPU1       CPU2       CPU3       
+  3:  417145201  428170493  418872746  417564787     GICv3  30 Level     arch_timer
+  7:          0          0          0          0     GICv3  23 Level     arm-pmu
+  8:        446          0          0          0     GICv3  90 Level     serial
+  9:          0          0          0          0     GICv3  91 Level     hisi_uart_irq3
+ 10:         56          0          0          0     GICv3  92 Level     hisi_uart_irq4
+ 11:    2637142          0          0          0     GICv3  93 Level     hisi_uart_irq5
+ 12:          0          0          0          0     GICv3  94 Level     hisi_uart_irq6
+ 13:          0          0          0          0     GICv3  95 Level     hisi_uart_irq7
+ 14:      23727          0          0          0     GICv3 175 Level     hitmr_irq0
+ 15:          0          0          0          0     GICv3 176 Level     hitmr_irq1
+ 16:          0          0          0          0     GICv3 177 Level     hitmr_irq2
+ 17:          0          0          0          0     GICv3 178 Level     hitmr_irq3
+ 18:          0          0          0          0     GICv3 179 Level     hitmr_irq4
+ 19:          0          0          0          0     GICv3 180 Level     hitmr_irq5
+ 21:          0          0          0          0     GICv3  75 Level     cpll dlock interrupt
+ 22:          0          0          0          0     GICv3  76 Level     pll0 dlock interrupt
+ 23:          0          0          0          0     GICv3  77 Level     pll1 dlock interrupt
+ 24:          0          0          0          0     GICv3  78 Level     pll2 dlock interrupt
+ 25:          0          0          0          0     GICv3 251 Level     dac dlock interrupt
+ 26:          1          0          0          0     GICv3 211 Level     subsys_rst_int5
+ 27:          1          0          0          0     GICv3 256 Level     subsys_rst_int6
+ 34:          0          0          0          0     GICv3 181 Level     gpio_irq0
+ 35:          0          0          0          0     GICv3 182 Level     gpio_irq1
+ 36:          0          0          0          0     GICv3 183 Level     gpio_irq2
+ 37:          0          0          0          0     GICv3 184 Level     gpio_irq3
+ 38:          0          0          0          0     GICv3 185 Level     gpio_irq4
+ 40:         14          0          0          0     GICv3 105 Level     i2c1
+ 41:   85372005          0          0          0     GICv3 106 Level     i2c2
+ 42:  260746311          0          0          0     GICv3 107 Level     i2c3
+ 43:    5960280          0          0          0     GICv3 108 Level     i2c4
+ 44: 1263670669          0          0          0     GICv3 109 Level     i2c5
+ 45:   36846747          0          0          0     GICv3 110 Level     i2c6
+ 46:   39133677          0          0          0     GICv3 111 Level     i2c7
+ 57:          0          0          0          0     GICv3 146 Level     hispi_irq0
+ 58:          0          0          0          0     GICv3 171 Level     hispi_irq1
+ 59:          0          0          0          0     GICv3 147 Level     pwm
+ 60:          0          0          0          0     GICv3 173 Level     pwm
+ 61:   21963670          0          0          0     GICv3 164 Level     ipmb0
+ 62:          0          0          0          0     GICv3 165 Level     ipmb1
+ 63:          0          0          0          0     GICv3 166 Level     ipmb2
+ 64:          0          0          0          0     GICv3 167 Level     ipmb3
+ 66:          0          0          0          0     GICv3 159 Level     peci
+ 78:       2425          0          0          0     GICv3 156 Level     bt0
+ 79:          0          0          0          0     GICv3 157 Level     bt1
+ 82:          0          0          0          0     GICv3 162 Level     sol1
+ 84:          0          0          0          0     GICv3  96 Level     sol2
+ 85:          0          0          0          0     GICv3  97 Level     sol3
+ 86:          0          0          0          0     GICv3  98 Level     sol4
+ 89:          0          0          0          0     GICv3  80 Level     SGPIO0
+ 90:          0          0          0          0     GICv3  81 Level     SGPIO1
+ 91:          0          0          0          0     GICv3  67 Level     ADC0
+ 92:          0          0          0          0     GICv3  68 Level     ADC1
+ 93:          0          0          0          0     GICv3 143 Level     localbus
+ 98:          0          0          0          0     GICv3 169 Level     mdio
+ 99:   15238615          0          0          0     GICv3  84 Level     cd00000.gmac
+100:          1          0          0          0     GICv3  85 Level     cd00000.gmac
+101:    7729877          0          0          0     GICv3  86 Level     cd00000.gmac
+102:          0          0          0          0     GICv3  87 Level     cd00000.gmac
+103:    5525697          0          0          0     GICv3 168 Level     8630000.mmc
+105:          0          0          0          0     GICv3 219 Level     usb_ram0
+106:        389          0          0          0     GICv3 216 Level     dwc3
+107:          0          0          0          0     GICv3 220 Level     usb_ram1
+109:          0          0          0          0     GICv3 221 Level     usb_ram2
+111:          0          0          0          0     GICv3 223 Level     usb_ram3
+115:          0          0          0          0     GICv3  71 Level     trng
+119:    5395690          0          0          0     GICv3 163 Level     EDMA_IRQ
+120:    3898744          0          0          0     GICv3 149 Level     mctp
+121:          0          0          0          0     GICv3 145 Level     vce interrupt
+124:        942          0          0          0     GICv3 257 Level     intercore_int
+IPI0:  75837645  148461380  148564407  148446052       Rescheduling interrupts
+IPI1:     88523      98364      91851      90528       Function call interrupts
+IPI2:         0          0          0          0       CPU stop interrupts
+IPI3:         0          0          0          0       CPU stop (for crash dump) interrupts
+IPI4:         0          0          0          0       Timer broadcast interrupts
+IPI5:         3          0          0          0       IRQ work interrupts
+IPI6:         0          0          0          0       CPU wake-up interrupts
+Err:          0

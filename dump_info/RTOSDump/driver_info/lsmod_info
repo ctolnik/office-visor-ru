@@ -1,0 +1,89 @@
+
+iptable_filter 16384 1 - Live 0xffff07dc3e681000
+ip_tables 32768 9 iptable_filter, Live 0xffff07dc3e673000
+cdev_veth_drv 32768 1 - Live 0xffff07dc3e665000 (O)
+peci_drv 16384 1 - Live 0xffff07dc3e65c000 (O)
+ip6table_filter 16384 1 - Live 0xffff07dc3e654000
+ip6_tables 32768 5 ip6table_filter, Live 0xffff07dc3e646000
+xt_limit 16384 3 - Live 0xffff07dc3e63e000
+x_tables 49152 5 iptable_filter,ip_tables,ip6table_filter,ip6_tables,xt_limit, Live 0xffff07dc3e629000
+dm_mod 163840 3 - Live 0xffff07dc3e5ee000
+isofs 36864 0 - Live 0xffff07dc3e5df000
+cifs 335872 0 - Live 0xffff07dc3e553000
+md4 16384 0 - Live 0xffff07dc3e54b000
+nfsv3 53248 0 - Live 0xffff07dc3e536000
+nfs 311296 1 nfsv3, Live 0xffff07dc3e4c7000
+lockd 110592 2 nfsv3,nfs, Live 0xffff07dc3e49f000
+nfs_acl 16384 1 nfsv3, Live 0xffff07dc3e497000
+sunrpc 409600 4 nfsv3,nfs,lockd,nfs_acl, Live 0xffff07dc3e406000
+grace 16384 1 lockd, Live 0xffff07dc3e3fe000
+cachefiles 65536 1 - Live 0xffff07dc3e3e5000
+fscache 77824 3 cifs,nfs,cachefiles, Live 0xffff07dc3e3c7000
+pramdisk 16384 1 - Live 0xffff07dc3e3be000 (O)
+bmc_cdev_drv 16384 5 - Live 0xffff07dc3e37f000 (O)
+bmc_edma_drv 49152 2 cdev_veth_drv,bmc_cdev_drv, Live 0xffff07dc3e36c000 (O)
+dfx_drv 40960 2 - Live 0xffff07dc3e35b000 (O)
+virtual_usb_device 77824 2 dfx_drv, Live 0xffff07dc3e341000 (O)
+vce_drv 16384 0 - Live 0xffff07dc3e339000 (O)
+dwc3 122880 0 - Live 0xffff07dc3e30e000 (O)
+usb_drv 28672 3 dfx_drv,virtual_usb_device,dwc3, Live 0xffff07dc3e301000 (O)
+libcomposite 73728 1 virtual_usb_device, Live 0xffff07dc3e2e5000 (O)
+configfs 53248 2 libcomposite, Live 0xffff07dc3e2d0000 (O)
+udc_core 24576 3 virtual_usb_device,dwc3,libcomposite, Live 0xffff07dc3e2c4000 (O)
+sgpio_drv 36864 0 - Live 0xffff07dc3e2b5000 (O)
+msg_scm3_drv 24576 1 dfx_drv, Live 0xffff07dc3e2aa000 (O)
+mctp_drv 40960 3 dfx_drv, Live 0xffff07dc3e299000 (O)
+pci_fix_drv 20480 1 dfx_drv, Live 0xffff07dc3e28f000 (O)
+m3_loader_drv 16384 0 - Live 0xffff07dc3e287000 (O)
+efuse_drv 32768 0 - Live 0xffff07dc3e279000 (O)
+trng_drv 28672 1 efuse_drv, Live 0xffff07dc3e26d000 (O)
+djtag_drv 16384 1 efuse_drv, Live 0xffff07dc3e265000 (O)
+cpld_drv 77824 0 - Live 0xffff07dc3e248000 (O)
+spi_drv 32768 1 cpld_drv, Live 0xffff07dc3e23a000 (O)
+localbus_drv 20480 17 cpld_drv, Live 0xffff07dc3e230000 (O)
+wdi_drv 16384 0 - Live 0xffff07dc3e228000 (O)
+uart_drv 24576 0 - Live 0xffff07dc3e214000 (O)
+uartconnect_drv 16384 2 - Live 0xffff07dc3e20b000 (O)
+uart_core 16384 1 uart_drv, Live 0xffff07dc3e202000 (O)
+bmcrtc_drv 16384 0 - Live 0xffff07dc3e1fa000 (O)
+adc_drv 16384 1 - Live 0xffff07dc3e1f1000 (O)
+pwm_drv 24576 1 dfx_drv, Live 0xffff07dc3e1e6000 (O)
+dboot_drv 16384 1 - Live 0xffff07dc3e1dd000 (O)
+sol_drv 24576 1 - Live 0xffff07dc3e1d2000 (O)
+bt_drv 24576 1 - Live 0xffff07dc3e1c7000 (O)
+p80_drv 16384 1 - Live 0xffff07dc3e1bf000 (O)
+ipmb_drv 36864 1 - Live 0xffff07dc3e1b0000 (O)
+i2c_drv 69632 11 - Live 0xffff07dc3e196000 (O)
+sys_info_drv 36864 47 bmc_cdev_drv,bmc_edma_drv, Live 0xffff07dc3e186000 (O)
+gmac_drv 98304 1 dfx_drv, Live 0xffff07dc3e162000 (O)
+mdio_drv 24576 2 gmac_drv, Live 0xffff07dc3e157000 (O)
+gpio_drv 69632 8 dfx_drv,cpld_drv, Live 0xffff07dc3e13f000 (O)
+xhci_hcd 159744 0 - Live 0xffff07dc3e10a000
+usb_storage 73728 0 - Live 0xffff07dc3e0eb000
+usbcore 294912 2 xhci_hcd,usb_storage, Live 0xffff07dc3e085000
+usb_common 16384 5 virtual_usb_device,dwc3,libcomposite,udc_core,usbcore, Live 0xffff07dc3e07d000
+sd_mod 49152 0 - Live 0xffff07dc3e069000
+scsi_mod 233472 2 usb_storage,sd_mod, Live 0xffff07dc3e014000
+vfat 20480 2 - Live 0xffff07dc3e00a000
+fat 90112 1 vfat, Live 0xffff07dc3dfea000
+8021q 40960 0 - Live 0xffff07dc3dfd9000
+garp 20480 1 8021q, Live 0xffff07dc3dfcf000
+stp 16384 1 garp, Live 0xffff07dc3dfc7000
+llc 16384 2 garp,stp, Live 0xffff07dc3dfbe000
+ipv6 454656 69 [permanent], Live 0xffff07dc3df29000
+mmc_block 45056 6 - Live 0xffff07dc3df17000 (O)
+emmc_drv 40960 1 - Live 0xffff07dc3df07000 (O)
+mmc_core 180224 2 mmc_block,emmc_drv, Live 0xffff07dc3dec7000 (O)
+hw_lock_drv 16384 1 emmc_drv, Live 0xffff07dc3debe000 (O)
+watchdog_drv 20480 1 - Live 0xffff07dc3deb4000 (O)
+hitimer_drv 24576 2 cpld_drv,watchdog_drv, Live 0xffff07dc3dea9000 (O)
+comm_drv 110592 141 cdev_veth_drv,peci_drv,bmc_cdev_drv,bmc_edma_drv,dfx_drv,virtual_usb_device,vce_drv,dwc3,usb_drv,sgpio_drv,msg_scm3_drv,mctp_drv,pci_fix_drv,m3_loader_drv,efuse_drv,trng_drv,djtag_drv,cpld_drv,spi_drv,localbus_drv,wdi_drv,uartconnect_drv,uart_core,bmcrtc_drv,adc_drv,pwm_drv,dboot_drv,sol_drv,bt_drv,p80_drv,ipmb_drv,i2c_drv,sys_info_drv,gmac_drv,mdio_drv,gpio_drv,emmc_drv,hw_lock_drv,watchdog_drv,hitimer_drv, Live 0xffff07dc3de84000 (O)
+log_drv 16384 38 cdev_veth_drv,peci_drv,dfx_drv,virtual_usb_device,vce_drv,usb_drv,sgpio_drv,msg_scm3_drv,mctp_drv,pci_fix_drv,m3_loader_drv,efuse_drv,trng_drv,cpld_drv,spi_drv,localbus_drv,wdi_drv,uart_drv,uartconnect_drv,uart_core,bmcrtc_drv,adc_drv,pwm_drv,dboot_drv,sol_drv,bt_drv,p80_drv,ipmb_drv,i2c_drv,sys_info_drv,gmac_drv,mdio_drv,gpio_drv,emmc_drv,hw_lock_drv,watchdog_drv,hitimer_drv,comm_drv, Live 0xffff07dc3de7b000 (O)
+rtos_snapshot 40960 0 - Live 0xffff07dc3de69000 (O)
+ext2 98304 1 - Live 0xffff07dc3de46000
+ext4 753664 5 - Live 0xffff07dc3dd4b000
+jbd2 151552 1 ext4, Live 0xffff07dc3dd15000
+mbcache 16384 2 ext2,ext4, Live 0xffff07dc3dd0c000
+mtdblock 16384 0 - Live 0xffff07dc3dd04000
+mtd_blkdevs 20480 1 mtdblock, Live 0xffff07dc3dcfa000
+mtd 81920 3 mtdblock,mtd_blkdevs, Live 0xffff07dc3dcdb000

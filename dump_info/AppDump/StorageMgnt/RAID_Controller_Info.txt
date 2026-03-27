@@ -1,0 +1,282 @@
+Current SmBiosStatus = 3
+==============================
+Current BiosBootStage = 1
+==============================
+RAID Controller #0 Information
+==============================
+Controller Name                               : AVAGO MegaRAID SAS 9460-8i
+Controller Type                               : SAS3508
+Component Name                                : PCIe Card 3 (9460-8i)
+Support Out-of-Band Management                : Yes
+Controller Mode                               : JBOD
+Controller Health                             : Normal
+Firmware Version                              : 5.230.00-3996
+NVDATA Version                                : 5.2300.00-0006
+Hardware Revision                             : N/A
+Memory Size                                   : 2048 MB
+Device Interface                              : SAS_12G
+SAS Address                                   : 500062b210bfed00
+Minimum Strip Size Supported                  : 64 KB
+Maximum Strip Size Supported                  : 1 MB
+Host bus link Width                           : 0 bit(s)/link(s)
+Controller Cache Is Pinned                    : No
+Maintain PD Fail History across Reboot        : No
+Copyback Enabled                              : Yes
+Copyback Enabled on SMART error               : No
+JBOD Enabled                                  : No
+DDR ECC Count                                 : 0
+Primary Boot Device                           : None
+
+BBU Status                                    : Absent
+
+PHY Status                                    : 
+	PHY #0 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #1 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #2 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #3 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #4 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #5 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #6 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+	PHY #7 :
+		Invalid Dword Count           : 0
+		Loss Dword Sync Count         : 0
+		PHY Reset Problem Count       : 0
+		Running Disparity Error Count : 0
+
+
+Logical Drive Information
+-------------------------
+No Logical Drive in this controller.
+
+
+Disk Array Information
+--------------------------
+No Disk Array in this controller.
+Physical Drives Information
+--------------------------
+ID                                       : 0
+Device Name                              : Disk0
+Manufacturer                             : SAMSUNG
+Serial Number                            : S5G1NC0TC13245
+Model                                    : MZILT960HBHQ/007
+Firmware Version                         : GXA0
+Health Status                            : Normal
+Firmware State                           : ONLINE(EPD)
+Power State                              : Spun Up
+Media Type                               : SSD
+Interface Type                           : SAS
+Capable Speed                            : 12.0 Gbps
+Negotiated Speed                         : 12.0 Gbps
+Drive Temperature                        : 24
+Capacity                                 : 893.750 GB
+Hot Spare                                : None
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 99%
+Power-On Hours                           : 18918
+SAS Address(0)                           : 5002538b72cd1a02
+SAS Address(1)                           : 0000000000000000
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : 0
+Other Error Count                        : 0
+
+
+
+ID                                       : 1
+Device Name                              : Disk1
+Manufacturer                             : SAMSUNG
+Serial Number                            : S5G1NC0TC14292
+Model                                    : MZILT960HBHQ/007
+Firmware Version                         : GXA0
+Health Status                            : Normal
+Firmware State                           : ONLINE(EPD)
+Power State                              : Spun Up
+Media Type                               : SSD
+Interface Type                           : SAS
+Capable Speed                            : 12.0 Gbps
+Negotiated Speed                         : 12.0 Gbps
+Drive Temperature                        : 24
+Capacity                                 : 893.750 GB
+Hot Spare                                : None
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 99%
+Power-On Hours                           : 18918
+SAS Address(0)                           : 5002538b72cd87d2
+SAS Address(1)                           : 0000000000000000
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : 0
+Other Error Count                        : 0
+
+
+
+RAID Controller #1 Information
+==============================
+Controller Name                               : MD RAID
+Controller Type                               : MD RAID
+Component Name                                : MD RAID
+Support Out-of-Band Management                : No
+Physical Drives Information
+--------------------------
+None of physical drives is in position.
+Pass Through Drives Information
+==============================
+ID                                       : 44
+Device Name                              : Disk44
+Manufacturer                             : YunHight
+Serial Number                            : S02U10A2390001CP
+Model                                    : YPCB1D004T1KT0S00
+Firmware Version                         : YHT0101
+Health Status                            : Normal
+Firmware State                           : N/A
+Power State                              : N/A
+Media Type                               : SSD
+Interface Type                           : PCIe
+Capable Speed                            : 64.0 Gbps
+Negotiated Speed                         : 32.0 Gbps
+Drive Temperature                        : 36
+Capacity                                 : 3.493 TB
+Hot Spare                                : N/A
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 100%
+Power-On Hours                           : 16040
+SAS Address(0)                           : N/A
+SAS Address(1)                           : N/A
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : N/A
+Other Error Count                        : N/A
+
+
+
+ID                                       : 45
+Device Name                              : Disk45
+Manufacturer                             : YunHight
+Serial Number                            : S02U10A23900015C
+Model                                    : YPCB1D004T1KT0S00
+Firmware Version                         : YHT0101
+Health Status                            : Normal
+Firmware State                           : N/A
+Power State                              : N/A
+Media Type                               : SSD
+Interface Type                           : PCIe
+Capable Speed                            : 64.0 Gbps
+Negotiated Speed                         : 32.0 Gbps
+Drive Temperature                        : 38
+Capacity                                 : 3.493 TB
+Hot Spare                                : N/A
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 100%
+Power-On Hours                           : 16040
+SAS Address(0)                           : N/A
+SAS Address(1)                           : N/A
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : N/A
+Other Error Count                        : N/A
+
+
+
+ID                                       : 46
+Device Name                              : Disk46
+Manufacturer                             : YunHight
+Serial Number                            : S02U10A2390001AJ
+Model                                    : YPCB1D004T1KT0S00
+Firmware Version                         : YHT0101
+Health Status                            : Normal
+Firmware State                           : N/A
+Power State                              : N/A
+Media Type                               : SSD
+Interface Type                           : PCIe
+Capable Speed                            : 64.0 Gbps
+Negotiated Speed                         : 32.0 Gbps
+Drive Temperature                        : 38
+Capacity                                 : 3.493 TB
+Hot Spare                                : N/A
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 100%
+Power-On Hours                           : 16040
+SAS Address(0)                           : N/A
+SAS Address(1)                           : N/A
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : N/A
+Other Error Count                        : N/A
+
+
+
+ID                                       : 47
+Device Name                              : Disk47
+Manufacturer                             : YunHight
+Serial Number                            : S02U10A23900018A
+Model                                    : YPCB1D004T1KT0S00
+Firmware Version                         : YHT0101
+Health Status                            : Normal
+Firmware State                           : N/A
+Power State                              : N/A
+Media Type                               : SSD
+Interface Type                           : PCIe
+Capable Speed                            : 64.0 Gbps
+Negotiated Speed                         : 32.0 Gbps
+Drive Temperature                        : 37
+Capacity                                 : 3.493 TB
+Hot Spare                                : N/A
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 100%
+Power-On Hours                           : 16040
+SAS Address(0)                           : N/A
+SAS Address(1)                           : N/A
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : N/A
+Other Error Count                        : N/A
+
+
+

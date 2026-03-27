@@ -1,0 +1,51 @@
+------------------ iBMC  INFO ------------------
+IPMC                CPU:           Hi1711
+IPMI            Version:           2.0
+CPLD            Version:           (U12419)4.00
+Active iBMC     Version:           (U4282)3.07.01.77
+Active iBMC       Built:           22:05:45 Mar  7 2024
+Backup iBMC     Version:           3.07.01.77
+Available iBMC           Version:  3.07.01.77
+SDK             Version:           12.26.10.4
+SDK               Built:           15:35:01 Jan 30 2024
+Active Uboot    Version:           12.26.10.4 (15:44:46 Jan 30 2024)
+Backup Uboot    Version:           12.26.10.4 (15:44:46 Jan 30 2024)
+Active Secure Bootloader Version:  12.26.10.4
+Active Secure Bootloader   Built:  15:44:45 Jan 30 2024
+Backup Secure Bootloader Version:  12.26.10.4
+Backup Secure Bootloader   Built:  15:44:45 Jan 30 2024
+Active Secure Firmware   Version:  12.26.10.4
+Active Secure Firmware     Built:  15:44:45 Jan 30 2024
+Backup Secure Firmware   Version:  12.26.10.4
+Backup Secure Firmware     Built:  15:44:45 Jan 30 2024
+----------------- Product INFO -----------------
+Product              ID:           0x0001
+Product            Name:           2288H V5
+BIOS            Version:           (U47)8.61
+-------------- Mother Board INFO ---------------
+Mainboard       BoardID:           0x0017
+Mainboard           PCB:           .A
+--------------- Riser Card INFO ----------------
+Riser1       BoardName:           BC11PRCG
+Riser1         BoardID:           0x0095
+Riser1             PCB:           .A
+Riser2       BoardName:           BC11PRCG
+Riser2         BoardID:           0x0095
+Riser2             PCB:           .A
+-------------- HDD Backplane INFO --------------
+Disk BP5      BoardName:           BC11RHBC
+Disk BP5        BoardID:           0x00c5
+Disk BP5            PCB:           .C
+Disk BP5      CPLD Version:        (U1019)1.15
+Disk BP1      BoardName:           BC11THBH
+Disk BP1        BoardID:           0x0075
+Disk BP1            PCB:           .B
+Disk BP1      CPLD Version:        (U3)1.15
+-------------------- PS INFO -------------------
+PS1            Version:           DC:102 PFC:102
+PS2            Version:           DC:102 PFC:102
+------------- Security Module INFO -------------
+Specification     Type:           TPM
+Specification  Version:           2.0
+Manufacturer      Name:           IFX
+Manufacturer   Version:           7.62

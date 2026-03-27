@@ -1,0 +1,1256 @@
+2023-01-12 19:39:03 WARN : Nand Flash, close nand flash write protection.
+2023-01-12 19:40:55 WARN : Nand Flash, close nand flash write protection.
+1970-01-01 00:00:26 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:26 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:26 INFO : BMC Rootfs boot from active partition.
+1970-01-01 00:00:42 INFO : No license was detected
+2023-01-13 08:52:03 WARN : Nand Flash, close nand flash write protection.
+2023-01-13 08:52:19 INFO : Enable FDM successfully
+2023-01-13 08:52:19 INFO : Enable EMCA successfully
+2023-01-13 08:52:19 INFO : Disable IOMCA successfully
+2023-01-13 08:52:19 INFO : Disable Viral successfully
+2023-01-13 08:52:19 INFO : Enable CDC successfully
+2023-01-13 08:52:19 INFO : Set cpu platform type successfully
+2023-01-13 08:52:19 INFO : Update cpu bus info successfully
+2023-01-13 08:52:23 INFO : Update cpu1 thread info successfully
+2023-01-13 08:52:23 INFO : Update cpu2 thread info successfully
+2023-01-13 08:52:25 INFO : Update memory interleave info successfully
+2023-01-13 08:52:25 INFO : Update MCA register value successfully
+1970-01-01 00:00:26 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:26 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:26 INFO : BMC Rootfs boot from active partition.
+1970-01-01 00:00:42 INFO : No license was detected
+2023-10-22 01:30:38 WARN : Nand Flash, close nand flash write protection.
+2023-10-22 01:31:02 INFO : Enable FDM successfully
+2023-10-22 01:31:02 INFO : Enable EMCA successfully
+2023-10-22 01:31:02 INFO : Disable IOMCA successfully
+2023-10-22 01:31:02 INFO : Disable Viral successfully
+2023-10-22 01:31:02 INFO : Enable CDC successfully
+2023-10-22 01:31:02 INFO : Set cpu platform type successfully
+2023-10-22 01:31:02 INFO : Update cpu bus info successfully
+2023-10-22 01:31:29 INFO : Update cpu1 thread info successfully
+2023-10-22 01:31:29 INFO : Update cpu2 thread info successfully
+2023-10-22 01:31:32 INFO : Update memory interleave info successfully
+2023-10-22 01:31:32 INFO : Update MCA register value successfully
+2023-10-22 01:32:11 INFO : Update PCIe MMIO info finished
+2023-10-22 01:32:17 INFO : Update SMBios Finished
+2023-10-22 02:04:03 INFO : Enable FDM successfully
+2023-10-22 02:04:03 INFO : Enable EMCA successfully
+2023-10-22 02:04:03 INFO : Disable IOMCA successfully
+2023-10-22 02:04:03 INFO : Disable Viral successfully
+2023-10-22 02:04:03 INFO : Enable CDC successfully
+2023-10-22 02:04:03 INFO : Update cpu bus info successfully
+2023-10-22 02:04:03 INFO : Set cpu platform type successfully
+2023-10-22 02:04:26 INFO : Update cpu1 thread info successfully
+2023-10-22 02:04:26 INFO : Update cpu2 thread info successfully
+2023-10-22 02:04:29 INFO : Update memory interleave info successfully
+2023-10-22 02:04:29 INFO : Update MCA register value successfully
+2023-10-22 02:05:11 WARN : Nand Flash, close nand flash write protection.
+1970-01-01 00:00:28 INFO : No license was detected
+1970-01-01 00:00:28 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:28 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:28 INFO : BMC Rootfs boot from active partition.
+2023-10-22 02:09:53 WARN : Nand Flash, close nand flash write protection.
+2023-10-22 02:15:34 WARN : Nand Flash, close nand flash write protection.
+2023-10-22 02:15:34 INFO : Forbid to set FRU0 power on successfully
+2023-10-22 02:18:31 INFO : Allow to set FRU0 power on successfully
+2023-10-22 02:21:18 INFO : Enable FDM successfully
+2023-10-22 02:21:18 INFO : Enable EMCA successfully
+2023-10-22 02:21:18 INFO : Disable IOMCA successfully
+2023-10-22 02:21:18 INFO : Disable Viral successfully
+2023-10-22 02:21:18 INFO : Enable CDC successfully
+2023-10-22 02:21:18 INFO : Update cpu bus info successfully
+2023-10-22 02:21:18 INFO : Set cpu platform type successfully
+2023-10-22 02:22:28 INFO : Enable FDM successfully
+2023-10-22 02:22:28 INFO : Enable EMCA successfully
+2023-10-22 02:22:28 INFO : Disable IOMCA successfully
+2023-10-22 02:22:28 INFO : Update cpu bus info successfully
+2023-10-22 02:22:28 INFO : Disable Viral successfully
+2023-10-22 02:22:28 INFO : Enable CDC successfully
+2023-10-22 02:22:28 INFO : Set cpu platform type successfully
+2023-10-22 02:22:45 WARN : Nand Flash, close nand flash write protection.
+2023-10-22 02:22:50 INFO : Update cpu1 thread info successfully
+2023-10-22 02:22:50 INFO : Update cpu2 thread info successfully
+2023-10-22 02:23:33 INFO : Forbid to set FRU0 power on successfully
+1970-01-01 00:00:23 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:23 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:23 INFO : BMC Rootfs boot from active partition.
+1970-01-01 00:00:23 INFO : No license was detected
+2023-10-22 02:25:09 WARN : Nand Flash, close nand flash write protection.
+2023-10-22 02:25:32 INFO : Enable FDM successfully
+2023-10-22 02:25:32 INFO : Enable EMCA successfully
+2023-10-22 02:25:32 INFO : Disable IOMCA successfully
+2023-10-22 02:25:32 INFO : Disable Viral successfully
+2023-10-22 02:25:32 INFO : Enable CDC successfully
+2023-10-22 02:25:32 INFO : Set cpu platform type successfully
+2023-10-22 02:25:32 INFO : Update cpu bus info successfully
+2023-10-22 02:25:53 INFO : Update cpu1 thread info successfully
+2023-10-22 02:25:53 INFO : Update cpu2 thread info successfully
+2023-10-22 02:26:05 INFO : Update memory interleave info successfully
+2023-10-22 02:26:05 INFO : Update MCA register value successfully
+2023-10-22 02:26:43 INFO : Update PCIe MMIO info finished
+2023-10-22 02:26:46 INFO : Update SMBios Finished
+1970-01-01 00:00:23 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:23 INFO : No license was detected
+1970-01-01 00:00:23 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:23 INFO : BMC Rootfs boot from active partition.
+2023-10-27 08:22:37 WARN : Nand Flash, close nand flash write protection.
+2023-10-27 08:23:32 INFO : Enable FDM successfully
+2023-10-27 08:23:32 INFO : Enable EMCA successfully
+2023-10-27 08:23:32 INFO : Disable IOMCA successfully
+2023-10-27 08:23:32 INFO : Disable Viral successfully
+2023-10-27 08:23:32 INFO : Enable CDC successfully
+2023-10-27 08:23:32 INFO : Set cpu platform type successfully
+2023-10-27 08:23:33 INFO : Update cpu bus info successfully
+2023-10-27 08:23:54 INFO : Update cpu1 thread info successfully
+2023-10-27 08:23:54 INFO : Update cpu2 thread info successfully
+2023-10-27 08:23:58 INFO : Update memory interleave info successfully
+2023-10-27 08:23:58 INFO : Update MCA register value successfully
+2023-10-27 08:24:29 INFO : Update PCIe MMIO info finished
+2023-10-27 08:24:31 INFO : Update SMBios Finished
+1970-01-01 00:00:23 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:23 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:23 INFO : No license was detected
+1970-01-01 00:00:23 INFO : BMC Rootfs boot from active partition.
+2023-12-11 10:41:50 WARN : Nand Flash, close nand flash write protection.
+2023-12-11 10:42:47 INFO : Enable FDM successfully
+2023-12-11 10:42:47 INFO : Enable EMCA successfully
+2023-12-11 10:42:47 INFO : Disable IOMCA successfully
+2023-12-11 10:42:47 INFO : Disable Viral successfully
+2023-12-11 10:42:47 INFO : Enable CDC successfully
+2023-12-11 10:42:47 INFO : Set cpu platform type successfully
+2023-12-11 10:42:47 INFO : Update cpu bus info successfully
+2023-12-11 10:43:11 INFO : Update cpu1 thread info successfully
+2023-12-11 10:43:11 INFO : Update cpu2 thread info successfully
+2023-12-11 10:43:15 INFO : Update memory interleave info successfully
+2023-12-11 10:43:15 INFO : Update MCA register value successfully
+2023-12-11 10:43:47 INFO : Update PCIe MMIO info finished
+2023-12-11 10:43:49 INFO : Update SMBios Finished
+2023-12-11 14:49:39 INFO : Enable FDM successfully
+2023-12-11 14:49:39 INFO : Enable EMCA successfully
+2023-12-11 14:49:39 INFO : Disable IOMCA successfully
+2023-12-11 14:49:39 INFO : Disable Viral successfully
+2023-12-11 14:49:39 INFO : Update cpu bus info successfully
+2023-12-11 14:49:39 INFO : Enable CDC successfully
+2023-12-11 14:49:39 INFO : Set cpu platform type successfully
+2023-12-11 14:50:03 INFO : Update cpu1 thread info successfully
+2023-12-11 14:50:03 INFO : Update cpu2 thread info successfully
+2023-12-11 14:50:06 INFO : Update memory interleave info successfully
+2023-12-11 14:50:06 INFO : Update MCA register value successfully
+2023-12-11 14:50:38 INFO : Update PCIe MMIO info finished
+2023-12-11 14:50:40 INFO : Update SMBios Finished
+2023-12-11 14:53:15 INFO : Enable FDM successfully
+2023-12-11 14:53:15 INFO : Enable EMCA successfully
+2023-12-11 14:53:15 INFO : Disable IOMCA successfully
+2023-12-11 14:53:15 INFO : Update cpu bus info successfully
+2023-12-11 14:53:15 INFO : Disable Viral successfully
+2023-12-11 14:53:15 INFO : Enable CDC successfully
+2023-12-11 14:53:15 INFO : Set cpu platform type successfully
+2023-12-11 14:53:41 INFO : Update cpu1 thread info successfully
+2023-12-11 14:53:41 INFO : Update cpu2 thread info successfully
+2023-12-11 14:53:45 INFO : Update memory interleave info successfully
+2023-12-11 14:53:45 INFO : Update MCA register value successfully
+2023-12-11 14:54:17 INFO : Update PCIe MMIO info finished
+2023-12-11 14:54:19 INFO : Update SMBios Finished
+2023-12-18 14:19:16 INFO : Enable FDM successfully
+2023-12-18 14:19:16 INFO : Enable EMCA successfully
+2023-12-18 14:19:16 INFO : Update cpu bus info successfully
+2023-12-18 14:19:16 INFO : Disable IOMCA successfully
+2023-12-18 14:19:16 INFO : Disable Viral successfully
+2023-12-18 14:19:16 INFO : Enable CDC successfully
+2023-12-18 14:19:16 INFO : Set cpu platform type successfully
+2023-12-18 14:19:38 INFO : Update cpu1 thread info successfully
+2023-12-18 14:19:38 INFO : Update cpu2 thread info successfully
+2023-12-18 14:19:42 INFO : Update memory interleave info successfully
+2023-12-18 14:19:42 INFO : Update MCA register value successfully
+2023-12-18 14:20:12 INFO : Update PCIe MMIO info finished
+2023-12-18 14:20:14 INFO : Update SMBios Finished
+2023-12-18 15:03:36 INFO : Enable FDM successfully
+2023-12-18 15:03:36 INFO : Enable EMCA successfully
+2023-12-18 15:03:36 INFO : Disable IOMCA successfully
+2023-12-18 15:03:36 INFO : Disable Viral successfully
+2023-12-18 15:03:36 INFO : Update cpu bus info successfully
+2023-12-18 15:03:36 INFO : Enable CDC successfully
+2023-12-18 15:03:36 INFO : Set cpu platform type successfully
+2023-12-18 15:04:02 INFO : Update cpu1 thread info successfully
+2023-12-18 15:04:02 INFO : Update cpu2 thread info successfully
+2023-12-18 15:04:06 INFO : Update memory interleave info successfully
+2023-12-18 15:04:06 INFO : Update MCA register value successfully
+2023-12-18 15:04:36 INFO : Update PCIe MMIO info finished
+2023-12-18 15:04:43 INFO : Update SMBios Finished
+2023-12-18 15:02:57 INFO : Enable FDM successfully
+2023-12-18 15:02:57 INFO : Enable EMCA successfully
+2023-12-18 15:02:57 INFO : Update cpu bus info successfully
+2023-12-18 15:02:57 INFO : Disable IOMCA successfully
+2023-12-18 15:02:57 INFO : Disable Viral successfully
+2023-12-18 15:02:57 INFO : Enable CDC successfully
+2023-12-18 15:02:57 INFO : Set cpu platform type successfully
+2023-12-18 15:03:21 INFO : Update cpu1 thread info successfully
+2023-12-18 15:03:21 INFO : Update cpu2 thread info successfully
+2023-12-18 15:03:25 INFO : Update memory interleave info successfully
+2023-12-18 15:03:25 INFO : Update MCA register value successfully
+2023-12-18 15:03:55 INFO : Update PCIe MMIO info finished
+2023-12-18 15:03:57 INFO : Update SMBios Finished
+2023-12-18 15:10:19 INFO : Enable FDM successfully
+2023-12-18 15:10:19 INFO : Enable EMCA successfully
+2023-12-18 15:10:19 INFO : Update cpu bus info successfully
+2023-12-18 15:10:19 INFO : Disable IOMCA successfully
+2023-12-18 15:10:19 INFO : Disable Viral successfully
+2023-12-18 15:10:19 INFO : Enable CDC successfully
+2023-12-18 15:10:19 INFO : Set cpu platform type successfully
+2023-12-18 15:10:40 INFO : Update cpu1 thread info successfully
+2023-12-18 15:10:40 INFO : Update cpu2 thread info successfully
+2023-12-18 15:10:44 INFO : Update memory interleave info successfully
+2023-12-18 15:10:44 INFO : Update MCA register value successfully
+2023-12-18 15:11:14 INFO : Update PCIe MMIO info finished
+2023-12-18 15:11:17 INFO : Update SMBios Finished
+2023-12-18 15:22:21 INFO : Enable FDM successfully
+2023-12-18 15:22:21 INFO : Enable EMCA successfully
+2023-12-18 15:22:21 INFO : Disable IOMCA successfully
+2023-12-18 15:22:21 INFO : Update cpu bus info successfully
+2023-12-18 15:22:21 INFO : Disable Viral successfully
+2023-12-18 15:22:21 INFO : Enable CDC successfully
+2023-12-18 15:22:21 INFO : Set cpu platform type successfully
+2023-12-18 15:22:45 INFO : Update cpu1 thread info successfully
+2023-12-18 15:22:45 INFO : Update cpu2 thread info successfully
+2023-12-18 15:22:48 INFO : Update memory interleave info successfully
+2023-12-18 15:22:48 INFO : Update MCA register value successfully
+2023-12-18 15:23:18 INFO : Update PCIe MMIO info finished
+2023-12-18 15:23:23 INFO : Update SMBios Finished
+2023-12-22 14:28:56 INFO : Enable FDM successfully
+2023-12-22 14:28:56 INFO : Enable EMCA successfully
+2023-12-22 14:28:56 INFO : Disable IOMCA successfully
+2023-12-22 14:28:56 INFO : Disable Viral successfully
+2023-12-22 14:28:56 INFO : Update cpu bus info successfully
+2023-12-22 14:28:56 INFO : Enable CDC successfully
+2023-12-22 14:28:56 INFO : Set cpu platform type successfully
+2023-12-22 14:29:19 INFO : Update cpu1 thread info successfully
+2023-12-22 14:29:19 INFO : Update cpu2 thread info successfully
+2023-12-22 14:29:23 INFO : Update memory interleave info successfully
+2023-12-22 14:29:23 INFO : Update MCA register value successfully
+2023-12-22 14:29:53 INFO : Update PCIe MMIO info finished
+2023-12-22 14:29:57 INFO : Update SMBios Finished
+2023-12-22 14:40:38 INFO : Enable FDM successfully
+2023-12-22 14:40:38 INFO : Enable EMCA successfully
+2023-12-22 14:40:38 INFO : Disable IOMCA successfully
+2023-12-22 14:40:38 INFO : Update cpu bus info successfully
+2023-12-22 14:40:38 INFO : Disable Viral successfully
+2023-12-22 14:40:38 INFO : Enable CDC successfully
+2023-12-22 14:40:38 INFO : Set cpu platform type successfully
+2023-12-22 14:40:59 INFO : Update cpu1 thread info successfully
+2023-12-22 14:40:59 INFO : Update cpu2 thread info successfully
+2023-12-22 14:41:03 INFO : Update memory interleave info successfully
+2023-12-22 14:41:03 INFO : Update MCA register value successfully
+2023-12-22 14:41:33 INFO : Update PCIe MMIO info finished
+2023-12-22 14:41:38 INFO : Update SMBios Finished
+2023-12-29 12:14:42 INFO : Enable FDM successfully
+2023-12-29 12:14:42 INFO : Enable EMCA successfully
+2023-12-29 12:14:42 INFO : Disable IOMCA successfully
+2023-12-29 12:14:42 INFO : Disable Viral successfully
+2023-12-29 12:14:42 INFO : Update cpu bus info successfully
+2023-12-29 12:14:42 INFO : Enable CDC successfully
+2023-12-29 12:14:42 INFO : Set cpu platform type successfully
+2023-12-29 12:15:01 INFO : Update cpu1 thread info successfully
+2023-12-29 12:15:01 INFO : Update cpu2 thread info successfully
+2023-12-29 12:15:05 INFO : Update memory interleave info successfully
+2023-12-29 12:15:05 INFO : Update MCA register value successfully
+2023-12-29 12:15:35 INFO : Update PCIe MMIO info finished
+2023-12-29 12:15:39 INFO : Update SMBios Finished
+2024-01-01 11:16:18 INFO : Enable FDM successfully
+2024-01-01 11:16:18 INFO : Enable EMCA successfully
+2024-01-01 11:16:18 INFO : Disable IOMCA successfully
+2024-01-01 11:16:18 INFO : Update cpu bus info successfully
+2024-01-01 11:16:18 INFO : Disable Viral successfully
+2024-01-01 11:16:18 INFO : Enable CDC successfully
+2024-01-01 11:16:18 INFO : Set cpu platform type successfully
+2024-01-01 11:16:43 INFO : Update cpu1 thread info successfully
+2024-01-01 11:16:43 INFO : Update cpu2 thread info successfully
+2024-01-01 11:16:47 INFO : Update memory interleave info successfully
+2024-01-01 11:16:47 INFO : Update MCA register value successfully
+2024-01-01 11:17:17 INFO : Update PCIe MMIO info finished
+2024-01-01 11:17:21 INFO : Update SMBios Finished
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Rootfs boot from active partition.
+2024-02-22 08:00:39 WARN : Nand Flash, close nand flash write protection.
+2024-02-22 08:01:36 INFO : Enable FDM successfully
+2024-02-22 08:01:36 INFO : Enable EMCA successfully
+2024-02-22 08:01:36 INFO : Disable IOMCA successfully
+2024-02-22 08:01:36 INFO : Disable Viral successfully
+2024-02-22 08:01:36 INFO : Enable CDC successfully
+2024-02-22 08:01:36 INFO : Set cpu platform type successfully
+2024-02-22 08:01:36 INFO : Update cpu bus info successfully
+2024-02-22 08:01:58 INFO : Update cpu1 thread info successfully
+2024-02-22 08:01:58 INFO : Update cpu2 thread info successfully
+2024-02-22 08:02:01 INFO : Update memory interleave info successfully
+2024-02-22 08:02:01 INFO : Update MCA register value successfully
+2024-02-22 08:02:26 INFO : Update PCIe MMIO info finished
+2024-02-22 08:02:30 INFO : Update SMBios Finished
+2024-04-09 09:00:32 INFO : Enable FDM successfully
+2024-04-09 09:00:32 INFO : Enable EMCA successfully
+2024-04-09 09:00:32 INFO : Disable IOMCA successfully
+2024-04-09 09:00:32 INFO : Update cpu bus info successfully
+2024-04-09 09:00:32 INFO : Disable Viral successfully
+2024-04-09 09:00:32 INFO : Enable CDC successfully
+2024-04-09 09:00:32 INFO : Set cpu platform type successfully
+2024-04-09 09:00:52 INFO : Update cpu1 thread info successfully
+2024-04-09 09:00:52 INFO : Update cpu2 thread info successfully
+2024-04-09 09:00:56 INFO : Update memory interleave info successfully
+2024-04-09 09:00:56 INFO : Update MCA register value successfully
+2024-04-09 09:01:22 INFO : Update PCIe MMIO info finished
+2024-04-09 09:01:25 INFO : Update SMBios Finished
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Rootfs boot from active partition.
+2024-04-09 09:15:15 WARN : Nand Flash, close nand flash write protection.
+2024-04-09 09:16:10 INFO : Enable FDM successfully
+2024-04-09 09:16:10 INFO : Enable EMCA successfully
+2024-04-09 09:16:10 INFO : Disable IOMCA successfully
+2024-04-09 09:16:10 INFO : Disable Viral successfully
+2024-04-09 09:16:10 INFO : Enable CDC successfully
+2024-04-09 09:16:10 INFO : Set cpu platform type successfully
+2024-04-09 09:16:11 INFO : Update cpu bus info successfully
+2024-04-09 09:16:37 INFO : Update cpu1 thread info successfully
+2024-04-09 09:16:37 INFO : Update cpu2 thread info successfully
+2024-04-09 09:16:41 INFO : Update memory interleave info successfully
+2024-04-09 09:16:41 INFO : Update MCA register value successfully
+2024-04-09 09:17:06 INFO : Update PCIe MMIO info finished
+2024-04-09 09:17:10 INFO : Update SMBios Finished
+2024-06-01 20:11:47 INFO : Enable FDM successfully
+2024-06-01 20:11:47 INFO : Enable EMCA successfully
+2024-06-01 20:11:47 INFO : Disable IOMCA successfully
+2024-06-01 20:11:47 INFO : Disable Viral successfully
+2024-06-01 20:11:47 INFO : Update cpu bus info successfully
+2024-06-01 20:11:47 INFO : Enable CDC successfully
+2024-06-01 20:11:47 INFO : Set cpu platform type successfully
+2024-06-01 20:12:07 INFO : Update cpu1 thread info successfully
+2024-06-01 20:12:07 INFO : Update cpu2 thread info successfully
+2024-06-01 20:12:11 INFO : Update memory interleave info successfully
+2024-06-01 20:12:11 INFO : Update MCA register value successfully
+2024-06-01 20:12:36 INFO : Update PCIe MMIO info finished
+2024-06-01 20:12:39 INFO : Update SMBios Finished
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Rootfs boot from active partition.
+2024-12-16 09:14:27 WARN : Nand Flash, close nand flash write protection.
+2024-12-16 09:15:25 INFO : Enable FDM successfully
+2024-12-16 09:15:25 INFO : Enable EMCA successfully
+2024-12-16 09:15:25 INFO : Disable IOMCA successfully
+2024-12-16 09:15:25 INFO : Disable Viral successfully
+2024-12-16 09:15:25 INFO : Enable CDC successfully
+2024-12-16 09:15:25 INFO : Set cpu platform type successfully
+2024-12-16 09:15:25 INFO : Update cpu bus info successfully
+2024-12-16 09:15:27 INFO : Set security module specification type to (TPM) successfully
+2024-12-16 09:15:27 INFO : Set security module manufacturer name to (IFX) successfully
+2024-12-16 09:15:27 INFO : Set security module specification version to (2.0) successfully
+2024-12-16 09:15:27 INFO : Set security module manufacturer version to (7.62) successfully
+2024-12-16 09:15:49 INFO : Update cpu1 thread info successfully
+2024-12-16 09:15:49 INFO : Update cpu2 thread info successfully
+2024-12-16 09:15:54 INFO : Update memory interleave info successfully
+2024-12-16 09:15:54 INFO : Update MCA register value successfully
+2024-12-16 09:16:23 INFO : Update PCIe MMIO info finished
+2024-12-16 09:16:26 INFO : Update SMBios Finished
+2024-12-20 12:39:42 INFO : Enable FDM successfully
+2024-12-20 12:39:42 INFO : Enable EMCA successfully
+2024-12-20 12:39:42 INFO : Disable IOMCA successfully
+2024-12-20 12:39:42 INFO : Disable Viral successfully
+2024-12-20 12:39:42 INFO : Update cpu bus info successfully
+2024-12-20 12:39:42 INFO : Enable CDC successfully
+2024-12-20 12:39:42 INFO : Set cpu platform type successfully
+2024-12-20 12:39:43 INFO : Set security module specification type to (TPM) successfully
+2024-12-20 12:39:43 INFO : Set security module manufacturer name to (IFX) successfully
+2024-12-20 12:39:43 INFO : Set security module specification version to (2.0) successfully
+2024-12-20 12:39:43 INFO : Set security module manufacturer version to (7.62) successfully
+2024-12-20 12:40:10 INFO : Update cpu1 thread info successfully
+2024-12-20 12:40:10 INFO : Update cpu2 thread info successfully
+2024-12-20 12:40:13 INFO : Update memory interleave info successfully
+2024-12-20 12:40:13 INFO : Update MCA register value successfully
+2024-12-20 12:40:40 INFO : Update PCIe MMIO info finished
+2024-12-20 12:40:45 INFO : Update SMBios Finished
+1970-01-01 00:00:23 INFO : No license was detected
+1970-01-01 00:00:23 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:23 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:23 INFO : BMC Rootfs boot from active partition.
+2025-02-07 14:01:45 WARN : Nand Flash, close nand flash write protection.
+2025-02-07 14:03:47 INFO : Enable FDM successfully
+2025-02-07 14:03:47 INFO : Enable EMCA successfully
+2025-02-07 14:03:47 INFO : Disable IOMCA successfully
+2025-02-07 14:03:47 INFO : Disable Viral successfully
+2025-02-07 14:03:47 INFO : Update cpu bus info successfully
+2025-02-07 14:03:47 INFO : Enable CDC successfully
+2025-02-07 14:03:47 INFO : Set cpu platform type successfully
+2025-02-07 14:03:49 INFO : Set security module specification type to (TPM) successfully
+2025-02-07 14:03:49 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-07 14:03:49 INFO : Set security module specification version to (2.0) successfully
+2025-02-07 14:03:49 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-07 14:04:14 INFO : Update cpu1 thread info successfully
+2025-02-07 14:04:14 INFO : Update cpu2 thread info successfully
+2025-02-07 14:04:18 INFO : Update memory interleave info successfully
+2025-02-07 14:04:18 INFO : Update MCA register value successfully
+2025-02-07 14:04:45 INFO : Update PCIe MMIO info finished
+2025-02-07 14:04:50 INFO : Update SMBios Finished
+2025-02-07 15:07:22 INFO : Enable FDM successfully
+2025-02-07 15:07:22 INFO : Enable EMCA successfully
+2025-02-07 15:07:22 INFO : Disable IOMCA successfully
+2025-02-07 15:07:22 INFO : Disable Viral successfully
+2025-02-07 15:07:22 INFO : Update cpu bus info successfully
+2025-02-07 15:07:22 INFO : Enable CDC successfully
+2025-02-07 15:07:22 INFO : Set cpu platform type successfully
+2025-02-07 15:07:23 INFO : Set security module specification type to (TPM) successfully
+2025-02-07 15:07:23 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-07 15:07:23 INFO : Set security module specification version to (2.0) successfully
+2025-02-07 15:07:23 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-07 15:07:46 INFO : Update cpu1 thread info successfully
+2025-02-07 15:07:46 INFO : Update cpu2 thread info successfully
+2025-02-07 15:07:49 INFO : Update memory interleave info successfully
+2025-02-07 15:07:49 INFO : Update MCA register value successfully
+2025-02-07 15:08:15 INFO : Update PCIe MMIO info finished
+2025-02-07 15:08:19 INFO : Update SMBios Finished
+2025-02-07 15:35:46 INFO : Enable FDM successfully
+2025-02-07 15:35:46 INFO : Enable EMCA successfully
+2025-02-07 15:35:46 INFO : Disable IOMCA successfully
+2025-02-07 15:35:46 INFO : Disable Viral successfully
+2025-02-07 15:35:46 INFO : Update cpu bus info successfully
+2025-02-07 15:35:46 INFO : Enable CDC successfully
+2025-02-07 15:35:46 INFO : Set cpu platform type successfully
+2025-02-07 15:35:48 INFO : Set security module specification type to (TPM) successfully
+2025-02-07 15:35:48 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-07 15:35:48 INFO : Set security module specification version to (2.0) successfully
+2025-02-07 15:35:48 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-07 15:36:07 INFO : Update cpu1 thread info successfully
+2025-02-07 15:36:07 INFO : Update cpu2 thread info successfully
+2025-02-07 15:36:11 INFO : Update memory interleave info successfully
+2025-02-07 15:36:11 INFO : Update MCA register value successfully
+2025-02-07 15:36:38 INFO : Update PCIe MMIO info finished
+2025-02-07 15:36:41 INFO : Update SMBios Finished
+2025-02-10 14:19:25 INFO : Enable FDM successfully
+2025-02-10 14:19:25 INFO : Enable EMCA successfully
+2025-02-10 14:19:25 INFO : Disable IOMCA successfully
+2025-02-10 14:19:25 INFO : Update cpu bus info successfully
+2025-02-10 14:19:25 INFO : Disable Viral successfully
+2025-02-10 14:19:25 INFO : Enable CDC successfully
+2025-02-10 14:19:25 INFO : Set cpu platform type successfully
+2025-02-10 14:19:26 INFO : Set security module specification type to (TPM) successfully
+2025-02-10 14:19:26 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-10 14:19:26 INFO : Set security module specification version to (2.0) successfully
+2025-02-10 14:19:26 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-10 14:19:49 INFO : Update cpu1 thread info successfully
+2025-02-10 14:19:49 INFO : Update cpu2 thread info successfully
+2025-02-10 14:19:53 INFO : Update memory interleave info successfully
+2025-02-10 14:19:53 INFO : Update MCA register value successfully
+2025-02-10 14:20:20 INFO : Update PCIe MMIO info finished
+2025-02-10 14:20:23 INFO : Update SMBios Finished
+2025-02-10 20:20:13 INFO : Enable FDM successfully
+2025-02-10 20:20:13 INFO : Enable EMCA successfully
+2025-02-10 20:20:13 INFO : Disable IOMCA successfully
+2025-02-10 20:20:13 INFO : Update cpu bus info successfully
+2025-02-10 20:20:13 INFO : Disable Viral successfully
+2025-02-10 20:20:13 INFO : Enable CDC successfully
+2025-02-10 20:20:13 INFO : Set cpu platform type successfully
+2025-02-10 20:20:15 INFO : Set security module specification type to (TPM) successfully
+2025-02-10 20:20:15 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-10 20:20:15 INFO : Set security module specification version to (2.0) successfully
+2025-02-10 20:20:15 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-10 20:20:37 INFO : Update cpu1 thread info successfully
+2025-02-10 20:20:37 INFO : Update cpu2 thread info successfully
+2025-02-10 20:20:41 INFO : Update memory interleave info successfully
+2025-02-10 20:20:41 INFO : Update MCA register value successfully
+2025-02-10 20:21:08 INFO : Update PCIe MMIO info finished
+2025-02-10 20:21:11 INFO : Update SMBios Finished
+2025-02-10 21:02:10 INFO : Enable FDM successfully
+2025-02-10 21:02:11 INFO : Enable EMCA successfully
+2025-02-10 21:02:11 INFO : Update cpu bus info successfully
+2025-02-10 21:02:11 INFO : Disable IOMCA successfully
+2025-02-10 21:02:11 INFO : Disable Viral successfully
+2025-02-10 21:02:11 INFO : Enable CDC successfully
+2025-02-10 21:02:11 INFO : Set cpu platform type successfully
+2025-02-10 21:02:12 INFO : Set security module specification type to (TPM) successfully
+2025-02-10 21:02:12 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-10 21:02:12 INFO : Set security module specification version to (2.0) successfully
+2025-02-10 21:02:12 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-10 21:02:35 INFO : Update cpu1 thread info successfully
+2025-02-10 21:02:35 INFO : Update cpu2 thread info successfully
+2025-02-10 21:02:39 INFO : Update memory interleave info successfully
+2025-02-10 21:02:39 INFO : Update MCA register value successfully
+2025-02-10 21:03:07 INFO : Update PCIe MMIO info finished
+2025-02-10 21:03:10 INFO : Update SMBios Finished
+2025-02-10 21:51:29 INFO : Enable FDM successfully
+2025-02-10 21:51:29 INFO : Enable EMCA successfully
+2025-02-10 21:51:29 INFO : Disable IOMCA successfully
+2025-02-10 21:51:29 INFO : Update cpu bus info successfully
+2025-02-10 21:51:29 INFO : Disable Viral successfully
+2025-02-10 21:51:29 INFO : Enable CDC successfully
+2025-02-10 21:51:29 INFO : Set cpu platform type successfully
+2025-02-10 21:51:31 INFO : Set security module specification type to (TPM) successfully
+2025-02-10 21:51:31 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-10 21:51:31 INFO : Set security module specification version to (2.0) successfully
+2025-02-10 21:51:31 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-10 21:51:54 INFO : Update cpu1 thread info successfully
+2025-02-10 21:51:54 INFO : Update cpu2 thread info successfully
+2025-02-10 21:51:57 INFO : Update memory interleave info successfully
+2025-02-10 21:51:57 INFO : Update MCA register value successfully
+2025-02-10 21:52:24 INFO : Update PCIe MMIO info finished
+2025-02-10 21:52:28 INFO : Update SMBios Finished
+2025-02-10 22:41:29 INFO : Enable FDM successfully
+2025-02-10 22:41:29 INFO : Enable EMCA successfully
+2025-02-10 22:41:29 INFO : Disable IOMCA successfully
+2025-02-10 22:41:29 INFO : Update cpu bus info successfully
+2025-02-10 22:41:29 INFO : Disable Viral successfully
+2025-02-10 22:41:29 INFO : Enable CDC successfully
+2025-02-10 22:41:29 INFO : Set cpu platform type successfully
+2025-02-10 22:41:31 INFO : Set security module specification type to (TPM) successfully
+2025-02-10 22:41:31 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-10 22:41:31 INFO : Set security module specification version to (2.0) successfully
+2025-02-10 22:41:31 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-10 22:41:55 INFO : Update cpu1 thread info successfully
+2025-02-10 22:41:55 INFO : Update cpu2 thread info successfully
+2025-02-10 22:41:59 INFO : Update memory interleave info successfully
+2025-02-10 22:41:59 INFO : Update MCA register value successfully
+2025-02-10 22:42:26 INFO : Update PCIe MMIO info finished
+2025-02-10 22:42:29 INFO : Update SMBios Finished
+2025-02-10 23:32:35 INFO : Enable FDM successfully
+2025-02-10 23:32:35 INFO : Enable EMCA successfully
+2025-02-10 23:32:35 INFO : Disable IOMCA successfully
+2025-02-10 23:32:35 INFO : Update cpu bus info successfully
+2025-02-10 23:32:35 INFO : Disable Viral successfully
+2025-02-10 23:32:35 INFO : Enable CDC successfully
+2025-02-10 23:32:35 INFO : Set cpu platform type successfully
+2025-02-10 23:32:37 INFO : Set security module specification type to (TPM) successfully
+2025-02-10 23:32:37 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-10 23:32:37 INFO : Set security module specification version to (2.0) successfully
+2025-02-10 23:32:37 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-10 23:33:02 INFO : Update cpu1 thread info successfully
+2025-02-10 23:33:02 INFO : Update cpu2 thread info successfully
+2025-02-10 23:33:06 INFO : Update memory interleave info successfully
+2025-02-10 23:33:06 INFO : Update MCA register value successfully
+2025-02-10 23:33:32 INFO : Update PCIe MMIO info finished
+2025-02-10 23:33:36 INFO : Update SMBios Finished
+2025-02-11 00:21:34 INFO : Enable FDM successfully
+2025-02-11 00:21:34 INFO : Enable EMCA successfully
+2025-02-11 00:21:34 INFO : Disable IOMCA successfully
+2025-02-11 00:21:34 INFO : Update cpu bus info successfully
+2025-02-11 00:21:34 INFO : Disable Viral successfully
+2025-02-11 00:21:34 INFO : Enable CDC successfully
+2025-02-11 00:21:34 INFO : Set cpu platform type successfully
+2025-02-11 00:21:35 INFO : Set security module specification type to (TPM) successfully
+2025-02-11 00:21:35 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-11 00:21:35 INFO : Set security module specification version to (2.0) successfully
+2025-02-11 00:21:35 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-11 00:22:00 INFO : Update cpu1 thread info successfully
+2025-02-11 00:22:00 INFO : Update cpu2 thread info successfully
+2025-02-11 00:22:04 INFO : Update memory interleave info successfully
+2025-02-11 00:22:04 INFO : Update MCA register value successfully
+2025-02-11 00:22:31 INFO : Update PCIe MMIO info finished
+2025-02-11 00:22:34 INFO : Update SMBios Finished
+2025-02-11 01:11:31 INFO : Enable FDM successfully
+2025-02-11 01:11:31 INFO : Enable EMCA successfully
+2025-02-11 01:11:31 INFO : Update cpu bus info successfully
+2025-02-11 01:11:31 INFO : Disable IOMCA successfully
+2025-02-11 01:11:31 INFO : Disable Viral successfully
+2025-02-11 01:11:31 INFO : Enable CDC successfully
+2025-02-11 01:11:31 INFO : Set cpu platform type successfully
+2025-02-11 01:11:33 INFO : Set security module specification type to (TPM) successfully
+2025-02-11 01:11:33 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-11 01:11:33 INFO : Set security module specification version to (2.0) successfully
+2025-02-11 01:11:33 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-11 01:11:54 INFO : Update cpu1 thread info successfully
+2025-02-11 01:11:55 INFO : Update cpu2 thread info successfully
+2025-02-11 01:11:58 INFO : Update memory interleave info successfully
+2025-02-11 01:11:58 INFO : Update MCA register value successfully
+2025-02-11 01:12:25 INFO : Update PCIe MMIO info finished
+2025-02-11 01:12:29 INFO : Update SMBios Finished
+2025-02-11 02:01:38 INFO : Enable FDM successfully
+2025-02-11 02:01:38 INFO : Enable EMCA successfully
+2025-02-11 02:01:38 INFO : Disable IOMCA successfully
+2025-02-11 02:01:38 INFO : Update cpu bus info successfully
+2025-02-11 02:01:38 INFO : Disable Viral successfully
+2025-02-11 02:01:38 INFO : Enable CDC successfully
+2025-02-11 02:01:38 INFO : Set cpu platform type successfully
+2025-02-11 02:01:39 INFO : Set security module specification type to (TPM) successfully
+2025-02-11 02:01:39 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-11 02:01:39 INFO : Set security module specification version to (2.0) successfully
+2025-02-11 02:01:39 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-11 02:01:54 INFO : Update cpu1 thread info successfully
+2025-02-11 02:01:54 INFO : Update cpu2 thread info successfully
+2025-02-11 02:01:58 INFO : Update memory interleave info successfully
+2025-02-11 02:01:58 INFO : Update MCA register value successfully
+2025-02-11 02:02:25 INFO : Update PCIe MMIO info finished
+2025-02-11 02:02:28 INFO : Update SMBios Finished
+2025-02-11 02:52:24 INFO : Enable FDM successfully
+2025-02-11 02:52:24 INFO : Enable EMCA successfully
+2025-02-11 02:52:24 INFO : Update cpu bus info successfully
+2025-02-11 02:52:24 INFO : Disable IOMCA successfully
+2025-02-11 02:52:24 INFO : Disable Viral successfully
+2025-02-11 02:52:24 INFO : Enable CDC successfully
+2025-02-11 02:52:24 INFO : Set cpu platform type successfully
+2025-02-11 02:52:26 INFO : Set security module specification type to (TPM) successfully
+2025-02-11 02:52:26 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-11 02:52:26 INFO : Set security module specification version to (2.0) successfully
+2025-02-11 02:52:26 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-11 02:52:45 INFO : Update cpu1 thread info successfully
+2025-02-11 02:52:45 INFO : Update cpu2 thread info successfully
+2025-02-11 02:52:49 INFO : Update memory interleave info successfully
+2025-02-11 02:52:49 INFO : Update MCA register value successfully
+2025-02-11 02:53:16 INFO : Update PCIe MMIO info finished
+2025-02-11 02:53:19 INFO : Update SMBios Finished
+2025-02-11 03:42:11 INFO : Enable FDM successfully
+2025-02-11 03:42:11 INFO : Enable EMCA successfully
+2025-02-11 03:42:11 INFO : Update cpu bus info successfully
+2025-02-11 03:42:11 INFO : Disable IOMCA successfully
+2025-02-11 03:42:11 INFO : Disable Viral successfully
+2025-02-11 03:42:11 INFO : Enable CDC successfully
+2025-02-11 03:42:11 INFO : Set cpu platform type successfully
+2025-02-11 03:42:13 INFO : Set security module specification type to (TPM) successfully
+2025-02-11 03:42:13 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-11 03:42:13 INFO : Set security module specification version to (2.0) successfully
+2025-02-11 03:42:13 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-11 03:42:39 INFO : Update cpu1 thread info successfully
+2025-02-11 03:42:39 INFO : Update cpu2 thread info successfully
+2025-02-11 03:42:43 INFO : Update memory interleave info successfully
+2025-02-11 03:42:43 INFO : Update MCA register value successfully
+2025-02-11 03:43:10 INFO : Update PCIe MMIO info finished
+2025-02-11 03:43:13 INFO : Update SMBios Finished
+2025-02-11 04:31:38 INFO : Enable FDM successfully
+2025-02-11 04:31:38 INFO : Enable EMCA successfully
+2025-02-11 04:31:38 INFO : Disable IOMCA successfully
+2025-02-11 04:31:38 INFO : Update cpu bus info successfully
+2025-02-11 04:31:38 INFO : Disable Viral successfully
+2025-02-11 04:31:38 INFO : Enable CDC successfully
+2025-02-11 04:31:38 INFO : Set cpu platform type successfully
+2025-02-11 04:31:40 INFO : Set security module specification type to (TPM) successfully
+2025-02-11 04:31:40 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-11 04:31:40 INFO : Set security module specification version to (2.0) successfully
+2025-02-11 04:31:40 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-11 04:32:04 INFO : Update cpu1 thread info successfully
+2025-02-11 04:32:04 INFO : Update cpu2 thread info successfully
+2025-02-11 04:32:08 INFO : Update memory interleave info successfully
+2025-02-11 04:32:08 INFO : Update MCA register value successfully
+2025-02-11 04:32:35 INFO : Update PCIe MMIO info finished
+2025-02-11 04:32:38 INFO : Update SMBios Finished
+2025-02-11 05:21:36 INFO : Enable FDM successfully
+2025-02-11 05:21:36 INFO : Enable EMCA successfully
+2025-02-11 05:21:36 INFO : Update cpu bus info successfully
+2025-02-11 05:21:36 INFO : Disable IOMCA successfully
+2025-02-11 05:21:36 INFO : Disable Viral successfully
+2025-02-11 05:21:36 INFO : Enable CDC successfully
+2025-02-11 05:21:36 INFO : Set cpu platform type successfully
+2025-02-11 05:21:37 INFO : Set security module specification type to (TPM) successfully
+2025-02-11 05:21:37 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-11 05:21:37 INFO : Set security module specification version to (2.0) successfully
+2025-02-11 05:21:37 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-11 05:22:02 INFO : Update cpu1 thread info successfully
+2025-02-11 05:22:02 INFO : Update cpu2 thread info successfully
+2025-02-11 05:22:06 INFO : Update memory interleave info successfully
+2025-02-11 05:22:06 INFO : Update MCA register value successfully
+2025-02-11 05:22:33 INFO : Update PCIe MMIO info finished
+2025-02-11 05:22:36 INFO : Update SMBios Finished
+2025-02-11 06:11:36 INFO : Enable FDM successfully
+2025-02-11 06:11:36 INFO : Enable EMCA successfully
+2025-02-11 06:11:36 INFO : Disable IOMCA successfully
+2025-02-11 06:11:36 INFO : Update cpu bus info successfully
+2025-02-11 06:11:36 INFO : Disable Viral successfully
+2025-02-11 06:11:36 INFO : Enable CDC successfully
+2025-02-11 06:11:36 INFO : Set cpu platform type successfully
+2025-02-11 06:11:38 INFO : Set security module specification type to (TPM) successfully
+2025-02-11 06:11:38 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-11 06:11:38 INFO : Set security module specification version to (2.0) successfully
+2025-02-11 06:11:38 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-11 06:12:00 INFO : Update cpu1 thread info successfully
+2025-02-11 06:12:00 INFO : Update cpu2 thread info successfully
+2025-02-11 06:12:03 INFO : Update memory interleave info successfully
+2025-02-11 06:12:04 INFO : Update MCA register value successfully
+2025-02-11 06:12:30 INFO : Update PCIe MMIO info finished
+2025-02-11 06:12:34 INFO : Update SMBios Finished
+2025-02-11 07:05:51 WARN : Nand Flash, close nand flash write protection.
+1970-01-01 00:00:30 INFO : No license was detected
+1970-01-01 00:00:30 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:30 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:30 INFO : BMC Rootfs boot from active partition.
+2025-02-11 07:10:18 WARN : Nand Flash, close nand flash write protection.
+2025-02-11 07:31:35 WARN : Nand Flash, close nand flash write protection.
+2025-02-11 07:32:19 WARN : Nand Flash, close nand flash write protection.
+2025-02-11 07:33:42 WARN : Nand Flash, close nand flash write protection.
+2025-02-11 07:33:54 WARN : Nand Flash, close nand flash write protection.
+2025-02-11 09:37:41 INFO : Enable FDM successfully
+2025-02-11 09:37:41 INFO : Enable EMCA successfully
+2025-02-11 09:37:41 INFO : Update cpu bus info successfully
+2025-02-11 09:37:41 INFO : Disable IOMCA successfully
+2025-02-11 09:37:41 INFO : Disable Viral successfully
+2025-02-11 09:37:41 INFO : Enable CDC successfully
+2025-02-11 09:37:41 INFO : Set cpu platform type successfully
+2025-02-11 09:37:43 INFO : Set security module specification type to (TPM) successfully
+2025-02-11 09:37:43 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-11 09:37:43 INFO : Set security module specification version to (2.0) successfully
+2025-02-11 09:37:43 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-11 09:38:02 INFO : Update cpu1 thread info successfully
+2025-02-11 09:38:02 INFO : Update cpu2 thread info successfully
+2025-02-11 09:38:05 INFO : Update memory interleave info successfully
+2025-02-11 09:38:05 INFO : Update MCA register value successfully
+2025-02-11 09:38:33 INFO : Update PCIe MMIO info finished
+2025-02-11 09:38:36 INFO : Update SMBios Finished
+2025-02-12 10:53:31 INFO : Enable FDM successfully
+2025-02-12 10:53:31 INFO : Enable EMCA successfully
+2025-02-12 10:53:31 INFO : Update cpu bus info successfully
+2025-02-12 10:53:31 INFO : Disable IOMCA successfully
+2025-02-12 10:53:31 INFO : Disable Viral successfully
+2025-02-12 10:53:31 INFO : Enable CDC successfully
+2025-02-12 10:53:31 INFO : Set cpu platform type successfully
+2025-02-12 10:53:33 INFO : Set security module specification type to (TPM) successfully
+2025-02-12 10:53:33 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-12 10:53:33 INFO : Set security module specification version to (2.0) successfully
+2025-02-12 10:53:33 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-12 10:53:51 INFO : Update cpu1 thread info successfully
+2025-02-12 10:53:51 INFO : Update cpu2 thread info successfully
+2025-02-12 10:53:54 INFO : Update memory interleave info successfully
+2025-02-12 10:53:55 INFO : Update MCA register value successfully
+2025-02-12 10:54:22 INFO : Update PCIe MMIO info finished
+2025-02-12 10:54:25 INFO : Update SMBios Finished
+2025-02-12 11:04:42 INFO : Enable FDM successfully
+2025-02-12 11:04:42 INFO : Enable EMCA successfully
+2025-02-12 11:04:42 INFO : Update cpu bus info successfully
+2025-02-12 11:04:42 INFO : Disable IOMCA successfully
+2025-02-12 11:04:42 INFO : Disable Viral successfully
+2025-02-12 11:04:42 INFO : Enable CDC successfully
+2025-02-12 11:04:42 INFO : Set cpu platform type successfully
+2025-02-12 11:04:44 INFO : Set security module specification type to (TPM) successfully
+2025-02-12 11:04:44 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-12 11:04:44 INFO : Set security module specification version to (2.0) successfully
+2025-02-12 11:04:44 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-12 11:05:06 INFO : Update cpu1 thread info successfully
+2025-02-12 11:05:06 INFO : Update cpu2 thread info successfully
+2025-02-12 11:05:09 INFO : Update memory interleave info successfully
+2025-02-12 11:05:09 INFO : Update MCA register value successfully
+2025-02-12 11:05:35 INFO : Update PCIe MMIO info finished
+2025-02-12 11:05:42 INFO : Update SMBios Finished
+2025-02-12 11:51:49 INFO : Enable FDM successfully
+2025-02-12 11:51:49 INFO : Enable EMCA successfully
+2025-02-12 11:51:49 INFO : Disable IOMCA successfully
+2025-02-12 11:51:49 INFO : Update cpu bus info successfully
+2025-02-12 11:51:49 INFO : Disable Viral successfully
+2025-02-12 11:51:49 INFO : Enable CDC successfully
+2025-02-12 11:51:49 INFO : Set cpu platform type successfully
+2025-02-12 11:51:50 INFO : Set security module specification type to (TPM) successfully
+2025-02-12 11:51:50 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-12 11:51:50 INFO : Set security module specification version to (2.0) successfully
+2025-02-12 11:51:50 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-12 11:52:10 INFO : Update cpu1 thread info successfully
+2025-02-12 11:52:11 INFO : Update cpu2 thread info successfully
+2025-02-12 11:52:14 INFO : Update memory interleave info successfully
+2025-02-12 11:52:14 INFO : Update MCA register value successfully
+2025-02-12 11:52:42 INFO : Update PCIe MMIO info finished
+2025-02-12 11:52:48 INFO : Update SMBios Finished
+2025-02-12 12:00:38 INFO : Enable FDM successfully
+2025-02-12 12:00:38 INFO : Enable EMCA successfully
+2025-02-12 12:00:38 INFO : Update cpu bus info successfully
+2025-02-12 12:00:38 INFO : Disable IOMCA successfully
+2025-02-12 12:00:38 INFO : Disable Viral successfully
+2025-02-12 12:00:38 INFO : Enable CDC successfully
+2025-02-12 12:00:38 INFO : Set cpu platform type successfully
+2025-02-12 12:00:39 INFO : Set security module specification type to (TPM) successfully
+2025-02-12 12:00:39 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-12 12:00:39 INFO : Set security module specification version to (2.0) successfully
+2025-02-12 12:00:39 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-12 12:01:03 INFO : Update cpu1 thread info successfully
+2025-02-12 12:01:03 INFO : Update cpu2 thread info successfully
+2025-02-12 12:01:07 INFO : Update memory interleave info successfully
+2025-02-12 12:01:07 INFO : Update MCA register value successfully
+2025-02-12 12:01:34 INFO : Update PCIe MMIO info finished
+2025-02-12 12:01:42 INFO : Update SMBios Finished
+2025-02-12 12:25:59 INFO : Enable FDM successfully
+2025-02-12 12:25:59 INFO : Enable EMCA successfully
+2025-02-12 12:25:59 INFO : Update cpu bus info successfully
+2025-02-12 12:25:59 INFO : Disable IOMCA successfully
+2025-02-12 12:25:59 INFO : Disable Viral successfully
+2025-02-12 12:25:59 INFO : Enable CDC successfully
+2025-02-12 12:25:59 INFO : Set cpu platform type successfully
+2025-02-12 12:26:00 INFO : Set security module specification type to (TPM) successfully
+2025-02-12 12:26:00 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-12 12:26:00 INFO : Set security module specification version to (2.0) successfully
+2025-02-12 12:26:00 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-12 12:26:24 INFO : Update cpu1 thread info successfully
+2025-02-12 12:26:24 INFO : Update cpu2 thread info successfully
+2025-02-12 12:26:28 INFO : Update memory interleave info successfully
+2025-02-12 12:26:28 INFO : Update MCA register value successfully
+2025-02-12 12:26:55 INFO : Update PCIe MMIO info finished
+2025-02-12 12:26:58 INFO : Update SMBios Finished
+2025-02-12 12:57:13 INFO : Enable FDM successfully
+2025-02-12 12:57:13 INFO : Enable EMCA successfully
+2025-02-12 12:57:13 INFO : Update cpu bus info successfully
+2025-02-12 12:57:13 INFO : Disable IOMCA successfully
+2025-02-12 12:57:13 INFO : Disable Viral successfully
+2025-02-12 12:57:13 INFO : Enable CDC successfully
+2025-02-12 12:57:13 INFO : Set cpu platform type successfully
+2025-02-12 12:57:14 INFO : Set security module specification type to (TPM) successfully
+2025-02-12 12:57:14 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-12 12:57:14 INFO : Set security module specification version to (2.0) successfully
+2025-02-12 12:57:14 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-12 12:57:35 INFO : Update cpu1 thread info successfully
+2025-02-12 12:57:35 INFO : Update cpu2 thread info successfully
+2025-02-12 12:57:39 INFO : Update memory interleave info successfully
+2025-02-12 12:57:39 INFO : Update MCA register value successfully
+2025-02-12 12:58:06 INFO : Update PCIe MMIO info finished
+2025-02-12 12:58:10 INFO : Update SMBios Finished
+2025-02-12 13:08:27 INFO : Enable FDM successfully
+2025-02-12 13:08:27 INFO : Enable EMCA successfully
+2025-02-12 13:08:27 INFO : Disable IOMCA successfully
+2025-02-12 13:08:27 INFO : Update cpu bus info successfully
+2025-02-12 13:08:27 INFO : Disable Viral successfully
+2025-02-12 13:08:27 INFO : Enable CDC successfully
+2025-02-12 13:08:27 INFO : Set cpu platform type successfully
+2025-02-12 13:08:28 INFO : Set security module specification type to (TPM) successfully
+2025-02-12 13:08:28 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-12 13:08:28 INFO : Set security module specification version to (2.0) successfully
+2025-02-12 13:08:28 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-12 13:08:51 INFO : Update cpu1 thread info successfully
+2025-02-12 13:08:51 INFO : Update cpu2 thread info successfully
+2025-02-12 13:08:55 INFO : Update memory interleave info successfully
+2025-02-12 13:08:55 INFO : Update MCA register value successfully
+2025-02-12 13:09:20 INFO : Update PCIe MMIO info finished
+2025-02-12 13:09:28 INFO : Update SMBios Finished
+2025-02-12 15:34:57 INFO : Enable FDM successfully
+2025-02-12 15:34:58 INFO : Enable EMCA successfully
+2025-02-12 15:34:58 INFO : Disable IOMCA successfully
+2025-02-12 15:34:58 INFO : Update cpu bus info successfully
+2025-02-12 15:34:58 INFO : Disable Viral successfully
+2025-02-12 15:34:58 INFO : Enable CDC successfully
+2025-02-12 15:34:58 INFO : Set cpu platform type successfully
+2025-02-12 15:34:59 INFO : Set security module specification type to (TPM) successfully
+2025-02-12 15:34:59 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-12 15:34:59 INFO : Set security module specification version to (2.0) successfully
+2025-02-12 15:34:59 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-12 15:35:22 INFO : Update cpu1 thread info successfully
+2025-02-12 15:35:22 INFO : Update cpu2 thread info successfully
+2025-02-12 15:35:26 INFO : Update memory interleave info successfully
+2025-02-12 15:35:26 INFO : Update MCA register value successfully
+2025-02-12 15:35:53 INFO : Update PCIe MMIO info finished
+2025-02-12 15:35:59 INFO : Update SMBios Finished
+2025-02-12 15:45:35 INFO : Enable FDM successfully
+2025-02-12 15:45:35 INFO : Enable EMCA successfully
+2025-02-12 15:45:35 INFO : Update cpu bus info successfully
+2025-02-12 15:45:35 INFO : Disable IOMCA successfully
+2025-02-12 15:45:35 INFO : Disable Viral successfully
+2025-02-12 15:45:35 INFO : Enable CDC successfully
+2025-02-12 15:45:35 INFO : Set cpu platform type successfully
+2025-02-12 15:45:37 INFO : Set security module specification type to (TPM) successfully
+2025-02-12 15:45:37 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-12 15:45:37 INFO : Set security module specification version to (2.0) successfully
+2025-02-12 15:45:37 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-12 15:46:01 INFO : Update cpu1 thread info successfully
+2025-02-12 15:46:01 INFO : Update cpu2 thread info successfully
+2025-02-12 15:46:05 INFO : Update memory interleave info successfully
+2025-02-12 15:46:05 INFO : Update MCA register value successfully
+2025-02-12 15:46:33 INFO : Update PCIe MMIO info finished
+2025-02-12 15:46:41 INFO : Update SMBios Finished
+2025-02-12 15:57:31 INFO : Enable FDM successfully
+2025-02-12 15:57:31 INFO : Enable EMCA successfully
+2025-02-12 15:57:31 INFO : Update cpu bus info successfully
+2025-02-12 15:57:31 INFO : Disable IOMCA successfully
+2025-02-12 15:57:31 INFO : Disable Viral successfully
+2025-02-12 15:57:31 INFO : Enable CDC successfully
+2025-02-12 15:57:31 INFO : Set cpu platform type successfully
+2025-02-12 15:57:32 INFO : Set security module specification type to (TPM) successfully
+2025-02-12 15:57:32 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-12 15:57:33 INFO : Set security module specification version to (2.0) successfully
+2025-02-12 15:57:33 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-12 15:57:55 INFO : Update cpu1 thread info successfully
+2025-02-12 15:57:55 INFO : Update cpu2 thread info successfully
+2025-02-12 15:57:59 INFO : Update memory interleave info successfully
+2025-02-12 15:57:59 INFO : Update MCA register value successfully
+2025-02-12 15:58:24 INFO : Update PCIe MMIO info finished
+2025-02-12 15:58:32 INFO : Update SMBios Finished
+2025-02-13 08:32:37 WARN : Nand Flash, close nand flash write protection.
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Rootfs boot from active partition.
+2025-02-13 08:37:01 WARN : Nand Flash, close nand flash write protection.
+2025-02-13 08:38:32 WARN : Nand Flash, close nand flash write protection.
+2025-02-13 09:20:34 INFO : Forbid to set FRU0 power on successfully
+2025-02-13 09:20:41 INFO : Forbid to set FRU0 power on successfully
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Rootfs boot from active partition.
+2025-02-13 09:23:28 WARN : Nand Flash, close nand flash write protection.
+2025-02-13 09:24:26 INFO : Enable FDM successfully
+2025-02-13 09:24:26 INFO : Enable EMCA successfully
+2025-02-13 09:24:26 INFO : Disable IOMCA successfully
+2025-02-13 09:24:26 INFO : Disable Viral successfully
+2025-02-13 09:24:26 INFO : Enable CDC successfully
+2025-02-13 09:24:26 INFO : Set cpu platform type successfully
+2025-02-13 09:24:27 INFO : Update cpu bus info successfully
+2025-02-13 09:24:28 INFO : Set security module specification type to (TPM) successfully
+2025-02-13 09:24:28 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-13 09:24:28 INFO : Set security module specification version to (2.0) successfully
+2025-02-13 09:24:28 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-13 09:24:51 INFO : Update cpu1 thread info successfully
+2025-02-13 09:24:51 INFO : Update cpu2 thread info successfully
+2025-02-13 09:24:55 INFO : Update memory interleave info successfully
+2025-02-13 09:24:55 INFO : Update MCA register value successfully
+2025-02-13 09:25:16 INFO : Update PCIe MMIO info finished
+2025-02-13 09:25:21 INFO : Update SMBios Finished
+2025-02-13 09:29:30 WARN : Nand Flash, close nand flash write protection.
+2025-02-13 09:30:10 WARN : Nand Flash, close nand flash write protection.
+2025-02-13 09:30:11 INFO : Forbid to set FRU0 power on successfully
+2025-02-13 09:30:22 INFO : Allow to set FRU0 power on successfully
+2025-02-13 09:31:25 WARN : Nand Flash, close nand flash write protection.
+2025-02-13 09:31:25 INFO : Upgrade bios.hpm started
+2025-02-13 09:31:25 INFO : Forbid to set FRU0 power on successfully
+2025-02-13 09:34:11 INFO : Upgrade (BIOS) with (bios.hpm) from version(8.60) successfully
+2025-02-13 09:34:21 INFO : Allow to set FRU0 power on successfully
+2025-02-13 09:43:00 INFO : Enable FDM successfully
+2025-02-13 09:43:00 INFO : Enable EMCA successfully
+2025-02-13 09:43:00 INFO : Update cpu bus info successfully
+2025-02-13 09:43:00 INFO : Disable IOMCA successfully
+2025-02-13 09:43:00 INFO : Disable Viral successfully
+2025-02-13 09:43:00 INFO : Enable CDC successfully
+2025-02-13 09:43:00 INFO : Set cpu platform type successfully
+2025-02-13 09:43:02 INFO : Set security module specification type to (TPM) successfully
+2025-02-13 09:43:02 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-13 09:43:02 INFO : Set security module specification version to (2.0) successfully
+2025-02-13 09:43:02 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-13 09:44:41 INFO : Enable FDM successfully
+2025-02-13 09:44:41 INFO : Update cpu bus info successfully
+2025-02-13 09:44:41 INFO : Enable EMCA successfully
+2025-02-13 09:44:41 INFO : Disable IOMCA successfully
+2025-02-13 09:44:41 INFO : Disable Viral successfully
+2025-02-13 09:44:41 INFO : Enable CDC successfully
+2025-02-13 09:44:41 INFO : Set cpu platform type successfully
+2025-02-13 09:44:43 INFO : Set security module specification type to (TPM) successfully
+2025-02-13 09:44:43 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-13 09:44:43 INFO : Set security module specification version to (2.0) successfully
+2025-02-13 09:44:43 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-13 09:45:07 INFO : Update cpu1 thread info successfully
+2025-02-13 09:45:07 INFO : Update cpu2 thread info successfully
+2025-02-13 09:45:20 INFO : Update memory interleave info successfully
+2025-02-13 09:45:20 INFO : Update MCA register value successfully
+2025-02-13 09:45:41 INFO : Update PCIe MMIO info finished
+2025-02-13 09:45:46 INFO : Update SMBios Finished
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Rootfs boot from active partition.
+2025-02-18 15:07:09 WARN : Nand Flash, close nand flash write protection.
+2025-02-21 10:14:06 INFO : Enable FDM successfully
+2025-02-21 10:14:06 INFO : Enable EMCA successfully
+2025-02-21 10:14:06 INFO : Update cpu bus info successfully
+2025-02-21 10:14:06 INFO : Disable IOMCA successfully
+2025-02-21 10:14:06 INFO : Disable Viral successfully
+2025-02-21 10:14:06 INFO : Enable CDC successfully
+2025-02-21 10:14:06 INFO : Set cpu platform type successfully
+2025-02-21 10:14:08 INFO : Set security module specification type to (TPM) successfully
+2025-02-21 10:14:08 INFO : Set security module manufacturer name to (IFX) successfully
+2025-02-21 10:14:08 INFO : Set security module specification version to (2.0) successfully
+2025-02-21 10:14:08 INFO : Set security module manufacturer version to (7.62) successfully
+2025-02-21 10:14:30 INFO : Update cpu1 thread info successfully
+2025-02-21 10:14:30 INFO : Update cpu2 thread info successfully
+2025-02-21 10:14:34 INFO : Update memory interleave info successfully
+2025-02-21 10:14:34 INFO : Update MCA register value successfully
+2025-02-21 10:14:55 INFO : Update PCIe MMIO info finished
+2025-02-21 10:15:00 INFO : Update SMBios Finished
+2025-02-24 12:58:51 WARN : Nand Flash, close nand flash write protection.
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Rootfs boot from active partition.
+2025-02-24 13:03:10 WARN : Nand Flash, close nand flash write protection.
+1970-01-01 00:00:25 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:25 INFO : No license was detected
+1970-01-01 00:00:25 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:25 INFO : BMC Rootfs boot from active partition.
+2025-02-26 07:36:03 WARN : Nand Flash, close nand flash write protection.
+2025-02-26 07:46:03 INFO : SSL Server Certificate is about to expire or has expired
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Rootfs boot from active partition.
+2025-02-26 08:28:55 WARN : Nand Flash, close nand flash write protection.
+2025-02-26 08:38:56 INFO : SSL Server Certificate is about to expire or has expired
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Rootfs boot from active partition.
+2025-03-05 17:41:13 WARN : Nand Flash, close nand flash write protection.
+2025-03-05 17:51:13 INFO : SSL Server Certificate is about to expire or has expired
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:25 INFO : BMC Rootfs boot from active partition.
+2025-03-05 18:19:42 WARN : Nand Flash, close nand flash write protection.
+2025-03-05 18:29:43 INFO : SSL Server Certificate is about to expire or has expired
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Rootfs boot from active partition.
+2025-07-03 07:53:26 WARN : Nand Flash, close nand flash write protection.
+2025-07-03 08:03:26 INFO : SSL Server Certificate is about to expire or has expired
+2025-07-21 11:55:40 INFO : Enable FDM successfully
+2025-07-21 11:55:41 INFO : Enable EMCA successfully
+2025-07-21 11:55:41 INFO : Update cpu bus info successfully
+2025-07-21 11:55:41 INFO : Disable IOMCA successfully
+2025-07-21 11:55:41 INFO : Disable Viral successfully
+2025-07-21 11:55:41 INFO : Enable CDC successfully
+2025-07-21 11:55:41 INFO : Set cpu platform type successfully
+2025-07-21 11:55:42 INFO : Set security module specification type to (TPM) successfully
+2025-07-21 11:55:42 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-21 11:55:42 INFO : Set security module specification version to (2.0) successfully
+2025-07-21 11:55:42 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-21 11:56:06 INFO : Update cpu1 thread info successfully
+2025-07-21 11:56:06 INFO : Update cpu2 thread info successfully
+2025-07-21 11:56:09 INFO : Update memory interleave info successfully
+2025-07-21 11:56:10 INFO : Update MCA register value successfully
+2025-07-21 11:56:33 INFO : Update PCIe MMIO info finished
+2025-07-21 11:56:42 INFO : Update SMBios Finished
+2025-07-21 12:08:30 INFO : Enable FDM successfully
+2025-07-21 12:08:30 INFO : Enable EMCA successfully
+2025-07-21 12:08:30 INFO : Update cpu bus info successfully
+2025-07-21 12:08:30 INFO : Disable IOMCA successfully
+2025-07-21 12:08:30 INFO : Disable Viral successfully
+2025-07-21 12:08:30 INFO : Enable CDC successfully
+2025-07-21 12:08:30 INFO : Set cpu platform type successfully
+2025-07-21 12:08:31 INFO : Set security module specification type to (TPM) successfully
+2025-07-21 12:08:31 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-21 12:08:31 INFO : Set security module specification version to (2.0) successfully
+2025-07-21 12:08:31 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-21 12:08:55 INFO : Update cpu1 thread info successfully
+2025-07-21 12:08:55 INFO : Update cpu2 thread info successfully
+2025-07-21 12:08:59 INFO : Update memory interleave info successfully
+2025-07-21 12:08:59 INFO : Update MCA register value successfully
+2025-07-21 12:09:19 INFO : Update PCIe MMIO info finished
+2025-07-21 12:09:31 INFO : Update SMBios Finished
+2025-07-21 14:27:10 INFO : Enable FDM successfully
+2025-07-21 14:27:10 INFO : Enable EMCA successfully
+2025-07-21 14:27:10 INFO : Disable IOMCA successfully
+2025-07-21 14:27:10 INFO : Update cpu bus info successfully
+2025-07-21 14:27:10 INFO : Disable Viral successfully
+2025-07-21 14:27:10 INFO : Enable CDC successfully
+2025-07-21 14:27:10 INFO : Set cpu platform type successfully
+2025-07-21 14:27:12 INFO : Set security module specification type to (TPM) successfully
+2025-07-21 14:27:12 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-21 14:27:12 INFO : Set security module specification version to (2.0) successfully
+2025-07-21 14:27:12 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-21 14:27:29 INFO : Update cpu1 thread info successfully
+2025-07-21 14:27:29 INFO : Update cpu2 thread info successfully
+2025-07-21 14:27:33 INFO : Update memory interleave info successfully
+2025-07-21 14:27:33 INFO : Update MCA register value successfully
+2025-07-21 14:27:56 INFO : Update PCIe MMIO info finished
+2025-07-21 14:28:04 INFO : Update SMBios Finished
+2025-07-21 14:39:42 INFO : Enable FDM successfully
+2025-07-21 14:39:42 INFO : Enable EMCA successfully
+2025-07-21 14:39:42 INFO : Disable IOMCA successfully
+2025-07-21 14:39:42 INFO : Update cpu bus info successfully
+2025-07-21 14:39:42 INFO : Disable Viral successfully
+2025-07-21 14:39:42 INFO : Enable CDC successfully
+2025-07-21 14:39:42 INFO : Set cpu platform type successfully
+2025-07-21 14:39:44 INFO : Set security module specification type to (TPM) successfully
+2025-07-21 14:39:44 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-21 14:39:44 INFO : Set security module specification version to (2.0) successfully
+2025-07-21 14:39:44 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-21 14:40:02 INFO : Update cpu1 thread info successfully
+2025-07-21 14:40:02 INFO : Update cpu2 thread info successfully
+2025-07-21 14:40:06 INFO : Update memory interleave info successfully
+2025-07-21 14:40:06 INFO : Update MCA register value successfully
+2025-07-21 14:40:26 INFO : Update PCIe MMIO info finished
+2025-07-21 14:40:41 INFO : Update SMBios Finished
+2025-07-22 12:03:05 INFO : Enable FDM successfully
+2025-07-22 12:03:05 INFO : Enable EMCA successfully
+2025-07-22 12:03:05 INFO : Disable IOMCA successfully
+2025-07-22 12:03:05 INFO : Disable Viral successfully
+2025-07-22 12:03:05 INFO : Update cpu bus info successfully
+2025-07-22 12:03:05 INFO : Enable CDC successfully
+2025-07-22 12:03:05 INFO : Set cpu platform type successfully
+2025-07-22 12:03:07 INFO : Set security module specification type to (TPM) successfully
+2025-07-22 12:03:07 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-22 12:03:07 INFO : Set security module specification version to (2.0) successfully
+2025-07-22 12:03:07 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-22 12:03:24 INFO : Update cpu1 thread info successfully
+2025-07-22 12:03:24 INFO : Update cpu2 thread info successfully
+2025-07-22 12:03:28 INFO : Update memory interleave info successfully
+2025-07-22 12:03:28 INFO : Update MCA register value successfully
+2025-07-22 12:03:51 INFO : Update PCIe MMIO info finished
+2025-07-22 12:03:59 INFO : Update SMBios Finished
+2025-07-22 12:14:59 INFO : Enable FDM successfully
+2025-07-22 12:14:59 INFO : Enable EMCA successfully
+2025-07-22 12:14:59 INFO : Disable IOMCA successfully
+2025-07-22 12:14:59 INFO : Update cpu bus info successfully
+2025-07-22 12:14:59 INFO : Disable Viral successfully
+2025-07-22 12:14:59 INFO : Enable CDC successfully
+2025-07-22 12:14:59 INFO : Set cpu platform type successfully
+2025-07-22 12:15:00 INFO : Set security module specification type to (TPM) successfully
+2025-07-22 12:15:00 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-22 12:15:00 INFO : Set security module specification version to (2.0) successfully
+2025-07-22 12:15:00 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-22 12:15:23 INFO : Update cpu1 thread info successfully
+2025-07-22 12:15:23 INFO : Update cpu2 thread info successfully
+2025-07-22 12:15:26 INFO : Update memory interleave info successfully
+2025-07-22 12:15:26 INFO : Update MCA register value successfully
+2025-07-22 12:15:47 INFO : Update PCIe MMIO info finished
+2025-07-22 12:16:01 INFO : Update SMBios Finished
+2025-07-23 11:36:39 INFO : Enable FDM successfully
+2025-07-23 11:36:39 INFO : Enable EMCA successfully
+2025-07-23 11:36:39 INFO : Disable IOMCA successfully
+2025-07-23 11:36:39 INFO : Update cpu bus info successfully
+2025-07-23 11:36:39 INFO : Disable Viral successfully
+2025-07-23 11:36:39 INFO : Enable CDC successfully
+2025-07-23 11:36:39 INFO : Set cpu platform type successfully
+2025-07-23 11:36:40 INFO : Set security module specification type to (TPM) successfully
+2025-07-23 11:36:40 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-23 11:36:40 INFO : Set security module specification version to (2.0) successfully
+2025-07-23 11:36:40 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-23 11:37:00 INFO : Update cpu1 thread info successfully
+2025-07-23 11:37:00 INFO : Update cpu2 thread info successfully
+2025-07-23 11:37:03 INFO : Update memory interleave info successfully
+2025-07-23 11:37:04 INFO : Update MCA register value successfully
+2025-07-23 11:37:27 INFO : Update PCIe MMIO info finished
+2025-07-23 11:37:34 INFO : Update SMBios Finished
+2025-07-23 11:48:32 INFO : Enable FDM successfully
+2025-07-23 11:48:32 INFO : Enable EMCA successfully
+2025-07-23 11:48:32 INFO : Disable IOMCA successfully
+2025-07-23 11:48:32 INFO : Update cpu bus info successfully
+2025-07-23 11:48:32 INFO : Disable Viral successfully
+2025-07-23 11:48:32 INFO : Enable CDC successfully
+2025-07-23 11:48:32 INFO : Set cpu platform type successfully
+2025-07-23 11:48:33 INFO : Set security module specification type to (TPM) successfully
+2025-07-23 11:48:33 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-23 11:48:33 INFO : Set security module specification version to (2.0) successfully
+2025-07-23 11:48:33 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-23 11:48:53 INFO : Update cpu1 thread info successfully
+2025-07-23 11:48:53 INFO : Update cpu2 thread info successfully
+2025-07-23 11:48:57 INFO : Update memory interleave info successfully
+2025-07-23 11:48:57 INFO : Update MCA register value successfully
+2025-07-23 11:49:18 INFO : Update PCIe MMIO info finished
+2025-07-23 11:49:32 INFO : Update SMBios Finished
+2025-07-23 13:19:49 INFO : Enable FDM successfully
+2025-07-23 13:19:49 INFO : Enable EMCA successfully
+2025-07-23 13:19:49 INFO : Update cpu bus info successfully
+2025-07-23 13:19:49 INFO : Disable IOMCA successfully
+2025-07-23 13:19:49 INFO : Disable Viral successfully
+2025-07-23 13:19:49 INFO : Enable CDC successfully
+2025-07-23 13:19:49 INFO : Set cpu platform type successfully
+2025-07-23 13:19:51 INFO : Set security module specification type to (TPM) successfully
+2025-07-23 13:19:51 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-23 13:19:51 INFO : Set security module specification version to (2.0) successfully
+2025-07-23 13:19:51 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-23 13:20:12 INFO : Update cpu1 thread info successfully
+2025-07-23 13:20:12 INFO : Update cpu2 thread info successfully
+2025-07-23 13:20:16 INFO : Update memory interleave info successfully
+2025-07-23 13:20:16 INFO : Update MCA register value successfully
+2025-07-23 13:20:39 INFO : Update PCIe MMIO info finished
+2025-07-23 13:20:47 INFO : Update SMBios Finished
+2025-07-23 13:31:59 INFO : Enable FDM successfully
+2025-07-23 13:31:59 INFO : Enable EMCA successfully
+2025-07-23 13:31:59 INFO : Disable IOMCA successfully
+2025-07-23 13:31:59 INFO : Update cpu bus info successfully
+2025-07-23 13:31:59 INFO : Disable Viral successfully
+2025-07-23 13:31:59 INFO : Enable CDC successfully
+2025-07-23 13:31:59 INFO : Set cpu platform type successfully
+2025-07-23 13:32:00 INFO : Set security module specification type to (TPM) successfully
+2025-07-23 13:32:00 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-23 13:32:01 INFO : Set security module specification version to (2.0) successfully
+2025-07-23 13:32:01 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-23 13:32:27 INFO : Update cpu1 thread info successfully
+2025-07-23 13:32:27 INFO : Update cpu2 thread info successfully
+2025-07-23 13:32:31 INFO : Update memory interleave info successfully
+2025-07-23 13:32:31 INFO : Update MCA register value successfully
+2025-07-23 13:32:52 INFO : Update PCIe MMIO info finished
+2025-07-23 13:33:06 INFO : Update SMBios Finished
+2025-07-23 19:41:05 INFO : Enable FDM successfully
+2025-07-23 19:41:05 INFO : Enable EMCA successfully
+2025-07-23 19:41:05 INFO : Update cpu bus info successfully
+2025-07-23 19:41:05 INFO : Disable IOMCA successfully
+2025-07-23 19:41:05 INFO : Disable Viral successfully
+2025-07-23 19:41:05 INFO : Enable CDC successfully
+2025-07-23 19:41:05 INFO : Set cpu platform type successfully
+2025-07-23 19:41:07 INFO : Set security module specification type to (TPM) successfully
+2025-07-23 19:41:07 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-23 19:41:07 INFO : Set security module specification version to (2.0) successfully
+2025-07-23 19:41:07 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-23 19:41:29 INFO : Update cpu1 thread info successfully
+2025-07-23 19:41:29 INFO : Update cpu2 thread info successfully
+2025-07-23 19:41:33 INFO : Update memory interleave info successfully
+2025-07-23 19:41:33 INFO : Update MCA register value successfully
+2025-07-23 19:41:54 INFO : Update PCIe MMIO info finished
+2025-07-23 19:41:59 INFO : Update SMBios Finished
+2025-07-23 21:29:29 INFO : Enable FDM successfully
+2025-07-23 21:29:29 INFO : Enable EMCA successfully
+2025-07-23 21:29:29 INFO : Update cpu bus info successfully
+2025-07-23 21:29:29 INFO : Disable IOMCA successfully
+2025-07-23 21:29:29 INFO : Disable Viral successfully
+2025-07-23 21:29:29 INFO : Enable CDC successfully
+2025-07-23 21:29:29 INFO : Set cpu platform type successfully
+2025-07-23 21:29:31 INFO : Set security module specification type to (TPM) successfully
+2025-07-23 21:29:31 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-23 21:29:31 INFO : Set security module specification version to (2.0) successfully
+2025-07-23 21:29:31 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-23 21:29:52 INFO : Update cpu1 thread info successfully
+2025-07-23 21:29:52 INFO : Update cpu2 thread info successfully
+2025-07-23 21:29:56 INFO : Update memory interleave info successfully
+2025-07-23 21:29:56 INFO : Update MCA register value successfully
+2025-07-23 21:30:17 INFO : Update PCIe MMIO info finished
+2025-07-23 21:30:22 INFO : Update SMBios Finished
+2025-07-23 22:33:27 INFO : Enable FDM successfully
+2025-07-23 22:33:27 INFO : Enable EMCA successfully
+2025-07-23 22:33:27 INFO : Disable IOMCA successfully
+2025-07-23 22:33:27 INFO : Update cpu bus info successfully
+2025-07-23 22:33:27 INFO : Disable Viral successfully
+2025-07-23 22:33:27 INFO : Enable CDC successfully
+2025-07-23 22:33:27 INFO : Set cpu platform type successfully
+2025-07-23 22:33:29 INFO : Set security module specification type to (TPM) successfully
+2025-07-23 22:33:29 INFO : Set security module manufacturer name to (IFX) successfully
+2025-07-23 22:33:29 INFO : Set security module specification version to (2.0) successfully
+2025-07-23 22:33:29 INFO : Set security module manufacturer version to (7.62) successfully
+2025-07-23 22:33:55 INFO : Update cpu1 thread info successfully
+2025-07-23 22:33:55 INFO : Update cpu2 thread info successfully
+2025-07-23 22:33:59 INFO : Update memory interleave info successfully
+2025-07-23 22:33:59 INFO : Update MCA register value successfully
+2025-07-23 22:34:19 INFO : Update PCIe MMIO info finished
+2025-07-23 22:34:25 INFO : Update SMBios Finished
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Rootfs boot from active partition.
+2025-10-14 17:03:11 WARN : Nand Flash, close nand flash write protection.
+2025-10-14 17:13:11 INFO : SSL Server Certificate is about to expire or has expired
+2025-11-13 17:22:10 INFO : Enable FDM successfully
+2025-11-13 17:22:10 INFO : Enable EMCA successfully
+2025-11-13 17:22:10 INFO : Update cpu bus info successfully
+2025-11-13 17:22:10 INFO : Disable IOMCA successfully
+2025-11-13 17:22:10 INFO : Disable Viral successfully
+2025-11-13 17:22:10 INFO : Enable CDC successfully
+2025-11-13 17:22:10 INFO : Set cpu platform type successfully
+2025-11-13 17:22:11 INFO : Set security module specification type to (TPM) successfully
+2025-11-13 17:22:11 INFO : Set security module manufacturer name to (IFX) successfully
+2025-11-13 17:22:11 INFO : Set security module specification version to (2.0) successfully
+2025-11-13 17:22:11 INFO : Set security module manufacturer version to (7.62) successfully
+2025-11-13 17:22:34 INFO : Update cpu1 thread info successfully
+2025-11-13 17:22:34 INFO : Update cpu2 thread info successfully
+2025-11-13 17:22:37 INFO : Update memory interleave info successfully
+2025-11-13 17:22:38 INFO : Update MCA register value successfully
+2025-11-13 17:22:58 INFO : Update PCIe MMIO info finished
+2025-11-13 17:23:04 INFO : Update SMBios Finished
+1970-01-01 00:00:24 INFO : No license was detected
+1970-01-01 00:00:24 INFO : Secure Bootloader/FW boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Uboot boot from active partition.
+1970-01-01 00:00:24 INFO : BMC Rootfs boot from active partition.
+2026-01-29 12:28:45 WARN : Nand Flash, close nand flash write protection.
+2026-01-29 12:38:46 INFO : SSL Server Certificate is about to expire or has expired
+2026-02-02 18:04:12 INFO : Enable FDM successfully
+2026-02-02 18:04:12 INFO : Enable EMCA successfully
+2026-02-02 18:04:12 INFO : Update cpu bus info successfully
+2026-02-02 18:04:12 INFO : Disable IOMCA successfully
+2026-02-02 18:04:12 INFO : Disable Viral successfully
+2026-02-02 18:04:12 INFO : Enable CDC successfully
+2026-02-02 18:04:12 INFO : Set cpu platform type successfully
+2026-02-02 18:04:14 INFO : Set security module specification type to (TPM) successfully
+2026-02-02 18:04:14 INFO : Set security module manufacturer name to (IFX) successfully
+2026-02-02 18:04:14 INFO : Set security module specification version to (2.0) successfully
+2026-02-02 18:04:14 INFO : Set security module manufacturer version to (7.62) successfully
+2026-02-02 18:04:31 INFO : Update cpu1 thread info successfully
+2026-02-02 18:04:31 INFO : Update cpu2 thread info successfully
+2026-02-02 18:04:35 INFO : Update memory interleave info successfully
+2026-02-02 18:04:35 INFO : Update MCA register value successfully
+2026-02-02 18:04:55 INFO : Update PCIe MMIO info finished
+2026-02-02 18:05:01 INFO : Update SMBios Finished

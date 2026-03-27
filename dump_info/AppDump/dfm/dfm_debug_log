@@ -1,0 +1,96 @@
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:57:58+00:00 77r2288-mws-02 dfm: [ dfm ] unload xml contains Connector RaidControllerConnector[0xfd]
+2026-02-02T17:57:58+00:00 77r2288-mws-02 dfm: [ dfm ] unload position send msg: RaidControllerConnector[0xfd]
+2026-02-02T17:57:58+00:00 77r2288-mws-02 dfm: [ dfm ] unload xml contains Connector DrivePartitionConnector[0xfa]
+2026-02-02T17:57:58+00:00 77r2288-mws-02 dfm: [ dfm ] unload position send msg: DrivePartitionConnector[0xfa]
+2026-02-02T17:57:59+00:00 77r2288-mws-02 dfm: [ dfm ] unload xml contains Connector LogicalDriveDynamicConnector[0xfb]
+2026-02-02T17:57:59+00:00 77r2288-mws-02 dfm: [ dfm ] unload position send msg: LogicalDriveDynamicConnector[0xfb]
+2026-02-02T17:58:00+00:00 77r2288-mws-02 dfm: [ dfm ] unload xml contains Connector DiskArrayDynamicConnector[0xf7]
+2026-02-02T17:58:00+00:00 77r2288-mws-02 dfm: [ dfm ] unload position send msg: DiskArrayDynamicConnector[0xf7]
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T17:58:02+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-801.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port0-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(322): g_key_file_get_string_list(Port1-901.MacAddr in per_config_permanent.ini) failed: val_cnt 0.
+2026-02-02T18:07:38+00:00 77r2288-mws-02 network_config: [2039] persistance_cfg.c(402): cfg_read_f_v2 failed: -4999988.
+2026-02-02T18:07:42+00:00 77r2288-mws-02 dfm: [ dfm ] Load DrivePartition_01.xml successfully.
+2026-02-02T18:08:15+00:00 77r2288-mws-02 dfm: [ dfm ] Load RaidController_01.xml successfully.
+2026-02-02T18:08:21+00:00 77r2288-mws-02 dfm: [ dfm ] Load LogicalDriveDynamic_01.xml successfully.
+2026-02-02T18:08:21+00:00 77r2288-mws-02 dfm: [ dfm ] Load DiskArrayDynamic_01.xml successfully.
+2026-02-02T18:08:23+00:00 77r2288-mws-02 dfm: [ dfm ] unload xml contains Connector LogicalDriveDynamicConnector[0xfb]
+2026-02-02T18:08:23+00:00 77r2288-mws-02 dfm: [ dfm ] unload position send msg: LogicalDriveDynamicConnector[0xfb]
+2026-02-02T18:08:29+00:00 77r2288-mws-02 dfm: [ dfm ] Load LogicalDriveDynamic_01.xml successfully.
+2026-02-02T18:08:31+00:00 77r2288-mws-02 dfm: [ dfm ] unload xml contains Connector LogicalDriveDynamicConnector[0xfb]
+2026-02-02T18:08:31+00:00 77r2288-mws-02 dfm: [ dfm ] unload position send msg: LogicalDriveDynamicConnector[0xfb]
+2026-02-02T18:08:38+00:00 77r2288-mws-02 dfm: [ dfm ] Load LogicalDriveDynamic_01.xml successfully.
+2026-02-02T18:08:39+00:00 77r2288-mws-02 dfm: [ dfm ] unload xml contains Connector LogicalDriveDynamicConnector[0xfb]
+2026-02-02T18:08:39+00:00 77r2288-mws-02 dfm: [ dfm ] unload position send msg: LogicalDriveDynamicConnector[0xfb]
+2026-02-02T18:08:46+00:00 77r2288-mws-02 dfm: [ dfm ] Load LogicalDriveDynamic_01.xml successfully.
+2026-02-02T18:08:48+00:00 77r2288-mws-02 dfm: [ dfm ] unload xml contains Connector LogicalDriveDynamicConnector[0xfb]
+2026-02-02T18:08:48+00:00 77r2288-mws-02 dfm: [ dfm ] unload position send msg: LogicalDriveDynamicConnector[0xfb]
+2026-02-02T18:08:54+00:00 77r2288-mws-02 dfm: [ dfm ] Load LogicalDriveDynamic_01.xml successfully.
+2026-02-06T18:11:19+00:00 77r2288-mws-02 dfm: [_get_prop_by_objptr]3918 fail to get obj InnerBackplaneConnect.(Id), ret:65541
+2026-02-06T18:11:19+00:00 77r2288-mws-02 dfm: [_get_prop_by_objptr]3918 fail to get obj RaidCardConnect.(Id), ret:65541
+2026-02-06T18:11:20+00:00 77r2288-mws-02 dfm: [_get_prop_by_objptr]3918 fail to get obj M2TrnsCardSlot2Connect-8.(Present), ret:131077
+2026-02-06T18:11:20+00:00 77r2288-mws-02 dfm: [_get_prop_by_objptr]3918 fail to get obj M2TrnsCardSlot2Connect-8.(Id), ret:131077
+2026-02-06T18:11:20+00:00 77r2288-mws-02 dfm: [_get_prop_by_objptr]3918 fail to get obj M2TrnsCardSlot2Connect-9.(Present), ret:131077
+2026-02-06T18:11:20+00:00 77r2288-mws-02 dfm: [_get_prop_by_objptr]3918 fail to get obj M2TrnsCardSlot2Connect-9.(Id), ret:131077
+2026-02-06T18:11:21+00:00 77r2288-mws-02 dfm: [_get_prop_by_objptr]3918 fail to get obj LomCardConnect.(Id), ret:65541
+2026-02-06T18:11:21+00:00 77r2288-mws-02 dfm: [_get_prop_by_objptr]3918 fail to get obj RiserCard3Connect.(Id), ret:65541

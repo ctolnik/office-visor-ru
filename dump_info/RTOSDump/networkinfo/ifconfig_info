@@ -1,0 +1,36 @@
+eth0      Link encap:Ethernet  HWaddr 34:73:79:2D:9F:0F  
+          UP BROADCAST RUNNING  MTU:1500  Metric:1
+          RX packets:7591098 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:7591099 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:576922726 (550.1 MiB)  TX bytes:485830362 (463.3 MiB)
+          Base address:0xa000 Memory:cd00000-0 
+
+eth1      Link encap:Ethernet  HWaddr 34:73:79:2D:9F:0F  
+          UP BROADCAST RUNNING  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:1 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:90 (90.0 B)
+          Base address:0xe000 Memory:cd01000-0 
+
+eth2      Link encap:Ethernet  HWaddr 34:73:79:2D:9F:0F  
+          inet addr:10.77.232.2  Bcast:10.77.232.255  Mask:255.255.255.0
+          inet6 addr: fe80::3673:79ff:fe2d:9f0f/64 Scope:Link
+          inet6 addr: 2a02:5501:0:2005:3673:79ff:fe2d:9f0f/64 Scope:Global
+          UP BROADCAST RUNNING  MTU:1500  Metric:1
+          RX packets:4798209 errors:0 dropped:23727 overruns:0 frame:0
+          TX packets:3216835 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:547639248 (522.2 MiB)  TX bytes:682928263 (651.2 MiB)
+          Base address:0xc000 Memory:cd02000-0 
+
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:65536  Metric:1
+          RX packets:8751218 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:8751218 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:2227604813 (2.0 GiB)  TX bytes:2227604813 (2.0 GiB)
+

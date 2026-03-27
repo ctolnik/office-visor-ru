@@ -1,0 +1,31 @@
+RaidCard Name                            : PCIe Card 3 (9460-8i)
+ID                                       : 4
+Device Name                              : Disk4
+Manufacturer                             : SAMSUNG
+Serial Number                            : 9TNA0J101679
+Model                                    : PA35N1T6 EMC1600
+Firmware Version                         : EQL8
+Health Status                            : Normal
+Firmware State                           : UNCONFIGURED GOOD
+Power State                              : Spun Up
+Media Type                               : HDD
+Interface Type                           : SAS
+Capable Speed                            : N/A
+Negotiated Speed                         : N/A
+Drive Temperature                        : N/A
+Capacity                                 : 1.454 TB
+Hot Spare                                : None
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : N/A
+Power-On Hours                           : 44208
+SAS Address(0)                           : 5002538a071929f2
+SAS Address(1)                           : 0000000000000000
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : 0
+Other Error Count                        : 0
+
+
+

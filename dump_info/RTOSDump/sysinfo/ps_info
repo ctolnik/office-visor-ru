@@ -1,0 +1,161 @@
+F S UID        PID  PPID  C PRI  NI ADDR SZ WCHAN  STIME TTY          TIME CMD
+4 S root         1     0  0  80   0 -  1077 do_sig Jan29 ?        00:00:00 init
+1 S root         2     0  0  80   0 -     0 kthrea Jan29 ?        00:00:00 [kthreadd]
+1 S root         3     2  0  80   0 -     0 smpboo Jan29 ?        00:00:59 [ksoftirqd/0]
+1 S root         4     2  0  80   0 -     0 worker Jan29 ?        00:00:00 [kworker/0:0]
+1 S root         5     2  0  60 -20 -     0 worker Jan29 ?        00:00:00 [kworker/0:0H]
+1 S root         7     2  0  80   0 -     0 rcu_gp Jan29 ?        00:37:39 [rcu_preempt]
+1 S root         8     2  0  80   0 -     0 rcu_gp Jan29 ?        00:01:26 [rcu_sched]
+1 S root         9     2  0  80   0 -     0 rcu_gp Jan29 ?        00:00:00 [rcu_bh]
+1 S root        10     2  0 -40   - -     0 smpboo Jan29 ?        00:00:10 [migration/0]
+5 S root        11     2  0 -40   - -     0 smpboo Jan29 ?        00:05:09 [watchdog/0]
+5 S root        12     2  0 -40   - -     0 smpboo Jan29 ?        00:04:54 [watchdog/1]
+1 S root        13     2  0 -40   - -     0 smpboo Jan29 ?        00:00:10 [migration/1]
+1 S root        14     2  0  80   0 -     0 smpboo Jan29 ?        00:00:48 [ksoftirqd/1]
+1 S root        15     2  0  80   0 -     0 worker Jan29 ?        00:00:00 [kworker/1:0]
+1 S root        16     2  0  60 -20 -     0 worker Jan29 ?        00:00:00 [kworker/1:0H]
+5 S root        17     2  0 -40   - -     0 smpboo Jan29 ?        00:04:50 [watchdog/2]
+1 S root        18     2  0 -40   - -     0 smpboo Jan29 ?        00:00:10 [migration/2]
+1 S root        19     2  0  80   0 -     0 smpboo Jan29 ?        00:00:48 [ksoftirqd/2]
+1 S root        20     2  0  80   0 -     0 worker Jan29 ?        00:00:00 [kworker/2:0]
+1 S root        21     2  0  60 -20 -     0 worker Jan29 ?        00:00:00 [kworker/2:0H]
+5 S root        22     2  0 -40   - -     0 smpboo Jan29 ?        00:04:48 [watchdog/3]
+1 S root        23     2  0 -40   - -     0 smpboo Jan29 ?        00:00:10 [migration/3]
+1 S root        24     2  0  80   0 -     0 smpboo Jan29 ?        00:00:47 [ksoftirqd/3]
+1 S root        25     2  0  80   0 -     0 worker Jan29 ?        00:00:00 [kworker/3:0]
+1 S root        26     2  0  60 -20 -     0 worker Jan29 ?        00:00:00 [kworker/3:0H]
+5 S root        27     2  0  80   0 -     0 devtmp Jan29 ?        00:00:00 [kdevtmpfs]
+1 S root        28     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [netns]
+1 S root        37     2  0  80   0 -     0 softdo Jan29 ?        00:00:01 [swtd]
+1 S root       245     2  0  80   0 -     0 watchd Jan29 ?        00:00:01 [khungtaskd]
+1 S root       246     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [writeback]
+1 S root       248     2  0  85   5 -     0 ksm_sc Jan29 ?        00:00:00 [ksmd]
+1 S root       249     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [crypto]
+1 S root       250     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root       252     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [kblockd]
+1 S root       363     2  0  80   0 -     0 kaudit Jan29 ?        00:00:00 [kauditd]
+1 S root       369     2  0  80   0 -     0 kswapd Jan29 ?        00:00:00 [kswapd0]
+1 S root       370     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [vmstat]
+1 S root       453     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [kthrotld]
+1 S root       994     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root       995     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root       996     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root       997     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root       998     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root       999     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1000     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1001     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1002     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1003     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1004     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1005     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1006     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1007     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1008     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1009     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1043     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1046     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1049     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1052     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1055     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1058     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1061     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1064     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1068     2  0  80   0 -     0 kbox_c Jan29 ?        00:00:00 [kboxd]
+1 S root      1075     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [deferwq]
+1 S root      1077     2  0  80   0 -     0 worker Jan29 ?        00:04:47 [kworker/1:1]
+1 S root      1153     2  0  80   0 -     0 worker Jan29 ?        00:00:18 [kworker/3:1]
+1 S root      1155     2  0  80   0 -     0 worker Jan29 ?        00:00:20 [kworker/2:1]
+1 S root      1157     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1158     2  0  80   0 -     0 mmc_qu Jan29 ?        00:18:48 [mmcqd/0]
+1 S root      1159     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1160     2  0  80   0 -     0 mmc_qu Jan29 ?        00:00:00 [mmcqd/0boot0]
+1 S root      1161     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1162     2  0  80   0 -     0 mmc_qu Jan29 ?        00:00:00 [mmcqd/0boot1]
+1 S root      1163     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1164     2  0  80   0 -     0 mmc_qu Jan29 ?        00:05:13 [mmcqd/0gp0]
+1 S root      1165     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1166     2  0  80   0 -     0 mmc_qu Jan29 ?        00:00:00 [mmcqd/0gp1]
+1 S root      1167     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1168     2  0  80   0 -     0 mmc_qu Jan29 ?        00:00:00 [mmcqd/0gp2]
+1 S root      1169     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1170     2  0  80   0 -     0 mmc_qu Jan29 ?        00:00:00 [mmcqd/0gp3]
+1 S root      1210     2  0  60 -20 -     0 worker Jan29 ?        00:00:29 [kworker/1:1H]
+1 S root      1211     2  0  80   0 -     0 kjourn Jan29 ?        00:00:00 [jbd2/mmcblk0gp0]
+1 S root      1212     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [ext4-rsv-conver]
+1 S root      1244     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [ipv6_addrconf]
+1 S root      1308     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [gmac_queue]
+1 S root      1428     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [msg_queue]
+0 S root      1478     1  0  80   0 -   536 hrtime Jan29 ?        00:00:17 ./uart_flowoff
+1 S root      1480     2  0  60 -20 -     0 worker Jan29 ?        00:00:28 [kworker/0:1H]
+1 S root      1510     2  0  80   0 -     0 kjourn Jan29 ?        00:00:35 [jbd2/mmcblk0p1-]
+1 S root      1511     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [ext4-rsv-conver]
+1 S root      1523     2  0  80   0 -     0 kjourn Jan29 ?        00:00:00 [jbd2/mmcblk0gp3]
+1 S root      1524     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [ext4-rsv-conver]
+1 S root      1548     2  0  60 -20 -     0 worker Jan29 ?        00:00:28 [kworker/2:1H]
+1 S root      1680     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+1 S root      1722     2  0  60 -20 -     0 kthrea Jan29 ?        00:00:00 [loop0]
+1 S root      1724     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [ext4-rsv-conver]
+1 S root      1725     2  0  60 -20 -     0 worker Jan29 ?        00:00:29 [kworker/3:1H]
+1 S root      1728     2  0  60 -20 -     0 kthrea Jan29 ?        00:00:00 [loop1]
+1 S root      1730     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [ext4-rsv-conver]
+1 S root      1749     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [rpciod]
+1 S root      1757     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [nfsiod]
+1 S root      1770     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [cifsiod]
+0 S root      1895     1  0  80   0 -  1077 do_wai Jan29 ?        00:07:12 bash /opt/pme/script/task_monitor.sh
+0 S root      1896     1  0  80   0 -  1077 do_wai Jan29 ?        00:03:32 bash /opt/pme/script/bmc_cpu_monitor.sh
+0 S root      1897     1  0  80   0 -  1077 do_wai Jan29 ?        00:04:22 bash /opt/pme/script/manual_oom_killer.sh
+0 S root      2012     1  0  80   0 -  1077 wait_w Jan29 ttyS0    00:00:00 /sbin/getty -L 115200 ttyS0 vt102
+4 S root      2018     1 10  80   0 - 135787 poll_s Jan29 ?       19:50:10 ./dfm 30
+4 S root      2022     1  0  80   0 - 93387 SyS_ep Jan29 ?        00:01:52 /usr/sbin/syslog-ng -f /etc/syslog-ng/syslog-ng.conf -p /var/run/syslogd.pid -F -R /opt/pme/pram/syslog-ng.persist
+4 S root      2025     1  0  80   0 - 26611 hrtime Jan29 ?        00:06:27 /opt/pme/apps/fsync
+4 S root      2036     1  0  80   0 - 43468 poll_s Jan29 ?        00:27:54 ./bios
+4 S root      2037     1  0  80   0 - 301048 poll_s Jan29 ?       01:02:35 ./payload
+4 S root      2038     1  0  80   0 - 389218 poll_s Jan29 ?       00:08:12 ./frudata
+4 S root      2039     1  1  80   0 - 596545 poll_s Jan29 ?       02:23:31 ./network_config
+4 S root      2040     1  0  80   0 - 129946 poll_s Jan29 ?       01:36:09 ./bmc_global
+4 S root      2041     1  3  80   0 - 245425 poll_s Jan29 ?       05:59:24 ./cooling
+4 S root      2042     1  2  80   0 - 372528 poll_s Jan29 ?       04:07:09 ./cpu_mem
+4 S discove+  2043     1  0  80   0 - 324020 poll_s Jan29 ?       00:17:45 ./discovery
+4 S root      2044     1  0  80   0 - 186097 poll_s Jan29 ?       00:06:09 ./dft
+4 S root      2045     1  0  80   0 - 80587 poll_s Jan29 ?        00:46:38 ./diagnose
+4 S root      2046     1  1  80   0 - 149980 poll_s Jan29 ?       03:15:33 ./file_manage_app
+4 S ipmi_us+  2047     1  2  80   0 - 485491 poll_s Jan29 ?       05:08:03 ./ipmi
+4 S kvm_user  2048     1  0  80   0 - 440886 poll_s Jan29 ?       00:48:53 ./kvm_vmm
+4 S root      2049     1  0  80   0 - 344460 poll_s Jan29 ?       00:10:46 ./maint_debug_mod
+4 S root      2050     1  1  80   0 - 487178 poll_s Jan29 ?       03:00:14 ./card_manage
+4 S root      2051     1  2  80   0 - 368421 poll_s Jan29 ?       04:32:26 ./power_mgnt
+4 S root      2052     1  9  80   0 - 635447 poll_s Jan29 ?       19:40:22 ./sensor_alarm
+4 S root      2053     1  0  80   0 - 221910 poll_s Jan29 ?       00:22:55 ./ui_manage
+4 S root      2054     1  0  80   0 - 241783 poll_s Jan29 ?       00:08:57 ./upgrade
+4 S root      2055     1  0  80   0 - 314840 poll_s Jan29 ?       01:09:36 ./user
+4 S root      2056     1  0  80   0 - 153693 poll_s Jan29 ?       01:05:49 ./lcd
+4 S root      2057     1  2  80   0 - 408223 poll_s Jan29 ?       05:20:23 ./storage_mgnt
+4 S redfish+  2058     1  4  80   0 - 67023 poll_s Jan29 ?        09:04:35 ./redfish
+4 S redfish+  2059     1  0  80   0 - 240494 SyS_ep Jan29 ?       00:31:14 ./portal
+4 S root      2060     1  1  80   0 - 303267 poll_s Jan29 ?       02:01:37 ./net_nat
+4 S root      2061     1  0  80   0 - 133237 poll_s Jan29 ?       00:06:10 ./pcie_switch
+4 S comm_us+  2062     1  0  80   0 - 280349 poll_s Jan29 ?       00:15:00 ./mctp
+4 S root      2063     1  0  80   0 - 170239 poll_s Jan29 ?       00:06:16 ./license_mgnt
+4 S root      2064     1  0  80   0 - 222872 poll_s Jan29 ?       01:51:53 ./agentless
+4 S comm_us+  2065     1  0  80   0 - 168366 poll_s Jan29 ?       00:07:27 ./ddns
+1 S root      2433     2  0  80   0 -     0 worker Jan29 ?        00:01:01 [kworker/0:2]
+5 S root      2916     1  0  80   0 - 111295 poll_s Jan29 ?       00:00:00 sshd: /usr/sbin/sshd [listener] 0 of 10-100 startups
+1 S root      2938     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [kdmflush]
+1 S root      2939     2  0  60 -20 -     0 rescue Jan29 ?        00:00:00 [bioset]
+5 S apache    3079     1  0  80   0 -  4971 sigsus Jan29 ?        00:00:00 nginx: master process /opt/pme/web/sbin/nginx
+1 S kvm_user  3194     1  0  80   0 -  4649 sigsus Jan29 ?        00:00:00 nginx: master process /opt/pme/web_kvm/sbin/nginx_kvm -c /opt/pme/web_kvm/conf/nginx_fw_upload.conf
+1 S kvm_user  3195  3194  0  80   0 -  4649 poll_s Jan29 ?        00:00:00 nginx: worker process
+1 S apache    3641  3079  0  80   0 -  4971 poll_s Jan29 ?        00:00:57 nginx: worker process
+1 S apache    3642  3079  0  80   0 -  4971 poll_s Jan29 ?        00:00:56 nginx: worker process
+4 S snmpd_u+  3648     1  0  80   0 - 130261 poll_s Jan29 ?       00:29:30 /usr/sbin/snmpd -p /var/run/snmpd.pid -c /opt/pme/pram/Snmp_snmpd.conf -g snmpd_user -u snmpd_user -I -icmp -f
+1 S root      4606     2  0   9   - -     0 irq_th Feb02 ?        00:00:00 [irq/106-dwc3]
+1 S root      5128     1  0  80   0 -  1103 hrtime Jan29 ?        00:00:07 crond
+1 S root     11461     2  0  80   0 -     0 worker 08:48 ?        00:00:00 [kworker/u8:2]
+1 S root     16833     2  0  80   0 -     0 worker 18:10 ?        00:00:00 [kworker/u8:0]
+0 S root     17011  1895  0  80   0 -  1077 hrtime 18:11 ?        00:00:00 sleep 60
+0 S root     17081  1897  0  80   0 -  1077 hrtime 18:11 ?        00:00:00 sleep 30
+4 S root     17112  2049  1  80   0 -  1077 do_wai 18:11 ?        00:00:00 /bin/sh /opt/pme/script/dump.sh /dev/shm/dump_info_tmp/dump_info
+0 S root     17124  1896  0  80   0 -  1077 hrtime 18:11 ?        00:00:00 sleep 10
+0 R root     17152 17112 99  80   0 -  1079 -      18:11 ?        00:00:00 ps -elf
+1 S root     31601     2  0  80   0 -     0 worker 16:36 ?        00:00:00 [kworker/u8:1]

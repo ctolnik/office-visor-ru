@@ -1,0 +1,2 @@
+cat /sys/module/bmc_veth_drv/parameters/statistics
+cat: can't open '/sys/module/bmc_veth_drv/parameters/statistics': No such file or directory

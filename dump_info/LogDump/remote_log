@@ -1,0 +1,359 @@
+2023-01-12T19:48:36+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2023-01-12 19:48:36,Normal,0x1A00000F,Asserted,iBMC event records are cleared.
+2023-01-12T19:48:58+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2023-01-12 19:48:58,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-01-13T08:52:08+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2023-01-13 08:52:08,Normal,0x2C000017,Asserted,The host is restarted after being powered on (Power strategy is 'Turn On').
+2023-01-13T08:52:14+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2023-01-13 08:52:14,Normal,0x31000003,Asserted,The UID button on the panel is pressed.
+2023-01-13T08:52:20+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2023-01-13 08:52:20,Normal,0x31000003,Asserted,The UID button on the panel is pressed.
+2023-01-13T08:52:25+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2023-01-13 08:52:25,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-01-13T08:52:27+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2023-01-13 08:52:27,Normal,0x1A00000D,Asserted,iBMC is restarted after AC power supply is restored.
+2023-10-22T01:30:42+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2023-10-22 01:30:42,Normal,0x2C000017,Asserted,The host is restarted after being powered on (Power strategy is 'Turn On').
+2023-10-22T01:30:59+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2023-10-22 01:30:59,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-10-22T01:31:01+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2023-10-22 01:31:01,Normal,0x1A00000D,Asserted,iBMC is restarted after AC power supply is restored.
+2023-10-22T01:32:17+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2023-10-22 01:32:17,Normal,0x00000081,Asserted,CPU 1 is replaced from SN(24334A1E2BB23842) to SN(42E6FE277DB5F862) (SN:42E6FE277DB5F862, BN:41020896).
+2023-10-22T01:32:17+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2023-10-22 01:32:17,Normal,0x00000081,Asserted,CPU 2 is replaced from SN(243C131E81416E5C) to SN(42FF1328E5CB908A) (SN:42FF1328E5CB908A, BN:41020896).
+2023-10-22T01:32:17+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2023-10-22 01:32:17,Normal,0x01000041,Asserted,DIMM000 is replaced from SN(3664C146) to SN(2E2AC023) (SN:2E2AC023).
+2023-10-22T01:32:17+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2023-10-22 01:32:17,Normal,0x01000041,Asserted,DIMM100 is replaced from SN(3664C1BD) to SN(2E2ABE2B) (SN:2E2ABE2B).
+2023-10-22T01:33:17+00:00 2106195UCYXDP1000070 sensor_alarm:     8,2023-10-22 01:33:17,Normal,0x03000043,Asserted,PSU 1 is replaced from SN(210231Y019XCNA002923) to SN(210231Y019XCNA011542) (SN:210231Y019XCNA011542, BN:0231Y019).
+2023-10-22T01:33:17+00:00 2106195UCYXDP1000070 sensor_alarm:     9,2023-10-22 01:33:17,Normal,0x03000043,Asserted,PSU 2 is replaced from SN(210231Y019XCNA002801) to SN(210231Y019XCNB004439) (SN:210231Y019XCNB004439, BN:0231Y019).
+2023-10-22T02:01:57+00:00 2106195UCYXDP1000070 sensor_alarm:    10,2023-10-22 02:01:57,Normal,0x29000002,Deasserted,iBMC dedicated port disconnected.
+2023-10-22T02:03:14+00:00 2106195UCYXDP1000070 sensor_alarm:    11,2023-10-22 02:03:14,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-10-22T02:03:37+00:00 2106195UCYXDP1000070 sensor_alarm:    12,2023-10-22 02:03:37,Normal,0x31000001,Asserted,The power button on the panel is pressed.
+2023-10-22T02:03:43+00:00 2106195UCYXDP1000070 sensor_alarm:    13,2023-10-22 02:03:43,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-10-22T02:03:44+00:00 2106195UCYXDP1000070 sensor_alarm:    14,2023-10-22 02:03:44,Normal,0x2C000013,Asserted,The host was restarted by power button.
+2023-10-22T02:04:41+00:00 2106195UCYXDP1000070 sensor_alarm:    15,2023-10-22 02:04:40,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-10-22T02:10:11+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2023-10-22 02:10:11,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2023-10-22T02:20:46+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2023-10-22 02:20:46,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-10-22T02:20:47+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2023-10-22 02:20:46,Normal,0x2C000011,Asserted,The host was restarted by command.
+2023-10-22T02:21:51+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2023-10-22 02:21:51,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-10-22T02:21:56+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2023-10-22 02:21:55,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-10-22T02:21:56+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2023-10-22 02:21:56,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2023-10-22T02:22:52+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2023-10-22 02:22:52,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-10-22T02:25:14+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2023-10-22 02:25:14,Normal,0x2C000017,Asserted,The host is restarted after being powered on (Power strategy is 'Turn On').
+2023-10-22T02:25:21+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2023-10-22 02:25:20,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-10-22T02:25:33+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2023-10-22 02:25:33,Normal,0x1A00000D,Asserted,iBMC is restarted after AC power supply is restored.
+2023-10-22T02:30:22+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2023-10-22 02:30:22,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-10-22T02:32:28+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2023-10-22 02:32:28,Normal,0x29000001,Asserted,iBMC dedicated port disconnected.
+2023-10-27T08:22:42+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2023-10-27 08:22:42,Normal,0x2C000017,Asserted,The host is restarted after being powered on (Power strategy is 'Turn On').
+2023-10-27T08:22:49+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2023-10-27 08:22:49,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-10-27T08:23:01+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2023-10-27 08:23:01,Normal,0x1A00000D,Asserted,iBMC is restarted after AC power supply is restored.
+2023-10-27T08:24:32+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2023-10-27 08:24:32,Normal,0x01000041,Asserted,DIMM000 is replaced from SN(2E2AC023) to SN(3F249AD0) (SN:3F249AD0).
+2023-10-27T08:24:33+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2023-10-27 08:24:33,Normal,0x01000041,Asserted,DIMM100 is replaced from SN(2E2ABE2B) to SN(3F24A46F) (SN:3F24A46F).
+2023-10-27T08:25:17+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2023-10-27 08:25:17,Normal,0x02000023,Asserted,The disk Disk0 is replaced from SN(WFKD5F870000K250364T) to SN(S5G1NC0TC13245) (SN:S5G1NC0TC13245).
+2023-10-27T08:45:33+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2023-10-27 08:45:33,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-12-11T10:41:56+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2023-12-11 10:41:56,Normal,0x2C000017,Asserted,The host is restarted after being powered on (Power strategy is 'Turn On').
+2023-12-11T10:42:03+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2023-12-11 10:42:02,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-12-11T10:42:04+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2023-12-11 10:42:04,Critical,0x0300000D,Asserted,The AC/DC input of PSU 1 is lost or out-of-range (SN:210231Y019XCNA011542, BN:0231Y019).
+2023-12-11T10:42:15+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2023-12-11 10:42:15,Major,0x03000007,Asserted,Lost power supply redundancy.
+2023-12-11T10:42:15+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2023-12-11 10:42:15,Normal,0x1A00000D,Asserted,iBMC is restarted after AC power supply is restored.
+2023-12-11T10:43:14+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2023-12-11 10:43:14,Critical,0x0300000E,Deasserted,The AC/DC input of PSU 1 is lost or out-of-range (SN:210231Y019XCNA011542, BN:0231Y019).
+2023-12-11T10:43:21+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2023-12-11 10:43:21,Major,0x03000008,Deasserted,Lost power supply redundancy.
+2023-12-11T14:48:39+00:00 2106195UCYXDP1000070 sensor_alarm:     8,2023-12-11 14:48:39,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2023-12-11T14:52:05+00:00 2106195UCYXDP1000070 sensor_alarm:     9,2023-12-11 14:52:05,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-12-11T14:52:10+00:00 2106195UCYXDP1000070 sensor_alarm:    10,2023-12-11 14:52:10,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2023-12-11T14:52:11+00:00 2106195UCYXDP1000070 sensor_alarm:    11,2023-12-11 14:52:11,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-12-18T14:17:57+00:00 2106195UCYXDP1000070 sensor_alarm:    12,2023-12-18 14:17:57,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-12-18T14:18:12+00:00 2106195UCYXDP1000070 sensor_alarm:    13,2023-12-18 14:18:11,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-12-18T14:18:13+00:00 2106195UCYXDP1000070 sensor_alarm:    14,2023-12-18 14:18:13,Normal,0x2C000011,Asserted,The host was restarted by command.
+2023-12-18T15:02:16+00:00 2106195UCYXDP1000070 sensor_alarm:    15,2023-12-18 15:02:16,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-12-18T15:02:32+00:00 2106195UCYXDP1000070 sensor_alarm:    16,2023-12-18 15:02:31,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-12-18T15:02:32+00:00 2106195UCYXDP1000070 sensor_alarm:    17,2023-12-18 15:02:32,Normal,0x2C000011,Asserted,The host was restarted by command.
+2023-12-18T15:02:39+00:00 2106195UCYXDP1000070 sensor_alarm:    18,2023-12-18 15:02:39,Normal,0x29000001,Asserted,LOM Port 3 disconnected.
+2023-12-18T15:02:47+00:00 2106195UCYXDP1000070 sensor_alarm:    19,2023-12-18 15:02:47,Normal,0x29000002,Deasserted,LOM Port 3 disconnected.
+2023-12-18T14:59:30+00:00 2106195UCYXDP1000070 sensor_alarm:    20,2023-12-18 14:59:29,Normal,0x1A000029,Asserted,iBMC time is stepped by more than 10 minutes.
+2023-12-18T15:01:42+00:00 2106195UCYXDP1000070 sensor_alarm:    21,2023-12-18 15:01:42,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-12-18T15:01:53+00:00 2106195UCYXDP1000070 sensor_alarm:    22,2023-12-18 15:01:53,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-12-18T15:01:53+00:00 2106195UCYXDP1000070 sensor_alarm:    23,2023-12-18 15:01:53,Normal,0x2C000011,Asserted,The host was restarted by command.
+2023-12-18T15:08:58+00:00 2106195UCYXDP1000070 sensor_alarm:    24,2023-12-18 15:08:58,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-12-18T15:09:14+00:00 2106195UCYXDP1000070 sensor_alarm:    25,2023-12-18 15:09:14,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-12-18T15:09:15+00:00 2106195UCYXDP1000070 sensor_alarm:    26,2023-12-18 15:09:15,Normal,0x2C000011,Asserted,The host was restarted by command.
+2023-12-18T15:21:21+00:00 2106195UCYXDP1000070 sensor_alarm:    27,2023-12-18 15:21:21,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2023-12-22T14:27:40+00:00 2106195UCYXDP1000070 sensor_alarm:    28,2023-12-22 14:27:40,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-12-22T14:27:52+00:00 2106195UCYXDP1000070 sensor_alarm:    29,2023-12-22 14:27:51,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-12-22T14:27:52+00:00 2106195UCYXDP1000070 sensor_alarm:    30,2023-12-22 14:27:52,Normal,0x2C000011,Asserted,The host was restarted by command.
+2023-12-22T14:39:37+00:00 2106195UCYXDP1000070 sensor_alarm:    31,2023-12-22 14:39:37,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2023-12-29T12:13:29+00:00 2106195UCYXDP1000070 sensor_alarm:    32,2023-12-29 12:13:29,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2023-12-29T12:13:37+00:00 2106195UCYXDP1000070 sensor_alarm:    33,2023-12-29 12:13:37,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2023-12-29T12:13:38+00:00 2106195UCYXDP1000070 sensor_alarm:    34,2023-12-29 12:13:38,Normal,0x2C000011,Asserted,The host was restarted by command.
+2024-01-01T11:15:18+00:00 2106195UCYXDP1000070 sensor_alarm:    35,2024-01-01 11:15:18,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2024-01-23T06:38:04+00:00 2106195UCYXDP1000070 sensor_alarm:    36,2024-01-23 06:38:04,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-01-23T06:38:09+00:00 2106195UCYXDP1000070 sensor_alarm:    37,2024-01-23 06:38:09,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-01-29T14:02:53+00:00 2106195UCYXDP1000070 sensor_alarm:    38,2024-01-29 14:02:53,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-01-29T14:03:27+00:00 2106195UCYXDP1000070 sensor_alarm:    39,2024-01-29 14:03:27,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-02-22T07:45:37+00:00 2106195UCYXDP1000070 sensor_alarm:    40,2024-02-22 07:45:37,Normal,0x31000001,Asserted,The power button on the panel is pressed.
+2024-02-22T07:46:19+00:00 2106195UCYXDP1000070 sensor_alarm:    41,2024-02-22 07:46:19,Normal,0x31000001,Asserted,The power button on the panel is pressed.
+2024-02-22T07:47:04+00:00 2106195UCYXDP1000070 sensor_alarm:    42,2024-02-22 07:47:04,Normal,0x31000001,Asserted,The power button on the panel is pressed.
+2024-02-22T07:49:02+00:00 2106195UCYXDP1000070 sensor_alarm:    43,2024-02-22 07:49:01,Normal,0x31000001,Asserted,The power button on the panel is pressed.
+2024-02-22T07:49:29+00:00 2106195UCYXDP1000070 sensor_alarm:    44,2024-02-22 07:49:29,Normal,0x31000001,Asserted,The power button on the panel is pressed.
+2024-02-22T07:49:50+00:00 2106195UCYXDP1000070 sensor_alarm:    45,2024-02-22 07:49:49,Normal,0x31000001,Asserted,The power button on the panel is pressed.
+2024-02-22T07:52:39+00:00 2106195UCYXDP1000070 sensor_alarm:    46,2024-02-22 07:52:38,Normal,0x31000001,Asserted,The power button on the panel is pressed.
+2024-02-22T07:52:43+00:00 2106195UCYXDP1000070 sensor_alarm:    47,2024-02-22 07:52:43,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+                                                                                                                                                                                                                                                                                                                                                            2024-02-22T08:00:46+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2024-02-22 08:00:46,Normal,0x2C000017,Asserted,The host is restarted after being powered on (Power strategy is 'Turn On').
+2024-02-22T08:00:52+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2024-02-22 08:00:52,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2024-02-22T08:01:05+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2024-02-22 08:01:05,Normal,0x1A00000D,Asserted,iBMC is restarted after AC power supply is restored.
+2024-03-06T14:23:21+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2024-03-06 14:23:21,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-03-06T14:23:21+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2024-03-06 14:23:21,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-03-06T14:31:57+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2024-03-06 14:31:57,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-03-06T14:31:57+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2024-03-06 14:31:57,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-03-06T14:35:35+00:00 2106195UCYXDP1000070 sensor_alarm:     8,2024-03-06 14:35:35,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-03-06T14:35:41+00:00 2106195UCYXDP1000070 sensor_alarm:     9,2024-03-06 14:35:40,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-03-06T14:43:42+00:00 2106195UCYXDP1000070 sensor_alarm:    10,2024-03-06 14:43:42,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-03-06T14:43:42+00:00 2106195UCYXDP1000070 sensor_alarm:    11,2024-03-06 14:43:42,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-03-21T10:22:39+00:00 2106195UCYXDP1000070 sensor_alarm:    12,2024-03-21 10:22:39,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-03-21T10:22:42+00:00 2106195UCYXDP1000070 sensor_alarm:    13,2024-03-21 10:22:42,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-03-25T12:58:27+00:00 2106195UCYXDP1000070 sensor_alarm:    14,2024-03-25 12:58:27,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-03-25T12:58:27+00:00 2106195UCYXDP1000070 sensor_alarm:    15,2024-03-25 12:58:27,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-03-27T14:10:43+00:00 2106195UCYXDP1000070 sensor_alarm:    16,2024-03-27 14:10:43,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-03-27T14:10:43+00:00 2106195UCYXDP1000070 sensor_alarm:    17,2024-03-27 14:10:43,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-03-27T14:18:28+00:00 2106195UCYXDP1000070 sensor_alarm:    18,2024-03-27 14:18:28,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-03-27T14:18:29+00:00 2106195UCYXDP1000070 sensor_alarm:    19,2024-03-27 14:18:28,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-04-09T08:50:45+00:00 2106195UCYXDP1000070 sensor_alarm:    20,2024-04-09 08:50:45,Normal,0x31000001,Asserted,The power button on the panel is pressed.
+2024-04-09T08:53:59+00:00 2106195UCYXDP1000070 sensor_alarm:    21,2024-04-09 08:53:59,Normal,0x31000001,Asserted,The power button on the panel is pressed.
+2024-04-09T08:59:32+00:00 2106195UCYXDP1000070 sensor_alarm:    22,2024-04-09 08:59:31,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2024-04-09T09:01:33+00:00 2106195UCYXDP1000070 sensor_alarm:    23,2024-04-09 09:01:33,Normal,0x31000001,Asserted,The power button on the panel is pressed.
+2024-04-09T09:01:33+00:00 2106195UCYXDP1000070 sensor_alarm:    24,2024-04-09 09:01:33,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+                                                                                                                                                                                                                                                                                                                                                            2024-04-09T09:15:23+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2024-04-09 09:15:23,Normal,0x2C000017,Asserted,The host is restarted after being powered on (Power strategy is 'Turn On').
+2024-04-09T09:15:30+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2024-04-09 09:15:30,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2024-04-09T09:15:43+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2024-04-09 09:15:43,Normal,0x1A00000D,Asserted,iBMC is restarted after AC power supply is restored.
+2024-04-09T09:15:50+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2024-04-09 09:15:50,Normal,0x29000001,Asserted,iBMC dedicated port disconnected.
+2024-04-09T09:15:59+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2024-04-09 09:15:59,Normal,0x29000002,Deasserted,iBMC dedicated port disconnected.
+2024-04-09T09:16:02+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2024-04-09 09:16:02,Normal,0x29000002,Deasserted,LOM Port 3 disconnected.
+2024-04-09T09:17:55+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2024-04-09 09:17:55,Normal,0x05000015,Asserted,The disk backplane 5 is replaced from SN(2106410434FSM8000674) to SN(2106410434FSN2000719) (SN:2106410434FSN2000719, BN:03024BPV).
+2024-05-06T13:32:27+00:00 2106195UCYXDP1000070 sensor_alarm:     8,2024-05-06 13:32:27,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-05-06T13:32:27+00:00 2106195UCYXDP1000070 sensor_alarm:     9,2024-05-06 13:32:27,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-05-06T13:36:56+00:00 2106195UCYXDP1000070 sensor_alarm:    10,2024-05-06 13:36:56,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-05-06T13:36:56+00:00 2106195UCYXDP1000070 sensor_alarm:    11,2024-05-06 13:36:56,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-06-01T20:10:48+00:00 2106195UCYXDP1000070 sensor_alarm:    12,2024-06-01 20:10:47,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2024-06-20T15:02:39+00:00 2106195UCYXDP1000070 sensor_alarm:    13,2024-06-20 15:02:39,Normal,0x29000001,Asserted,LOM Port 3 disconnected.
+2024-06-20T15:02:44+00:00 2106195UCYXDP1000070 sensor_alarm:    14,2024-06-20 15:02:44,Normal,0x29000001,Asserted,iBMC dedicated port disconnected.
+2024-06-20T15:03:41+00:00 2106195UCYXDP1000070 sensor_alarm:    15,2024-06-20 15:03:41,Normal,0x29000002,Deasserted,LOM Port 3 disconnected.
+2024-06-20T15:03:45+00:00 2106195UCYXDP1000070 sensor_alarm:    16,2024-06-20 15:03:45,Normal,0x29000002,Deasserted,iBMC dedicated port disconnected.
+2024-07-22T10:45:33+00:00 2106195UCYXDP1000070 sensor_alarm:    17,2024-07-22 10:45:33,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-07-22T10:45:39+00:00 2106195UCYXDP1000070 sensor_alarm:    18,2024-07-22 10:45:39,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-07-22T10:54:37+00:00 2106195UCYXDP1000070 sensor_alarm:    19,2024-07-22 10:54:37,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-07-22T10:54:37+00:00 2106195UCYXDP1000070 sensor_alarm:    20,2024-07-22 10:54:37,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-07-23T21:05:42+00:00 2106195UCYXDP1000070 sensor_alarm:    21,2024-07-23 21:05:42,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-07-23T21:05:42+00:00 2106195UCYXDP1000070 sensor_alarm:    22,2024-07-23 21:05:42,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-07-23T21:14:57+00:00 2106195UCYXDP1000070 sensor_alarm:    23,2024-07-23 21:14:57,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-07-23T21:14:57+00:00 2106195UCYXDP1000070 sensor_alarm:    24,2024-07-23 21:14:57,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2024-07-24T18:47:54+00:00 2106195UCYXDP1000070 sensor_alarm:    25,2024-07-24 18:47:53,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-07-24T18:47:54+00:00 2106195UCYXDP1000070 sensor_alarm:    26,2024-07-24 18:47:54,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-07-24T18:57:35+00:00 2106195UCYXDP1000070 sensor_alarm:    27,2024-07-24 18:57:35,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-07-24T18:57:35+00:00 2106195UCYXDP1000070 sensor_alarm:    28,2024-07-24 18:57:35,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2024-10-18T21:45:26+00:00 2106195UCYXDP1000070 sensor_alarm:    29,2024-10-18 21:45:26,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T21:48:19+00:00 2106195UCYXDP1000070 sensor_alarm:    30,2024-10-18 21:48:19,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T21:58:18+00:00 2106195UCYXDP1000070 sensor_alarm:    31,2024-10-18 21:58:18,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:00:21+00:00 2106195UCYXDP1000070 sensor_alarm:    32,2024-10-18 22:00:21,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:14:24+00:00 2106195UCYXDP1000070 sensor_alarm:    33,2024-10-18 22:14:24,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:18:18+00:00 2106195UCYXDP1000070 sensor_alarm:    34,2024-10-18 22:18:17,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:22:02+00:00 2106195UCYXDP1000070 sensor_alarm:    35,2024-10-18 22:22:02,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:24:14+00:00 2106195UCYXDP1000070 sensor_alarm:    36,2024-10-18 22:24:14,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:26:47+00:00 2106195UCYXDP1000070 sensor_alarm:    37,2024-10-18 22:26:47,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:30:10+00:00 2106195UCYXDP1000070 sensor_alarm:    38,2024-10-18 22:30:10,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:32:53+00:00 2106195UCYXDP1000070 sensor_alarm:    39,2024-10-18 22:32:53,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:36:17+00:00 2106195UCYXDP1000070 sensor_alarm:    40,2024-10-18 22:36:16,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:39:08+00:00 2106195UCYXDP1000070 sensor_alarm:    41,2024-10-18 22:39:08,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:42:13+00:00 2106195UCYXDP1000070 sensor_alarm:    42,2024-10-18 22:42:12,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:44:55+00:00 2106195UCYXDP1000070 sensor_alarm:    43,2024-10-18 22:44:55,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:48:19+00:00 2106195UCYXDP1000070 sensor_alarm:    44,2024-10-18 22:48:19,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:51:01+00:00 2106195UCYXDP1000070 sensor_alarm:    45,2024-10-18 22:51:01,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:54:15+00:00 2106195UCYXDP1000070 sensor_alarm:    46,2024-10-18 22:54:15,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T22:56:47+00:00 2106195UCYXDP1000070 sensor_alarm:    47,2024-10-18 22:56:47,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T23:00:10+00:00 2106195UCYXDP1000070 sensor_alarm:    48,2024-10-18 23:00:10,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T23:02:53+00:00 2106195UCYXDP1000070 sensor_alarm:    49,2024-10-18 23:02:53,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T23:06:17+00:00 2106195UCYXDP1000070 sensor_alarm:    50,2024-10-18 23:06:17,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T23:09:10+00:00 2106195UCYXDP1000070 sensor_alarm:    51,2024-10-18 23:09:10,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T23:12:13+00:00 2106195UCYXDP1000070 sensor_alarm:    52,2024-10-18 23:12:13,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T23:15:06+00:00 2106195UCYXDP1000070 sensor_alarm:    53,2024-10-18 23:15:06,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T23:18:09+00:00 2106195UCYXDP1000070 sensor_alarm:    54,2024-10-18 23:18:09,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-10-18T23:33:54+00:00 2106195UCYXDP1000070 sensor_alarm:    55,2024-10-18 23:33:54,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2024-10-18T23:36:16+00:00 2106195UCYXDP1000070 sensor_alarm:    56,2024-10-18 23:36:16,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2024-11-05T10:03:31+00:00 2106195UCYXDP1000070 sensor_alarm:    57,2024-11-05 10:03:31,Normal,0x29000001,Asserted,LOM Port 3 disconnected.
+2024-12-16T09:09:01+00:00 2106195UCYXDP1000070 sensor_alarm:    58,2024-12-16 09:09:01,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2024-12-16T09:09:41+00:00 2106195UCYXDP1000070 sensor_alarm:    59,2024-12-16 09:09:41,Critical,0x0300000D,Asserted,The AC/DC input of PSU 1 is lost or out-of-range (SN:210231Y019XCNA011542, BN:0231Y019).
+2024-12-16T09:09:43+00:00 2106195UCYXDP1000070 sensor_alarm:    60,2024-12-16 09:09:42,Major,0x03000007,Asserted,Lost power supply redundancy.
+2024-12-16T09:14:35+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2024-12-16 09:14:35,Normal,0x2C000017,Asserted,The host is restarted after being powered on (Power strategy is 'Turn On').
+2024-12-16T09:14:41+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2024-12-16 09:14:41,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2024-12-16T09:14:53+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2024-12-16 09:14:53,Normal,0x1A00000D,Asserted,iBMC is restarted after AC power supply is restored.
+2024-12-20T12:38:40+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2024-12-20 12:38:39,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-01-04T17:13:34+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2025-01-04 17:13:34,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2025-02-07T14:02:07+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2025-02-07 14:02:07,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2025-02-07T14:02:45+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2025-02-07 14:02:45,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-07T15:04:30+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2025-02-07 15:04:30,Normal,0x29000002,Deasserted,LOM Port 3 disconnected.
+2025-02-07T15:06:19+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2025-02-07 15:06:19,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-07T15:34:44+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2025-02-07 15:34:44,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-10T14:18:22+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2025-02-10 14:18:22,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-10T20:19:11+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2025-02-10 20:19:11,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-10T21:01:08+00:00 2106195UCYXDP1000070 sensor_alarm:     8,2025-02-10 21:01:08,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-10T21:50:27+00:00 2106195UCYXDP1000070 sensor_alarm:     9,2025-02-10 21:50:27,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-10T22:40:27+00:00 2106195UCYXDP1000070 sensor_alarm:    10,2025-02-10 22:40:27,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-10T23:31:34+00:00 2106195UCYXDP1000070 sensor_alarm:    11,2025-02-10 23:31:34,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-11T00:20:32+00:00 2106195UCYXDP1000070 sensor_alarm:    12,2025-02-11 00:20:32,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-11T01:10:29+00:00 2106195UCYXDP1000070 sensor_alarm:    13,2025-02-11 01:10:29,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-11T02:00:35+00:00 2106195UCYXDP1000070 sensor_alarm:    14,2025-02-11 02:00:35,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-11T02:51:21+00:00 2106195UCYXDP1000070 sensor_alarm:    15,2025-02-11 02:51:21,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-11T03:41:09+00:00 2106195UCYXDP1000070 sensor_alarm:    16,2025-02-11 03:41:09,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-11T04:30:36+00:00 2106195UCYXDP1000070 sensor_alarm:    17,2025-02-11 04:30:36,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-11T05:20:34+00:00 2106195UCYXDP1000070 sensor_alarm:    18,2025-02-11 05:20:34,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-11T06:10:34+00:00 2106195UCYXDP1000070 sensor_alarm:    19,2025-02-11 06:10:34,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-11T07:10:42+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2025-02-11 07:10:42,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2025-02-11T07:40:51+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2025-02-11 07:40:51,Normal,0x29000001,Asserted,LOM Port 3 disconnected.
+2025-02-11T07:41:05+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2025-02-11 07:41:05,Normal,0x29000002,Deasserted,LOM Port 3 disconnected.
+2025-02-11T09:36:39+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2025-02-11 09:36:38,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-12T10:52:27+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2025-02-12 10:52:27,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-12T11:03:39+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2025-02-12 11:03:39,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-02-12T11:50:46+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2025-02-12 11:50:46,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-12T11:59:37+00:00 2106195UCYXDP1000070 sensor_alarm:     8,2025-02-12 11:59:36,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-12T12:24:56+00:00 2106195UCYXDP1000070 sensor_alarm:     9,2025-02-12 12:24:56,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-12T12:56:10+00:00 2106195UCYXDP1000070 sensor_alarm:    10,2025-02-12 12:56:10,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-12T13:07:25+00:00 2106195UCYXDP1000070 sensor_alarm:    11,2025-02-12 13:07:25,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-02-12T15:21:35+00:00 2106195UCYXDP1000070 sensor_alarm:    12,2025-02-12 15:21:35,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-02-12T15:21:36+00:00 2106195UCYXDP1000070 sensor_alarm:    13,2025-02-12 15:21:36,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-02-12T15:21:47+00:00 2106195UCYXDP1000070 sensor_alarm:    14,2025-02-12 15:21:47,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-02-12T15:21:50+00:00 2106195UCYXDP1000070 sensor_alarm:    15,2025-02-12 15:21:49,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-02-12T15:23:18+00:00 2106195UCYXDP1000070 sensor_alarm:    16,2025-02-12 15:23:17,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-02-12T15:23:20+00:00 2106195UCYXDP1000070 sensor_alarm:    17,2025-02-12 15:23:20,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-02-12T15:23:22+00:00 2106195UCYXDP1000070 sensor_alarm:    18,2025-02-12 15:23:22,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-02-12T15:23:26+00:00 2106195UCYXDP1000070 sensor_alarm:    19,2025-02-12 15:23:26,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-02-12T15:33:55+00:00 2106195UCYXDP1000070 sensor_alarm:    20,2025-02-12 15:33:55,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-12T15:44:34+00:00 2106195UCYXDP1000070 sensor_alarm:    21,2025-02-12 15:44:33,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-12T15:56:29+00:00 2106195UCYXDP1000070 sensor_alarm:    22,2025-02-12 15:56:29,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-02-13T08:21:52+00:00 2106195UCYXDP1000070 sensor_alarm:    23,2025-02-13 08:21:52,Normal,0x29000001,Asserted,LOM Port 3 disconnected.
+2025-02-13T08:22:08+00:00 2106195UCYXDP1000070 sensor_alarm:    24,2025-02-13 08:22:08,Normal,0x29000002,Deasserted,LOM Port 3 disconnected.
+2025-02-13T08:37:23+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2025-02-13 08:37:23,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2025-02-13T08:53:27+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2025-02-13 08:53:27,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-02-13T08:53:31+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2025-02-13 08:53:31,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-02-13T08:53:45+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2025-02-13 08:53:45,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-02-13T08:53:49+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2025-02-13 08:53:49,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-02-13T09:20:35+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2025-02-13 09:20:34,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2025-02-13T09:21:00+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2025-02-13 09:21:00,Normal,0x29000001,Asserted,LOM Port 3 disconnected.
+2025-02-13T09:23:38+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2025-02-13 09:23:38,Normal,0x2C000017,Asserted,The host is restarted after being powered on (Power strategy is 'Turn On').
+2025-02-13T09:23:45+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2025-02-13 09:23:45,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2025-02-13T09:23:55+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2025-02-13 09:23:55,Normal,0x29000002,Deasserted,LOM Port 3 disconnected.
+2025-02-13T09:23:56+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2025-02-13 09:23:56,Normal,0x1A00000D,Asserted,iBMC is restarted after AC power supply is restored.
+2025-02-13T09:23:57+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2025-02-13 09:23:56,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2025-02-13T09:31:15+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2025-02-13 09:31:15,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2025-02-13T09:31:22+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2025-02-13 09:31:22,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-02-13T09:41:53+00:00 2106195UCYXDP1000070 sensor_alarm:     8,2025-02-13 09:41:53,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2025-02-13T09:41:54+00:00 2106195UCYXDP1000070 sensor_alarm:     9,2025-02-13 09:41:54,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-13T09:43:30+00:00 2106195UCYXDP1000070 sensor_alarm:    10,2025-02-13 09:43:29,Normal,0x2C00000B,Asserted,ACPI is in the soft-off state.
+2025-02-13T09:43:35+00:00 2106195UCYXDP1000070 sensor_alarm:    11,2025-02-13 09:43:34,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-02-13T09:43:35+00:00 2106195UCYXDP1000070 sensor_alarm:    12,2025-02-13 09:43:35,Normal,0x2C000009,Asserted,ACPI is in the working state.
+2025-02-13T09:46:09+00:00 2106195UCYXDP1000070 sensor_alarm:    13,2025-02-13 09:46:09,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-02-18T15:07:32+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2025-02-18 15:07:32,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2025-02-21T10:13:04+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2025-02-21 10:13:04,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-02-21T15:06:13+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2025-02-21 15:06:13,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2025-02-24T13:03:33+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2025-02-24 13:03:33,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2025-02-26T07:36:25+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2025-02-26 07:36:25,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2025-02-26T07:46:10+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2025-02-26 07:46:10,Minor,0x1A000023,Asserted,SSL certificate is about to expire or has expired.
+2025-02-26T08:29:19+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2025-02-26 08:29:19,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2025-02-26T08:29:20+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2025-02-26 08:29:20,Minor,0x1A000024,Deasserted,SSL certificate is about to expire or has expired.
+2025-02-26T08:39:05+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2025-02-26 08:39:05,Minor,0x1A000023,Asserted,SSL certificate is about to expire or has expired.
+2025-03-05T17:41:36+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2025-03-05 17:41:36,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2025-03-05T17:41:38+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2025-03-05 17:41:37,Minor,0x1A000024,Deasserted,SSL certificate is about to expire or has expired.
+2025-03-05T17:51:21+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2025-03-05 17:51:21,Minor,0x1A000023,Asserted,SSL certificate is about to expire or has expired.
+2025-03-05T18:20:06+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2025-03-05 18:20:06,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2025-03-05T18:20:07+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2025-03-05 18:20:07,Minor,0x1A000024,Deasserted,SSL certificate is about to expire or has expired.
+2025-03-05T18:29:51+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2025-03-05 18:29:51,Minor,0x1A000023,Asserted,SSL certificate is about to expire or has expired.
+2025-07-03T03:52:17+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2025-07-03 03:52:17,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-07-03T03:52:21+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2025-07-03 03:52:21,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-07-03T03:56:20+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2025-07-03 03:56:20,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-07-03T03:56:32+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2025-07-03 03:56:32,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-07-03T04:05:24+00:00 2106195UCYXDP1000070 sensor_alarm:     8,2025-07-03 04:05:23,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-07-03T04:05:25+00:00 2106195UCYXDP1000070 sensor_alarm:     9,2025-07-03 04:05:24,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-07-03T04:09:39+00:00 2106195UCYXDP1000070 sensor_alarm:    10,2025-07-03 04:09:39,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-07-03T04:09:41+00:00 2106195UCYXDP1000070 sensor_alarm:    11,2025-07-03 04:09:40,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-07-03T07:53:49+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2025-07-03 07:53:49,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2025-07-03T07:53:50+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2025-07-03 07:53:50,Minor,0x1A000024,Deasserted,SSL certificate is about to expire or has expired.
+2025-07-03T08:03:34+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2025-07-03 08:03:34,Minor,0x1A000023,Asserted,SSL certificate is about to expire or has expired.
+2025-07-04T14:19:22+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2025-07-04 14:19:22,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-07-04T14:19:24+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2025-07-04 14:19:24,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-07-04T14:22:34+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2025-07-04 14:22:34,Major,0x29000017,Asserted,Abnormal Rx or Tx powers of optical module were detected on Port 2 on PCIe Card 1 (E810XXVDA2G1P5).
+2025-07-04T14:22:34+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2025-07-04 14:22:34,Major,0x29000017,Asserted,Abnormal Rx or Tx powers of optical module were detected on Port 2 on PCIe Card 4 (E810XXVDA2G1P5).
+2025-07-04T14:23:23+00:00 2106195UCYXDP1000070 sensor_alarm:     8,2025-07-04 14:23:23,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-07-04T14:23:25+00:00 2106195UCYXDP1000070 sensor_alarm:     9,2025-07-04 14:23:25,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-07-04T14:23:46+00:00 2106195UCYXDP1000070 sensor_alarm:    10,2025-07-04 14:23:46,Major,0x29000018,Deasserted,Abnormal Rx or Tx powers of optical module were detected on Port 2 on PCIe Card 1 (E810XXVDA2G1P5).
+2025-07-04T14:23:46+00:00 2106195UCYXDP1000070 sensor_alarm:    11,2025-07-04 14:23:46,Major,0x29000018,Deasserted,Abnormal Rx or Tx powers of optical module were detected on Port 2 on PCIe Card 4 (E810XXVDA2G1P5).
+2025-07-07T14:17:38+00:00 2106195UCYXDP1000070 sensor_alarm:    12,2025-07-07 14:17:38,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-07-07T14:17:40+00:00 2106195UCYXDP1000070 sensor_alarm:    13,2025-07-07 14:17:40,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-07-07T14:25:02+00:00 2106195UCYXDP1000070 sensor_alarm:    14,2025-07-07 14:25:01,Major,0x29000017,Asserted,Abnormal Rx or Tx powers of optical module were detected on Port 2 on PCIe Card 1 (E810XXVDA2G1P5).
+2025-07-07T14:25:02+00:00 2106195UCYXDP1000070 sensor_alarm:    15,2025-07-07 14:25:02,Major,0x29000017,Asserted,Abnormal Rx or Tx powers of optical module were detected on Port 2 on PCIe Card 4 (E810XXVDA2G1P5).
+2025-07-07T14:26:55+00:00 2106195UCYXDP1000070 sensor_alarm:    16,2025-07-07 14:26:55,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-07-07T14:26:58+00:00 2106195UCYXDP1000070 sensor_alarm:    17,2025-07-07 14:26:58,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-07-07T14:27:06+00:00 2106195UCYXDP1000070 sensor_alarm:    18,2025-07-07 14:27:05,Major,0x29000018,Deasserted,Abnormal Rx or Tx powers of optical module were detected on Port 2 on PCIe Card 1 (E810XXVDA2G1P5).
+2025-07-07T14:27:26+00:00 2106195UCYXDP1000070 sensor_alarm:    19,2025-07-07 14:27:26,Major,0x29000018,Deasserted,Abnormal Rx or Tx powers of optical module were detected on Port 2 on PCIe Card 4 (E810XXVDA2G1P5).
+2025-07-08T11:20:34+00:00 2106195UCYXDP1000070 sensor_alarm:    20,2025-07-08 11:20:34,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-07-08T11:20:46+00:00 2106195UCYXDP1000070 sensor_alarm:    21,2025-07-08 11:20:46,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-07-08T11:28:09+00:00 2106195UCYXDP1000070 sensor_alarm:    22,2025-07-08 11:28:09,Major,0x29000017,Asserted,Abnormal Rx or Tx powers of optical module were detected on Port 1 on PCIe Card 1 (E810XXVDA2G1P5).
+2025-07-08T11:28:20+00:00 2106195UCYXDP1000070 sensor_alarm:    23,2025-07-08 11:28:20,Major,0x29000017,Asserted,Abnormal Rx or Tx powers of optical module were detected on Port 1 on PCIe Card 4 (E810XXVDA2G1P5).
+2025-07-08T11:30:05+00:00 2106195UCYXDP1000070 sensor_alarm:    24,2025-07-08 11:30:05,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-07-08T11:30:18+00:00 2106195UCYXDP1000070 sensor_alarm:    25,2025-07-08 11:30:18,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-07-08T11:30:33+00:00 2106195UCYXDP1000070 sensor_alarm:    26,2025-07-08 11:30:33,Major,0x29000018,Deasserted,Abnormal Rx or Tx powers of optical module were detected on Port 1 on PCIe Card 1 (E810XXVDA2G1P5).
+2025-07-08T11:30:33+00:00 2106195UCYXDP1000070 sensor_alarm:    27,2025-07-08 11:30:33,Major,0x29000018,Deasserted,Abnormal Rx or Tx powers of optical module were detected on Port 1 on PCIe Card 4 (E810XXVDA2G1P5).
+2025-07-21T11:54:38+00:00 2106195UCYXDP1000070 sensor_alarm:    28,2025-07-21 11:54:38,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-07-21T12:07:27+00:00 2106195UCYXDP1000070 sensor_alarm:    29,2025-07-21 12:07:27,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-07-21T14:26:09+00:00 2106195UCYXDP1000070 sensor_alarm:    30,2025-07-21 14:26:09,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-07-21T14:38:41+00:00 2106195UCYXDP1000070 sensor_alarm:    31,2025-07-21 14:38:41,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-07-22T12:02:04+00:00 2106195UCYXDP1000070 sensor_alarm:    32,2025-07-22 12:02:04,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-07-22T12:13:56+00:00 2106195UCYXDP1000070 sensor_alarm:    33,2025-07-22 12:13:56,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-07-23T11:35:38+00:00 2106195UCYXDP1000070 sensor_alarm:    34,2025-07-23 11:35:38,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-07-23T11:47:30+00:00 2106195UCYXDP1000070 sensor_alarm:    35,2025-07-23 11:47:30,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-07-23T13:18:47+00:00 2106195UCYXDP1000070 sensor_alarm:    36,2025-07-23 13:18:47,Normal,0x2C000011,Asserted,The host was restarted by command.
+2025-07-23T13:30:56+00:00 2106195UCYXDP1000070 sensor_alarm:    37,2025-07-23 13:30:56,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-07-23T19:40:03+00:00 2106195UCYXDP1000070 sensor_alarm:    38,2025-07-23 19:40:03,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-07-23T21:28:26+00:00 2106195UCYXDP1000070 sensor_alarm:    39,2025-07-23 21:28:26,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-07-23T22:32:25+00:00 2106195UCYXDP1000070 sensor_alarm:    40,2025-07-23 22:32:25,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-07-25T08:16:35+00:00 2106195UCYXDP1000070 sensor_alarm: server 1 test: The receipt of this message confirms that Syslog is configured correctly
+2025-07-25T09:35:08+00:00 2106195UCYXDP1000070 sensor_alarm: server 1 test: The receipt of this message confirms that Syslog is configured correctly
+2025-08-05T08:11:47+00:00 2106195UCYXDP1000070 sensor_alarm:    41,2025-08-05 08:11:47,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2025-08-17T05:54:16+00:00 2106195UCYXDP1000070 sensor_alarm:    42,2025-08-17 05:54:16,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2025-10-14T17:03:35+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2025-10-14 17:03:35,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2025-10-14T17:03:36+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2025-10-14 17:03:36,Minor,0x1A000024,Deasserted,SSL certificate is about to expire or has expired.
+2025-10-14T17:13:17+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2025-10-14 17:13:17,Minor,0x1A000023,Asserted,SSL certificate is about to expire or has expired.
+2025-10-15T05:59:37+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2025-10-15 05:59:37,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-10-15T05:59:38+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2025-10-15 05:59:38,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-10-15T06:00:17+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2025-10-15 06:00:17,Major,0x29000017,Asserted,Abnormal Rx or Tx powers of optical module were detected on Port 1 on PCIe Card 1 (E810XXVDA2G1P5).
+2025-10-15T06:00:18+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2025-10-15 06:00:18,Major,0x29000017,Asserted,Abnormal Rx or Tx powers of optical module were detected on Port 1 on PCIe Card 4 (E810XXVDA2G1P5).
+2025-10-15T06:25:31+00:00 2106195UCYXDP1000070 sensor_alarm:     8,2025-10-15 06:25:31,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-10-15T06:25:34+00:00 2106195UCYXDP1000070 sensor_alarm:     9,2025-10-15 06:25:34,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 1 disconnected.
+2025-10-15T06:26:19+00:00 2106195UCYXDP1000070 sensor_alarm:    10,2025-10-15 06:26:19,Major,0x29000018,Deasserted,Abnormal Rx or Tx powers of optical module were detected on Port 1 on PCIe Card 1 (E810XXVDA2G1P5).
+2025-10-15T06:26:19+00:00 2106195UCYXDP1000070 sensor_alarm:    11,2025-10-15 06:26:19,Major,0x29000018,Deasserted,Abnormal Rx or Tx powers of optical module were detected on Port 1 on PCIe Card 4 (E810XXVDA2G1P5).
+2025-10-15T06:30:27+00:00 2106195UCYXDP1000070 sensor_alarm:    12,2025-10-15 06:30:27,Normal,0x29000001,Asserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-10-15T06:30:31+00:00 2106195UCYXDP1000070 sensor_alarm:    13,2025-10-15 06:30:31,Normal,0x29000001,Asserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-10-15T06:31:11+00:00 2106195UCYXDP1000070 sensor_alarm:    14,2025-10-15 06:31:11,Major,0x29000017,Asserted,Abnormal Rx or Tx powers of optical module were detected on Port 2 on PCIe Card 1 (E810XXVDA2G1P5).
+2025-10-15T06:31:11+00:00 2106195UCYXDP1000070 sensor_alarm:    15,2025-10-15 06:31:11,Major,0x29000017,Asserted,Abnormal Rx or Tx powers of optical module were detected on Port 2 on PCIe Card 4 (E810XXVDA2G1P5).
+2025-10-15T06:49:50+00:00 2106195UCYXDP1000070 sensor_alarm:    16,2025-10-15 06:49:50,Normal,0x29000002,Deasserted,PCIe Card 4 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-10-15T06:49:52+00:00 2106195UCYXDP1000070 sensor_alarm:    17,2025-10-15 06:49:52,Normal,0x29000002,Deasserted,PCIe Card 1 (E810XXVDA2G1P5) Port 2 disconnected.
+2025-10-15T06:50:47+00:00 2106195UCYXDP1000070 sensor_alarm:    18,2025-10-15 06:50:47,Major,0x29000018,Deasserted,Abnormal Rx or Tx powers of optical module were detected on Port 2 on PCIe Card 1 (E810XXVDA2G1P5).
+2025-10-15T06:50:47+00:00 2106195UCYXDP1000070 sensor_alarm:    19,2025-10-15 06:50:47,Major,0x29000018,Deasserted,Abnormal Rx or Tx powers of optical module were detected on Port 2 on PCIe Card 4 (E810XXVDA2G1P5).
+2025-11-13T17:21:07+00:00 2106195UCYXDP1000070 sensor_alarm:    20,2025-11-13 17:21:07,Normal,0x2C00000F,Asserted,The host was restarted due to unrecognized reason.
+2025-12-16T06:53:42+00:00 2106195UCYXDP1000070 sensor_alarm:    21,2025-12-16 06:53:42,Normal,0x1A00001D,Asserted,iBMC security log has reached 90% space capacity.
+2026-01-01T21:54:16+00:00 2106195UCYXDP1000070 sensor_alarm:    22,2026-01-01 21:54:16,Normal,0x1A00001E,Deasserted,iBMC security log has reached 90% space capacity.
+2026-01-23T11:06:14+00:00 2106195UCYXDP1000070 sensor_alarm:    23,2026-01-23 11:06:14,Normal,0x02000003,Asserted,The disk Disk2 installed.
+2026-01-23T11:07:17+00:00 2106195UCYXDP1000070 sensor_alarm:    24,2026-01-23 11:07:16,Normal,0x02000003,Asserted,The disk Disk3 installed.
+2026-01-23T11:44:30+00:00 2106195UCYXDP1000070 sensor_alarm:    25,2026-01-23 11:44:30,Normal,0x02000005,Asserted,The disk Disk2 removed.
+2026-01-23T11:44:30+00:00 2106195UCYXDP1000070 sensor_alarm:    26,2026-01-23 11:44:30,Normal,0x02000005,Asserted,The disk Disk3 removed.
+2026-01-23T12:32:59+00:00 2106195UCYXDP1000070 sensor_alarm:    27,2026-01-23 12:32:59,Normal,0x02000003,Asserted,The disk Disk2 installed.
+2026-01-23T12:33:09+00:00 2106195UCYXDP1000070 sensor_alarm:    28,2026-01-23 12:33:09,Normal,0x02000003,Asserted,The disk Disk3 installed.
+2026-01-23T12:33:17+00:00 2106195UCYXDP1000070 sensor_alarm:    29,2026-01-23 12:33:17,Normal,0x02000003,Asserted,The disk Disk4 installed.
+2026-01-23T12:33:22+00:00 2106195UCYXDP1000070 sensor_alarm:    30,2026-01-23 12:33:22,Normal,0x02000003,Asserted,The disk Disk5 installed.
+2026-01-23T12:33:28+00:00 2106195UCYXDP1000070 sensor_alarm:    31,2026-01-23 12:33:28,Normal,0x02000003,Asserted,The disk Disk6 installed.
+2026-01-23T13:01:43+00:00 2106195UCYXDP1000070 sensor_alarm:    32,2026-01-23 13:01:43,Normal,0x02000005,Asserted,The disk Disk6 removed.
+2026-01-23T13:01:46+00:00 2106195UCYXDP1000070 sensor_alarm:    33,2026-01-23 13:01:46,Normal,0x02000005,Asserted,The disk Disk5 removed.
+2026-01-23T13:01:48+00:00 2106195UCYXDP1000070 sensor_alarm:    34,2026-01-23 13:01:48,Normal,0x02000005,Asserted,The disk Disk3 removed.
+2026-01-23T13:01:48+00:00 2106195UCYXDP1000070 sensor_alarm:    35,2026-01-23 13:01:48,Normal,0x02000005,Asserted,The disk Disk4 removed.
+2026-01-23T13:01:53+00:00 2106195UCYXDP1000070 sensor_alarm:    36,2026-01-23 13:01:53,Normal,0x02000005,Asserted,The disk Disk2 removed.
+2026-01-29T10:27:23+00:00 2106195UCYXDP1000070 sensor_alarm:    37,2026-01-29 10:27:23,Normal,0x02000003,Asserted,The disk Disk2 installed.
+2026-01-29T10:27:26+00:00 2106195UCYXDP1000070 sensor_alarm:    38,2026-01-29 10:27:26,Normal,0x02000003,Asserted,The disk Disk3 installed.
+2026-01-29T10:29:32+00:00 2106195UCYXDP1000070 sensor_alarm:    39,2026-01-29 10:29:32,Major,0x0200002D,Asserted,The disk Disk2 is missing.
+2026-01-29T10:29:53+00:00 2106195UCYXDP1000070 sensor_alarm:    40,2026-01-29 10:29:52,Major,0x0200002D,Asserted,The disk Disk3 is missing.
+2026-01-29T12:29:09+00:00 2106195UCYXDP1000070 sensor_alarm:     1,2026-01-29 12:29:09,Normal,0x1A000021,Asserted,iBMC is reset and started.
+2026-01-29T12:29:10+00:00 2106195UCYXDP1000070 sensor_alarm:     2,2026-01-29 12:29:10,Minor,0x1A000024,Deasserted,SSL certificate is about to expire or has expired.
+2026-01-29T12:29:14+00:00 2106195UCYXDP1000070 sensor_alarm:     3,2026-01-29 12:29:14,Major,0x0200002E,Deasserted,The disk Disk2 is missing.
+2026-01-29T12:29:14+00:00 2106195UCYXDP1000070 sensor_alarm:     4,2026-01-29 12:29:14,Major,0x0200002E,Deasserted,The disk Disk3 is missing.
+2026-01-29T12:32:10+00:00 2106195UCYXDP1000070 sensor_alarm:     5,2026-01-29 12:32:10,Major,0x0200002D,Asserted,The disk Disk2 is missing.
+2026-01-29T12:32:10+00:00 2106195UCYXDP1000070 sensor_alarm:     6,2026-01-29 12:32:10,Major,0x0200002D,Asserted,The disk Disk3 is missing.
+2026-01-29T12:38:53+00:00 2106195UCYXDP1000070 sensor_alarm:     7,2026-01-29 12:38:52,Minor,0x1A000023,Asserted,SSL certificate is about to expire or has expired.
+2026-01-29T13:07:20+00:00 2106195UCYXDP1000070 sensor_alarm:     8,2026-01-29 13:07:19,Normal,0x02000005,Asserted,The disk Disk2 removed.
+2026-01-29T13:07:20+00:00 2106195UCYXDP1000070 sensor_alarm:     9,2026-01-29 13:07:20,Normal,0x02000005,Asserted,The disk Disk3 removed.
+2026-01-29T13:07:22+00:00 2106195UCYXDP1000070 sensor_alarm:    10,2026-01-29 13:07:22,Major,0x0200002E,Deasserted,The disk Disk2 is missing.
+2026-01-29T13:07:22+00:00 2106195UCYXDP1000070 sensor_alarm:    11,2026-01-29 13:07:22,Major,0x0200002E,Deasserted,The disk Disk3 is missing.
+2026-02-02T18:03:11+00:00 77r2288-mws-02 sensor_alarm:    12,2026-02-02 18:03:11,Normal,0x2C000011,Asserted,The host was restarted by command.

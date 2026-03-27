@@ -1,0 +1,200 @@
+2026-01-29 12:28:29 UTC
+ProductName     :LOM
+Manufacture     :Sitronics group JSC
+FirmwareVersion :N/A
+SlotId          :0
+Port0    BDF:0000:1a:00.0
+         MacAddr:34:73:79:2D:9F:12
+         ActualMac:34:73:79:2D:9F:12
+Port1    BDF:0000:1a:00.1
+         MacAddr:34:73:79:2D:9F:13
+         ActualMac:34:73:79:2D:9F:13
+Port2    BDF:0000:1a:00.2
+         MacAddr:34:73:79:2D:9F:14
+         ActualMac:34:73:79:2D:9F:14
+Port3    BDF:0000:1a:00.3
+         MacAddr:34:73:79:2D:9F:15
+         ActualMac:34:73:79:2D:9F:15
+
+ProductName     :E810XXVDA2G1P5
+Manufacture     :Intel
+FirmwareVersion :N/A
+SlotId          :1
+Port0    BDF:0000:3b:00.0
+         MacAddr:50:7C:6F:3A:29:B2
+         ActualMac:50:7C:6F:3A:29:B2
+Port1    BDF:0000:3b:00.1
+         MacAddr:50:7C:6F:3A:29:B3
+         ActualMac:50:7C:6F:3A:29:B3
+
+ProductName     :E810XXVDA2G1P5
+Manufacture     :Intel
+FirmwareVersion :N/A
+SlotId          :4
+Port0    BDF:0000:86:00.0
+         MacAddr:50:7C:6F:3A:29:10
+         ActualMac:50:7C:6F:3A:29:10
+Port1    BDF:0000:86:00.1
+         MacAddr:50:7C:6F:3A:29:11
+         ActualMac:50:7C:6F:3A:29:11
+
+2026-01-29 12:28:29 UTC
+ProductName     :LOM
+Manufacture     :Sitronics group JSC
+FirmwareVersion :N/A
+SlotId          :0
+Port0    BDF:0000:1a:00.0
+         MacAddr:34:73:79:2D:9F:12
+         ActualMac:34:73:79:2D:9F:12
+Port1    BDF:0000:1a:00.1
+         MacAddr:34:73:79:2D:9F:13
+         ActualMac:34:73:79:2D:9F:13
+Port2    BDF:0000:1a:00.2
+         MacAddr:34:73:79:2D:9F:14
+         ActualMac:34:73:79:2D:9F:14
+Port3    BDF:0000:1a:00.3
+         MacAddr:34:73:79:2D:9F:15
+         ActualMac:34:73:79:2D:9F:15
+
+ProductName     :E810XXVDA2G1P5
+Manufacture     :Intel
+FirmwareVersion :N/A
+SlotId          :1
+Port0    BDF:0000:3b:00.0
+         MacAddr:50:7C:6F:3A:29:B2
+         ActualMac:50:7C:6F:3A:29:B2
+Port1    BDF:0000:3b:00.1
+         MacAddr:50:7C:6F:3A:29:B3
+         ActualMac:50:7C:6F:3A:29:B3
+
+ProductName     :E810XXVDA2G1P5
+Manufacture     :Intel
+FirmwareVersion :N/A
+SlotId          :4
+Port0    BDF:0000:86:00.0
+         MacAddr:50:7C:6F:3A:29:10
+         ActualMac:50:7C:6F:3A:29:10
+Port1    BDF:0000:86:00.1
+         MacAddr:50:7C:6F:3A:29:11
+         ActualMac:50:7C:6F:3A:29:11
+
+2026-01-29 12:28:30 UTC
+ProductName     :LOM
+Manufacture     :Sitronics group JSC
+FirmwareVersion :N/A
+SlotId          :0
+Port0    BDF:0000:1a:00.0
+         MacAddr:34:73:79:2D:9F:12
+         ActualMac:34:73:79:2D:9F:12
+Port1    BDF:0000:1a:00.1
+         MacAddr:34:73:79:2D:9F:13
+         ActualMac:34:73:79:2D:9F:13
+Port2    BDF:0000:1a:00.2
+         MacAddr:34:73:79:2D:9F:14
+         ActualMac:34:73:79:2D:9F:14
+Port3    BDF:0000:1a:00.3
+         MacAddr:34:73:79:2D:9F:15
+         ActualMac:34:73:79:2D:9F:15
+
+ProductName     :E810XXVDA2G1P5
+Manufacture     :Intel
+FirmwareVersion :N/A
+SlotId          :1
+Port0    BDF:0000:3b:00.0
+         MacAddr:50:7C:6F:3A:29:B2
+         ActualMac:50:7C:6F:3A:29:B2
+Port1    BDF:0000:3b:00.1
+         MacAddr:50:7C:6F:3A:29:B3
+         ActualMac:50:7C:6F:3A:29:B3
+
+ProductName     :E810XXVDA2G1P5
+Manufacture     :Intel
+FirmwareVersion :N/A
+SlotId          :4
+Port0    BDF:0000:86:00.0
+         MacAddr:50:7C:6F:3A:29:10
+         ActualMac:50:7C:6F:3A:29:10
+Port1    BDF:0000:86:00.1
+         MacAddr:50:7C:6F:3A:29:11
+         ActualMac:50:7C:6F:3A:29:11
+
+2026-02-02 18:05:29 UTC
+ProductName     :LOM
+Manufacture     :Sitronics group JSC
+FirmwareVersion :N/A
+SlotId          :0
+Port0    BDF:0000:1a:00.0
+         MacAddr:34:73:79:2D:9F:12
+         ActualMac:34:73:79:2D:9F:12
+Port1    BDF:0000:1a:00.1
+         MacAddr:34:73:79:2D:9F:13
+         ActualMac:34:73:79:2D:9F:13
+Port2    BDF:0000:1a:00.2
+         MacAddr:34:73:79:2D:9F:14
+         ActualMac:34:73:79:2D:9F:14
+Port3    BDF:0000:1a:00.3
+         MacAddr:34:73:79:2D:9F:15
+         ActualMac:34:73:79:2D:9F:15
+
+ProductName     :E810XXVDA2G1P5
+Manufacture     :Intel
+FirmwareVersion : 0. 0. 4.70
+SlotId          :1
+Port0    BDF:0000:3b:00.0
+         MacAddr:50:7C:6F:3A:29:B2
+         ActualMac:50:7C:6F:3A:29:B2
+Port1    BDF:0000:3b:00.1
+         MacAddr:50:7C:6F:3A:29:B3
+         ActualMac:50:7C:6F:3A:29:B3
+
+ProductName     :E810XXVDA2G1P5
+Manufacture     :Intel
+FirmwareVersion : 0. 0. 4.70
+SlotId          :4
+Port0    BDF:0000:86:00.0
+         MacAddr:50:7C:6F:3A:29:10
+         ActualMac:50:7C:6F:3A:29:10
+Port1    BDF:0000:86:00.1
+         MacAddr:50:7C:6F:3A:29:11
+         ActualMac:50:7C:6F:3A:29:11
+
+2026-02-06 18:11:18 UTC
+ProductName     :LOM
+Manufacture     :Sitronics group JSC
+FirmwareVersion :4.30,0x80002631
+SlotId          :0
+Port0    BDF:0000:1a:00.0
+         MacAddr:34:73:79:2D:9F:12
+         ActualMac:34:73:79:2D:9F:12
+Port1    BDF:0000:1a:00.1
+         MacAddr:34:73:79:2D:9F:13
+         ActualMac:34:73:79:2D:9F:13
+Port2    BDF:0000:1a:00.2
+         MacAddr:34:73:79:2D:9F:14
+         ActualMac:34:73:79:2D:9F:14
+Port3    BDF:0000:1a:00.3
+         MacAddr:34:73:79:2D:9F:15
+         ActualMac:34:73:79:2D:9F:15
+
+ProductName     :E810XXVDA2G1P5
+Manufacture     :Intel
+FirmwareVersion : 0. 0. 4.70
+SlotId          :1
+Port0    BDF:0000:3b:00.0
+         MacAddr:50:7C:6F:3A:29:B2
+         ActualMac:50:7C:6F:3A:29:B2
+Port1    BDF:0000:3b:00.1
+         MacAddr:50:7C:6F:3A:29:B3
+         ActualMac:50:7C:6F:3A:29:B3
+
+ProductName     :E810XXVDA2G1P5
+Manufacture     :Intel
+FirmwareVersion : 0. 0. 4.70
+SlotId          :4
+Port0    BDF:0000:86:00.0
+         MacAddr:50:7C:6F:3A:29:10
+         ActualMac:50:7C:6F:3A:29:10
+Port1    BDF:0000:86:00.1
+         MacAddr:50:7C:6F:3A:29:11
+         ActualMac:50:7C:6F:3A:29:11
+

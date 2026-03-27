@@ -1,0 +1,2409 @@
+cat /proc/ekbox
+
+EKbox head info:phyaddr=0x84be0000, physize=0x1fffc, msgno=4
+EKbox show message[0, 0x49fb]:
+                                                                                                                                                                                                                                                                
+EKbox: kernel init success!
+EKbox: memory init success!
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU restricting CPUs from NR_CPUS=128 to nr_cpu_ids=4.
+[    0.000000] RCU: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: GIC: Using split EOI/Deactivate mode
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000024040000
+EKbox: irq init success!
+[    0.000000] Architected cp15 timer(s) running at 25.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x5c40939b5, max_idle_ns: 440795202646 ns
+[    0.000005] sched_clock: 56 bits at 25MHz, resolution 40ns, wraps every 4398046511100ns
+[    0.000129] can't find led node, please check it
+[    0.000137] Can't find led info in dtb,make sure there is no led on board
+[    0.000353] Console: colour dummy device 80x25
+EKbox: console init success!
+[    0.000378] kmemleak: Kernel memory leak detector disabled
+[    0.001031] Calibrating delay loop (skipped), value calculated using timer frequency.. 50.00 BogoMIPS (lpj=250000)
+[    0.001060] pid_max: default: 32768 minimum: 301
+[    0.001217] Security Framework initialized
+[    0.001232] Yama: becoming mindful.
+[    0.001259] AppArmor: AppArmor disabled by boot time parameter
+[    0.001669] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.002684] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.003156] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.003175] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.004071] Initializing cgroup subsys io
+[    0.004106] Initializing cgroup subsys memory
+[    0.004150] Initializing cgroup subsys devices
+[    0.004169] Initializing cgroup subsys freezer
+[    0.004186] Initializing cgroup subsys net_cls
+[    0.004201] Initializing cgroup subsys perf_event
+[    0.004216] Initializing cgroup subsys net_prio
+[    0.004253] Initializing cgroup subsys hugetlb
+[    0.004266] Initializing cgroup subsys pids
+[    0.004280] Initializing cgroup subsys debug
+[    0.004365] ftrace: allocating 21368 entries in 84 pages
+EKbox: SVN Last Changed Rev: 20221115021500
+EKbox: mastercore load success!
+[    0.051335] ASID allocator initialised with 65536 entries
+[    0.101420] EFI services will not be available.
+[    0.111314] smp: Bringing up secondary CPUs ...
+EKbox: slavecore1 load success!
+EKbox: slavecore2 load success!
+EKbox: slavecore3 load success!
+[    0.141444] Detected VIPT I-cache on CPU1
+[    0.141483] GICv3: CPU1: found redistributor 100 region 0:0x0000000024060000
+[    0.141528] CPU1: Booted secondary processor 0x0000000100 [0x411fd050]
+[    0.171508] Detected VIPT I-cache on CPU2
+[    0.171539] GICv3: CPU2: found redistributor 200 region 0:0x0000000024080000
+[    0.171574] CPU2: Booted secondary processor 0x0000000200 [0x411fd050]
+[    0.201600] Detected VIPT I-cache on CPU3
+[    0.201631] GICv3: CPU3: found redistributor 300 region 0:0x00000000240a0000
+[    0.201665] CPU3: Booted secondary processor 0x0000000300 [0x411fd050]
+[    0.201780] smp: Brought up 1 node, 4 CPUs
+[    0.201832] SMP: Total of 4 processors activated.
+[    0.201843] CPU features: detected feature: GIC system register CPU interface
+[    0.201851] CPU features: detected feature: Privileged Access Never
+[    0.201859] CPU features: detected feature: LSE atomic instructions
+[    0.201867] CPU features: detected feature: 32-bit EL0 Support
+[    0.201874] CPU features: detected feature: User Access Override
+[    0.201950] CPU: All CPU(s) started at EL2
+[    0.201978] alternatives: patching kernel code
+[    0.204974] devtmpfs: initialized
+[    0.214505] DMI not present or invalid.
+[    0.214999] kworker/u8:0 (30) used greatest stack depth: 13856 bytes left
+[    0.215119] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.215185] futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.215860] pinctrl core: initialized pinctrl subsystem
+[    0.215986] kworker/u8:0 (32) used greatest stack depth: 13408 bytes left
+[    0.217067] softdog_kthread_create
+[    0.217718] NET: Registered protocol family 16
+[    0.241565] cpuidle: using governor ladder
+[    0.271590] cpuidle: using governor menu
+[    0.271746] vdso: 2 pages (1 code @ ffff16b102c06000, 1 data @ ffff16b103404000)
+[    0.271785] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.271955] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.272732] Serial: AMBA PL011 UART driver
+[    0.382653] ACPI: Interpreter disabled.
+[    0.383808] NetLabel: Initializing
+[    0.383827] NetLabel:  domain hash size = 128
+[    0.383836] NetLabel:  protocols = UNLABELED CIPSOv4
+[    0.383893] NetLabel:  unlabeled traffic allowed by default
+[    0.385222] clocksource: Switched to clocksource arch_sys_counter
+[    0.400425] VFS: Disk quotas dquot_6.6.0
+[    0.400539] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.400819] pnp: PnP ACPI: disabled
+[    0.415728] NET: Registered protocol family 2
+[    0.415932] IP idents hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.416919] TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.417079] TCP bind hash table entries: 8192 (order: 6, 262144 bytes)
+[    0.417278] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.417415] UDP hash table entries: 512 (order: 3, 49152 bytes)
+[    0.417493] UDP-Lite hash table entries: 512 (order: 3, 49152 bytes)
+[    0.417860] NET: Registered protocol family 1
+[    0.417921] PCI: CLS 0 bytes, default 64
+[    0.418167] Trying to unpack rootfs image as initramfs...
+[    0.611308] Freeing initrd memory: 5120K
+[    0.611796] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.634365] modsign: cannot find certification file
+[    0.635811] audit: initializing netlink subsys (disabled)
+[    0.636036] audit: type=2000 audit(0.600:1): initialized
+[    0.636952] Initialise system trusted keyring
+[    0.637553] HugeTLB registered 2 MB page size, pre-allocated 0 pages
+[    0.649787] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.650636] Huawei Secure C library init
+[    0.650661] cms cbb init
+[    0.650978] modsign: create major 252 for module crl devs
+[    0.653970] Key type asymmetric registered
+[    0.653995] Asymmetric key parser 'x509' registered
+[    0.654468] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    0.654673] io scheduler noop registered
+[    0.654694] io scheduler deadline registered
+[    0.655024] io scheduler cfq registered (default)
+[    0.691189] kworker/u8:1 (658) used greatest stack depth: 12976 bytes left
+[    0.750391] create /sys/kernel/tty_status_trace succ.
+[    0.750450] did not found ttyname.
+[    0.750462] default tty_suspend_mode is 0.
+[    0.750471] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.750645] Serial: 8250/16550 suspend register ok.
+[    0.750659] get_tty_suspend_info: mode is 0
+[    0.752530] ERROR: could not get clock /soc/uart@08710000:apb_pclk(0)
+[    0.753421] console [ttyS0] disabled
+[    0.753476] 8710000.uart: ttyS0 at MMIO 0x8710000 (irq = 8, base_baud = 6250000) is a 16550A
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x411fd050]
+[    0.000000] Initializing cgroup subsys cpuset
+[    0.000000] Initializing cgroup subsys cpu
+[    0.000000] Initializing cgroup subsys cpuacct
+[    0.000000] Linux version 4.4.263 (oe-user@oe-host) (gcc version 7.3.0 (Compiler CPU V200R007C00B011) ) #1 SMP PREEMPT Tue Nov 15 02:15:00 CST 2022
+[    0.000000] Machine model: Hisilicon Hi1711 ASIC
+[    0.000000] efi: Getting EFI parameters from FDT:
+[    0.000000] efi: UEFI not found.
+[    0.000000] NUMA: No NUMA configuration found
+[    0.000000] NUMA: Faking a node at [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] NUMA: Adding memblock [0x87200000 - 0xbfffffff] on node 0
+[    0.000000] NUMA: Initmem setup node 0 [mem 0x87200000-0xbfffffff]
+[    0.000000] NUMA: NODE_DATA [mem 0xbffe9300-0xbffeacbf]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] On node 0 totalpages: 232960
+[    0.000000]   DMA zone: 3640 pages used for memmap
+[    0.000000]   DMA zone: 0 pages reserved
+[    0.000000]   DMA zone: 232960 pages, LIFO batch:31
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] [dts]:cpu type is 1711
+[    0.000000] can't find led ctrl node, please check it
+[    0.000000] PERCPU: Embedded 20 pages/cpu s44904 r8192 d28824 u81920
+[    0.000000] pcpu-alloc: s44904 r8192 d28824 u81920 alloc=20*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000] Detected VIPT I-cache on CPU0
+[    0.000000] Built 1 zonelists in Node order, mobility grouping on.  Total pages: 229320
+[    0.000000] Policy zone: DMA
+[    0.000000] Kernel command line: console=ttyS0,115200n8N earlycon=uart8250,mmio32,0x08710000 initrd=${initrd_load_addr},${initrd_size} rdinit=/sbin/init rw ekbox=0x20000$0x84be0000 kbox_mem=0x2e0000@0x84900000 swift_irqsoff_enable
+[    0.000000] log_buf_len individual max cpu contribution: 4096 bytes
+[    0.000000] log_buf_len total cpu_extra contributions: 12288 bytes
+[    0.000000] log_buf_len min size: 16384 bytes
+[    0.000000] log_buf_len: 32768 bytes
+[    0.000000] early log buf free: 13772(84%)
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] software IO TLB: mapped [mem 0xbabe8000-0xbebe8000] (64MB)
+[    0.000000] Memory: 825836K/931840K available (6144K kernel code, 644K rwdata, 3252K rodata, 4096K init, 1349K bss, 106004K reserved, 0K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU restricting CPUs from NR_CPUS=128 to nr_cpu_ids=4.
+[    0.000000] RCU: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: GIC: Using split EOI/Deactivate mode
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000024040000
+[    0.000000] Architected cp15 timer(s) running at 25.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x5c40939b5, max_idle_ns: 440795202646 ns
+[    0.000005] sched_clock: 56 bits at 25MHz, resolution 40ns, wraps every 4398046511100ns
+[    0.000129] can't find led node, please check it
+[    0.000137] Can't find led info in dtb,make sure there is no led on board
+[    0.000353] Console: colour dummy device 80x25
+[    0.000378] kmemleak: Kernel memory leak detector disabled
+[    0.001031] Calibrating delay loop (skipped), value calculated using timer frequency.. 50.00 BogoMIPS (lpj=250000)
+[    0.001060] pid_max: default: 32768 minimum: 301
+[    0.001217] Security Framework initialized
+[    0.001232] Yama: becoming mindful.
+[    0.001259] AppArmor: AppArmor disabled by boot time parameter
+[    0.001669] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.002684] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.003156] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.003175] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.004071] Initializing cgroup subsys io
+[    0.004106] Initializing cgroup subsys memory
+[    0.004150] Initializing cgroup subsys devices
+[    0.004169] Initializing cgroup subsys freezer
+[    0.004186] Initializing cgroup subsys net_cls
+[    0.004201] Initializing cgroup subsys perf_event
+[    0.004216] Initializing cgroup subsys net_prio
+[    0.004253] Initializing cgroup subsys hugetlb
+[    0.004266] Initializing cgroup subsys pids
+[    0.004280] Initializing cgroup subsys debug
+[    0.004365] ftrace: allocating 21368 entries in 84 pages
+[    0.051335] ASID allocator initialised with 65536 entries
+[    0.101420] EFI services will not be available.
+[    0.111314] smp: Bringing up secondary CPUs ...
+[    0.141444] Detected VIPT I-cache on CPU1
+[    0.141483] GICv3: CPU1: found redistributor 100 region 0:0x0000000024060000
+[    0.141528] CPU1: Booted secondary processor 0x0000000100 [0x411fd050]
+[    0.171508] Detected VIPT I-cache on CPU2
+[    0.171539] GICv3: CPU2: found redistributor 200 region 0:0x0000000024080000
+[    0.171574] CPU2: Booted secondary processor 0x0000000200 [0x411fd050]
+[    0.201600] Detected VIPT I-cache on CPU3
+[    0.201631] GICv3: CPU3: found redistributor 300 region 0:0x00000000240a0000
+[    0.201665] CPU3: Booted secondary processor 0x0000000300 [0x411fd050]
+[    0.201780] smp: Brought up 1 node, 4 CPUs
+[    0.201832] SMP: Total of 4 processors activated.
+[    0.201843] CPU features: detected feature: GIC system register CPU interface
+[    0.201851] CPU features: detected feature: Privileged Access Never
+[    0.201859] CPU features: detected feature: LSE atomic instructions
+[    0.201867] CPU features: detected feature: 32-bit EL0 Support
+[    0.201874] CPU features: detected feature: User Access Override
+[    0.201950] CPU: All CPU(s) started at EL2
+[    0.201978] alternatives: patching kernel code
+[    0.204974] devtmpfs: initialized
+[    0.214505] DMI not present or invalid.
+[    0.214999] kworker/u8:0 (30) used greatest stack depth: 13856 bytes left
+[    0.215119] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.215185] futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.215860] pinctrl core: initialized pinctrl subsystem
+[    0.215986] kworker/u8:0 (32) used greatest stack depth: 13408 bytes left
+[    0.217067] softdog_kthread_create
+[    0.217718] NET: Registered protocol family 16
+[    0.241565] cpuidle: using governor ladder
+[    0.271590] cpuidle: using governor menu
+[    0.271746] vdso: 2 pages (1 code @ ffff16b102c06000, 1 data @ ffff16b103404000)
+[    0.271785] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.271955] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.272732] Serial: AMBA PL011 UART driver
+[    0.382653] ACPI: Interpreter disabled.
+[    0.383808] NetLabel: Initializing
+[    0.383827] NetLabel:  domain hash size = 128
+[    0.383836] NetLabel:  protocols = UNLABELED CIPSOv4
+[    0.383893] NetLabel:  unlabeled traffic allowed by default
+[    0.385222] clocksource: Switched to clocksource arch_sys_counter
+[    0.400425] VFS: Disk quotas dquot_6.6.0
+[    0.400539] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.400819] pnp: PnP ACPI: disabled
+[    0.415728] NET: Registered protocol family 2
+[    0.415932] IP idents hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.416919] TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.417079] TCP bind hash table entries: 8192 (order: 6, 262144 bytes)
+[    0.417278] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.417415] UDP hash table entries: 512 (order: 3, 49152 bytes)
+[    0.417493] UDP-Lite hash table entries: 512 (order: 3, 49152 bytes)
+[    0.417860] NET: Registered protocol family 1
+[    0.417921] PCI: CLS 0 bytes, default 64
+[    0.418167] Trying to unpack rootfs image as initramfs...
+[    0.611308] Freeing initrd memory: 5120K
+[    0.611796] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.634365] modsign: cannot find certification file
+[    0.635811] audit: initializing netlink subsys (disabled)
+[    0.636036] audit: type=2000 audit(0.600:1): initialized
+[    0.636952] Initialise system trusted keyring
+[    0.637553] HugeTLB registered 2 MB page size, pre-allocated 0 pages
+[    0.649787] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.650636] Huawei Secure C library init
+[    0.650661] cms cbb init
+[    0.650978] modsign: create major 252 for module crl devs
+[    0.653970] Key type asymmetric registered
+[    0.653995] Asymmetric key parser 'x509' registered
+[    0.654468] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    0.654673] io scheduler noop registered
+[    0.654694] io scheduler deadline registered
+[    0.655024] io scheduler cfq registered (default)
+[    0.691189] kworker/u8:1 (658) used greatest stack depth: 12976 bytes left
+[    0.750391] create /sys/kernel/tty_status_trace succ.
+[    0.750450] did not found ttyname.
+[    0.750462] default tty_suspend_mode is 0.
+[    0.750471] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.750645] Serial: 8250/16550 suspend register ok.
+[    0.750659] get_tty_suspend_info: mode is 0
+[    0.752530] ERROR: could not get clock /soc/uart@08710000:apb_pclk(0)
+[    0.753421] console [ttyS0] disabled
+[    0.753476] 8710000.uart: ttyS0 at MMIO 0x8710000 (irq = 8, base_baud = 6250000) is a 16550A
+[    0.761024] console [ttyS0] enabled
+[    0.762731] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    0.819222] brd: module loaded
+[    0.828075] loop: module loaded
+[    0.828282] fiq_glue_parse_source fiq source is 1!
+[    0.828296] fiq_glue_parse_type fiq type is 0!
+[    0.828307] fiq_glue_parse_buffer_offset_type fiq get cpu id type is default!
+[    0.828319] fiq_glue_parse_clean_wdt fiq clean-wdt is 0!
+[    0.828329] fiq_glue_parse_dead_loop fiq dead-loop is 1!
+[    0.828338] fiq_glue_parse_invalid_cache fiq invalid-cache is 1!
+[    0.828348] fiq_glue_no_info_init fiq_num is 1, fiq_num_max is 16
+[    0.828358] fiq_glue_no_info_init i 0 fiq-no 141
+[    0.828862] NET: Registered protocol family 17
+[    0.829264] kbox:create region panic, size=65536
+EKbox: ------------------starting reboot !------------------
+EKbox: [UTC][2025.03.05 18:18:46-281707][Clock][2298319046000]
+EKbox: [SYSC_reboot:328]
+EKbox: [kernel_restart:219]
+EKbox: [kernel_restart_prepare:72]
+EKbox: [kernel_restart_prepare:76]
+EKbox: [machine_restart:166]
+
+EKbox head info:phyaddr=0x84be0000, physize=0x1fffc, msgno=4
+EKbox show message[1, 0x4963]:
+                                                                                                                                                                                                                                                                
+EKbox: kernel init success!
+EKbox: memory init success!
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU restricting CPUs from NR_CPUS=128 to nr_cpu_ids=4.
+[    0.000000] RCU: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: GIC: Using split EOI/Deactivate mode
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000024040000
+EKbox: irq init success!
+[    0.000000] Architected cp15 timer(s) running at 25.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x5c40939b5, max_idle_ns: 440795202646 ns
+[    0.000005] sched_clock: 56 bits at 25MHz, resolution 40ns, wraps every 4398046511100ns
+[    0.000129] can't find led node, please check it
+[    0.000137] Can't find led info in dtb,make sure there is no led on board
+[    0.000354] Console: colour dummy device 80x25
+EKbox: console init success!
+[    0.000380] kmemleak: Kernel memory leak detector disabled
+[    0.001030] Calibrating delay loop (skipped), value calculated using timer frequency.. 50.00 BogoMIPS (lpj=250000)
+[    0.001059] pid_max: default: 32768 minimum: 301
+[    0.001216] Security Framework initialized
+[    0.001233] Yama: becoming mindful.
+[    0.001259] AppArmor: AppArmor disabled by boot time parameter
+[    0.001669] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.002692] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.003171] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.003192] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.004172] Initializing cgroup subsys io
+[    0.004213] Initializing cgroup subsys memory
+[    0.004259] Initializing cgroup subsys devices
+[    0.004281] Initializing cgroup subsys freezer
+[    0.004297] Initializing cgroup subsys net_cls
+[    0.004314] Initializing cgroup subsys perf_event
+[    0.004329] Initializing cgroup subsys net_prio
+[    0.004368] Initializing cgroup subsys hugetlb
+[    0.004381] Initializing cgroup subsys pids
+[    0.004397] Initializing cgroup subsys debug
+[    0.004483] ftrace: allocating 21368 entries in 84 pages
+EKbox: SVN Last Changed Rev: 20221115021500
+EKbox: mastercore load success!
+[    0.051452] ASID allocator initialised with 65536 entries
+[    0.101535] EFI services will not be available.
+[    0.111424] smp: Bringing up secondary CPUs ...
+EKbox: slavecore1 load success!
+EKbox: slavecore2 load success!
+EKbox: slavecore3 load success!
+[    0.141535] Detected VIPT I-cache on CPU1
+[    0.141572] GICv3: CPU1: found redistributor 100 region 0:0x0000000024060000
+[    0.141614] CPU1: Booted secondary processor 0x0000000100 [0x411fd050]
+[    0.171616] Detected VIPT I-cache on CPU2
+[    0.171646] GICv3: CPU2: found redistributor 200 region 0:0x0000000024080000
+[    0.171681] CPU2: Booted secondary processor 0x0000000200 [0x411fd050]
+[    0.201715] Detected VIPT I-cache on CPU3
+[    0.201745] GICv3: CPU3: found redistributor 300 region 0:0x00000000240a0000
+[    0.201780] CPU3: Booted secondary processor 0x0000000300 [0x411fd050]
+[    0.201895] smp: Brought up 1 node, 4 CPUs
+[    0.201949] SMP: Total of 4 processors activated.
+[    0.201960] CPU features: detected feature: GIC system register CPU interface
+[    0.201968] CPU features: detected feature: Privileged Access Never
+[    0.201976] CPU features: detected feature: LSE atomic instructions
+[    0.201984] CPU features: detected feature: 32-bit EL0 Support
+[    0.201991] CPU features: detected feature: User Access Override
+[    0.202067] CPU: All CPU(s) started at EL2
+[    0.202093] alternatives: patching kernel code
+[    0.205182] devtmpfs: initialized
+[    0.214705] DMI not present or invalid.
+[    0.215187] kworker/u8:0 (30) used greatest stack depth: 13856 bytes left
+[    0.215313] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.215379] futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.216022] kworker/u8:0 (31) used greatest stack depth: 13408 bytes left
+[    0.216061] pinctrl core: initialized pinctrl subsystem
+[    0.217266] softdog_kthread_create
+[    0.217886] NET: Registered protocol family 16
+[    0.241675] cpuidle: using governor ladder
+[    0.271704] cpuidle: using governor menu
+[    0.271863] vdso: 2 pages (1 code @ ffff19ea85206000, 1 data @ ffff19ea85a04000)
+[    0.271901] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.272072] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.272851] Serial: AMBA PL011 UART driver
+[    0.373828] ACPI: Interpreter disabled.
+[    0.376636] NetLabel: Initializing
+[    0.376655] NetLabel:  domain hash size = 128
+[    0.376663] NetLabel:  protocols = UNLABELED CIPSOv4
+[    0.376721] NetLabel:  unlabeled traffic allowed by default
+[    0.377280] clocksource: Switched to clocksource arch_sys_counter
+[    0.392537] VFS: Disk quotas dquot_6.6.0
+[    0.392643] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.393080] pnp: PnP ACPI: disabled
+[    0.418374] NET: Registered protocol family 2
+[    0.418580] IP idents hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.419734] TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.419907] TCP bind hash table entries: 8192 (order: 6, 262144 bytes)
+[    0.420108] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.420248] UDP hash table entries: 512 (order: 3, 49152 bytes)
+[    0.420327] UDP-Lite hash table entries: 512 (order: 3, 49152 bytes)
+[    0.420693] NET: Registered protocol family 1
+[    0.420755] PCI: CLS 0 bytes, default 64
+[    0.421010] Trying to unpack rootfs image as initramfs...
+[    0.614593] Freeing initrd memory: 5120K
+[    0.615087] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.637363] modsign: cannot find certification file
+[    0.640114] audit: initializing netlink subsys (disabled)
+[    0.640343] audit: type=2000 audit(0.600:1): initialized
+[    0.641913] Initialise system trusted keyring
+[    0.642468] HugeTLB registered 2 MB page size, pre-allocated 0 pages
+[    0.663152] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.664375] Huawei Secure C library init
+[    0.664399] cms cbb init
+[    0.664997] modsign: create major 252 for module crl devs
+[    0.668167] Key type asymmetric registered
+[    0.668192] Asymmetric key parser 'x509' registered
+[    0.668836] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    0.669071] io scheduler noop registered
+[    0.669094] io scheduler deadline registered
+[    0.669602] io scheduler cfq registered (default)
+[    0.837574] create /sys/kernel/tty_status_trace succ.
+[    0.837636] did not found ttyname.
+[    0.837647] default tty_suspend_mode is 0.
+[    0.837657] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.837964] Serial: 8250/16550 suspend register ok.
+[    0.837982] get_tty_suspend_info: mode is 0
+[    0.840603] ERROR: could not get clock /soc/uart@08710000:apb_pclk(0)
+[    0.841627] console [ttyS0] disabled
+[    0.841701] 8710000.uart: ttyS0 at MMIO 0x8710000 (irq = 8, base_baud = 6250000) is a 16550A
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x411fd050]
+[    0.000000] Initializing cgroup subsys cpuset
+[    0.000000] Initializing cgroup subsys cpu
+[    0.000000] Initializing cgroup subsys cpuacct
+[    0.000000] Linux version 4.4.263 (oe-user@oe-host) (gcc version 7.3.0 (Compiler CPU V200R007C00B011) ) #1 SMP PREEMPT Tue Nov 15 02:15:00 CST 2022
+[    0.000000] Machine model: Hisilicon Hi1711 ASIC
+[    0.000000] efi: Getting EFI parameters from FDT:
+[    0.000000] efi: UEFI not found.
+[    0.000000] NUMA: No NUMA configuration found
+[    0.000000] NUMA: Faking a node at [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] NUMA: Adding memblock [0x87200000 - 0xbfffffff] on node 0
+[    0.000000] NUMA: Initmem setup node 0 [mem 0x87200000-0xbfffffff]
+[    0.000000] NUMA: NODE_DATA [mem 0xbffe9300-0xbffeacbf]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] On node 0 totalpages: 232960
+[    0.000000]   DMA zone: 3640 pages used for memmap
+[    0.000000]   DMA zone: 0 pages reserved
+[    0.000000]   DMA zone: 232960 pages, LIFO batch:31
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] [dts]:cpu type is 1711
+[    0.000000] can't find led ctrl node, please check it
+[    0.000000] PERCPU: Embedded 20 pages/cpu s44904 r8192 d28824 u81920
+[    0.000000] pcpu-alloc: s44904 r8192 d28824 u81920 alloc=20*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000] Detected VIPT I-cache on CPU0
+[    0.000000] Built 1 zonelists in Node order, mobility grouping on.  Total pages: 229320
+[    0.000000] Policy zone: DMA
+[    0.000000] Kernel command line: console=ttyS0,115200n8N earlycon=uart8250,mmio32,0x08710000 initrd=${initrd_load_addr},${initrd_size} rdinit=/sbin/init rw ekbox=0x20000$0x84be0000 kbox_mem=0x2e0000@0x84900000 swift_irqsoff_enable
+[    0.000000] log_buf_len individual max cpu contribution: 4096 bytes
+[    0.000000] log_buf_len total cpu_extra contributions: 12288 bytes
+[    0.000000] log_buf_len min size: 16384 bytes
+[    0.000000] log_buf_len: 32768 bytes
+[    0.000000] early log buf free: 13772(84%)
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] software IO TLB: mapped [mem 0xbabe8000-0xbebe8000] (64MB)
+[    0.000000] Memory: 825836K/931840K available (6144K kernel code, 644K rwdata, 3252K rodata, 4096K init, 1349K bss, 106004K reserved, 0K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU restricting CPUs from NR_CPUS=128 to nr_cpu_ids=4.
+[    0.000000] RCU: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: GIC: Using split EOI/Deactivate mode
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000024040000
+[    0.000000] Architected cp15 timer(s) running at 25.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x5c40939b5, max_idle_ns: 440795202646 ns
+[    0.000005] sched_clock: 56 bits at 25MHz, resolution 40ns, wraps every 4398046511100ns
+[    0.000129] can't find led node, please check it
+[    0.000137] Can't find led info in dtb,make sure there is no led on board
+[    0.000354] Console: colour dummy device 80x25
+[    0.000380] kmemleak: Kernel memory leak detector disabled
+[    0.001030] Calibrating delay loop (skipped), value calculated using timer frequency.. 50.00 BogoMIPS (lpj=250000)
+[    0.001059] pid_max: default: 32768 minimum: 301
+[    0.001216] Security Framework initialized
+[    0.001233] Yama: becoming mindful.
+[    0.001259] AppArmor: AppArmor disabled by boot time parameter
+[    0.001669] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.002692] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.003171] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.003192] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.004172] Initializing cgroup subsys io
+[    0.004213] Initializing cgroup subsys memory
+[    0.004259] Initializing cgroup subsys devices
+[    0.004281] Initializing cgroup subsys freezer
+[    0.004297] Initializing cgroup subsys net_cls
+[    0.004314] Initializing cgroup subsys perf_event
+[    0.004329] Initializing cgroup subsys net_prio
+[    0.004368] Initializing cgroup subsys hugetlb
+[    0.004381] Initializing cgroup subsys pids
+[    0.004397] Initializing cgroup subsys debug
+[    0.004483] ftrace: allocating 21368 entries in 84 pages
+[    0.051452] ASID allocator initialised with 65536 entries
+[    0.101535] EFI services will not be available.
+[    0.111424] smp: Bringing up secondary CPUs ...
+[    0.141535] Detected VIPT I-cache on CPU1
+[    0.141572] GICv3: CPU1: found redistributor 100 region 0:0x0000000024060000
+[    0.141614] CPU1: Booted secondary processor 0x0000000100 [0x411fd050]
+[    0.171616] Detected VIPT I-cache on CPU2
+[    0.171646] GICv3: CPU2: found redistributor 200 region 0:0x0000000024080000
+[    0.171681] CPU2: Booted secondary processor 0x0000000200 [0x411fd050]
+[    0.201715] Detected VIPT I-cache on CPU3
+[    0.201745] GICv3: CPU3: found redistributor 300 region 0:0x00000000240a0000
+[    0.201780] CPU3: Booted secondary processor 0x0000000300 [0x411fd050]
+[    0.201895] smp: Brought up 1 node, 4 CPUs
+[    0.201949] SMP: Total of 4 processors activated.
+[    0.201960] CPU features: detected feature: GIC system register CPU interface
+[    0.201968] CPU features: detected feature: Privileged Access Never
+[    0.201976] CPU features: detected feature: LSE atomic instructions
+[    0.201984] CPU features: detected feature: 32-bit EL0 Support
+[    0.201991] CPU features: detected feature: User Access Override
+[    0.202067] CPU: All CPU(s) started at EL2
+[    0.202093] alternatives: patching kernel code
+[    0.205182] devtmpfs: initialized
+[    0.214705] DMI not present or invalid.
+[    0.215187] kworker/u8:0 (30) used greatest stack depth: 13856 bytes left
+[    0.215313] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.215379] futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.216022] kworker/u8:0 (31) used greatest stack depth: 13408 bytes left
+[    0.216061] pinctrl core: initialized pinctrl subsystem
+[    0.217266] softdog_kthread_create
+[    0.217886] NET: Registered protocol family 16
+[    0.241675] cpuidle: using governor ladder
+[    0.271704] cpuidle: using governor menu
+[    0.271863] vdso: 2 pages (1 code @ ffff19ea85206000, 1 data @ ffff19ea85a04000)
+[    0.271901] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.272072] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.272851] Serial: AMBA PL011 UART driver
+[    0.373828] ACPI: Interpreter disabled.
+[    0.376636] NetLabel: Initializing
+[    0.376655] NetLabel:  domain hash size = 128
+[    0.376663] NetLabel:  protocols = UNLABELED CIPSOv4
+[    0.376721] NetLabel:  unlabeled traffic allowed by default
+[    0.377280] clocksource: Switched to clocksource arch_sys_counter
+[    0.392537] VFS: Disk quotas dquot_6.6.0
+[    0.392643] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.393080] pnp: PnP ACPI: disabled
+[    0.418374] NET: Registered protocol family 2
+[    0.418580] IP idents hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.419734] TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.419907] TCP bind hash table entries: 8192 (order: 6, 262144 bytes)
+[    0.420108] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.420248] UDP hash table entries: 512 (order: 3, 49152 bytes)
+[    0.420327] UDP-Lite hash table entries: 512 (order: 3, 49152 bytes)
+[    0.420693] NET: Registered protocol family 1
+[    0.420755] PCI: CLS 0 bytes, default 64
+[    0.421010] Trying to unpack rootfs image as initramfs...
+[    0.614593] Freeing initrd memory: 5120K
+[    0.615087] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.637363] modsign: cannot find certification file
+[    0.640114] audit: initializing netlink subsys (disabled)
+[    0.640343] audit: type=2000 audit(0.600:1): initialized
+[    0.641913] Initialise system trusted keyring
+[    0.642468] HugeTLB registered 2 MB page size, pre-allocated 0 pages
+[    0.663152] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.664375] Huawei Secure C library init
+[    0.664399] cms cbb init
+[    0.664997] modsign: create major 252 for module crl devs
+[    0.668167] Key type asymmetric registered
+[    0.668192] Asymmetric key parser 'x509' registered
+[    0.668836] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    0.669071] io scheduler noop registered
+[    0.669094] io scheduler deadline registered
+[    0.669602] io scheduler cfq registered (default)
+[    0.837574] create /sys/kernel/tty_status_trace succ.
+[    0.837636] did not found ttyname.
+[    0.837647] default tty_suspend_mode is 0.
+[    0.837657] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.837964] Serial: 8250/16550 suspend register ok.
+[    0.837982] get_tty_suspend_info: mode is 0
+[    0.840603] ERROR: could not get clock /soc/uart@08710000:apb_pclk(0)
+[    0.841627] console [ttyS0] disabled
+[    0.841701] 8710000.uart: ttyS0 at MMIO 0x8710000 (irq = 8, base_baud = 6250000) is a 16550A
+[    0.848918] console [ttyS0] enabled
+[    0.851406] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    0.900642] brd: module loaded
+[    0.989769] loop: module loaded
+[    0.989979] fiq_glue_parse_source fiq source is 1!
+[    0.989992] fiq_glue_parse_type fiq type is 0!
+[    0.990002] fiq_glue_parse_buffer_offset_type fiq get cpu id type is default!
+[    0.990013] fiq_glue_parse_clean_wdt fiq clean-wdt is 0!
+[    0.990022] fiq_glue_parse_dead_loop fiq dead-loop is 1!
+[    0.990030] fiq_glue_parse_invalid_cache fiq invalid-cache is 1!
+[    0.990039] fiq_glue_no_info_init fiq_num is 1, fiq_num_max is 16
+[    0.990048] fiq_glue_no_info_init i 0 fiq-no 141
+[    0.990551] NET: Registered protocol family 17
+[    0.990937] kbox:create region panic, size=65536
+EKbox: ------------------starting reboot !------------------
+EKbox: [UTC][2025.07.03 07:52:30-111315][Clock][10330325411788680]
+EKbox: [SYSC_reboot:328]
+EKbox: [kernel_restart:219]
+EKbox: [kernel_restart_prepare:72]
+EKbox: [kernel_restart_prepare:76]
+EKbox: [machine_restart:166]
+
+EKbox head info:phyaddr=0x84be0000, physize=0x1fffc, msgno=4
+EKbox show message[2, 0x4964]:
+                                                                                                                                                                                                                                                                
+EKbox: kernel init success!
+EKbox: memory init success!
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU restricting CPUs from NR_CPUS=128 to nr_cpu_ids=4.
+[    0.000000] RCU: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: GIC: Using split EOI/Deactivate mode
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000024040000
+EKbox: irq init success!
+[    0.000000] Architected cp15 timer(s) running at 25.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x5c40939b5, max_idle_ns: 440795202646 ns
+[    0.000005] sched_clock: 56 bits at 25MHz, resolution 40ns, wraps every 4398046511100ns
+[    0.000130] can't find led node, please check it
+[    0.000138] Can't find led info in dtb,make sure there is no led on board
+[    0.000357] Console: colour dummy device 80x25
+EKbox: console init success!
+[    0.000383] kmemleak: Kernel memory leak detector disabled
+[    0.001032] Calibrating delay loop (skipped), value calculated using timer frequency.. 50.00 BogoMIPS (lpj=250000)
+[    0.001062] pid_max: default: 32768 minimum: 301
+[    0.001220] Security Framework initialized
+[    0.001234] Yama: becoming mindful.
+[    0.001261] AppArmor: AppArmor disabled by boot time parameter
+[    0.001667] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.002683] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.003160] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.003181] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.004136] Initializing cgroup subsys io
+[    0.004178] Initializing cgroup subsys memory
+[    0.004227] Initializing cgroup subsys devices
+[    0.004247] Initializing cgroup subsys freezer
+[    0.004265] Initializing cgroup subsys net_cls
+[    0.004280] Initializing cgroup subsys perf_event
+[    0.004296] Initializing cgroup subsys net_prio
+[    0.004337] Initializing cgroup subsys hugetlb
+[    0.004350] Initializing cgroup subsys pids
+[    0.004366] Initializing cgroup subsys debug
+[    0.004466] ftrace: allocating 21368 entries in 84 pages
+EKbox: SVN Last Changed Rev: 20221115021500
+EKbox: mastercore load success!
+[    0.051474] ASID allocator initialised with 65536 entries
+[    0.101560] EFI services will not be available.
+[    0.111445] smp: Bringing up secondary CPUs ...
+EKbox: slavecore1 load success!
+EKbox: slavecore2 load success!
+EKbox: slavecore3 load success!
+[    0.141551] Detected VIPT I-cache on CPU1
+[    0.141589] GICv3: CPU1: found redistributor 100 region 0:0x0000000024060000
+[    0.141631] CPU1: Booted secondary processor 0x0000000100 [0x411fd050]
+[    0.171642] Detected VIPT I-cache on CPU2
+[    0.171673] GICv3: CPU2: found redistributor 200 region 0:0x0000000024080000
+[    0.171709] CPU2: Booted secondary processor 0x0000000200 [0x411fd050]
+[    0.201726] Detected VIPT I-cache on CPU3
+[    0.201756] GICv3: CPU3: found redistributor 300 region 0:0x00000000240a0000
+[    0.201791] CPU3: Booted secondary processor 0x0000000300 [0x411fd050]
+[    0.201908] smp: Brought up 1 node, 4 CPUs
+[    0.201963] SMP: Total of 4 processors activated.
+[    0.201974] CPU features: detected feature: GIC system register CPU interface
+[    0.201982] CPU features: detected feature: Privileged Access Never
+[    0.201990] CPU features: detected feature: LSE atomic instructions
+[    0.201998] CPU features: detected feature: 32-bit EL0 Support
+[    0.202005] CPU features: detected feature: User Access Override
+[    0.202081] CPU: All CPU(s) started at EL2
+[    0.202107] alternatives: patching kernel code
+[    0.205215] devtmpfs: initialized
+[    0.214754] DMI not present or invalid.
+[    0.215270] kworker/u8:0 (30) used greatest stack depth: 13408 bytes left
+[    0.215358] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.215422] futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.216089] pinctrl core: initialized pinctrl subsystem
+[    0.217294] softdog_kthread_create
+[    0.217947] NET: Registered protocol family 16
+[    0.241689] cpuidle: using governor ladder
+[    0.271722] cpuidle: using governor menu
+[    0.271888] vdso: 2 pages (1 code @ ffff25dd63206000, 1 data @ ffff25dd63a04000)
+[    0.271927] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.272099] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.272866] Serial: AMBA PL011 UART driver
+[    0.373887] ACPI: Interpreter disabled.
+[    0.375049] NetLabel: Initializing
+[    0.375068] NetLabel:  domain hash size = 128
+[    0.375076] NetLabel:  protocols = UNLABELED CIPSOv4
+[    0.375158] NetLabel:  unlabeled traffic allowed by default
+[    0.376162] clocksource: Switched to clocksource arch_sys_counter
+[    0.391463] VFS: Disk quotas dquot_6.6.0
+[    0.391574] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.391855] pnp: PnP ACPI: disabled
+[    0.407519] NET: Registered protocol family 2
+[    0.407722] IP idents hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.408712] TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.408872] TCP bind hash table entries: 8192 (order: 6, 262144 bytes)
+[    0.409071] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.409208] UDP hash table entries: 512 (order: 3, 49152 bytes)
+[    0.409302] UDP-Lite hash table entries: 512 (order: 3, 49152 bytes)
+[    0.409664] NET: Registered protocol family 1
+[    0.409728] PCI: CLS 0 bytes, default 64
+[    0.409984] Trying to unpack rootfs image as initramfs...
+[    0.603981] Freeing initrd memory: 5120K
+[    0.604533] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.645606] modsign: cannot find certification file
+[    0.647033] audit: initializing netlink subsys (disabled)
+[    0.647271] audit: type=2000 audit(0.610:1): initialized
+[    0.648170] Initialise system trusted keyring
+[    0.658755] HugeTLB registered 2 MB page size, pre-allocated 0 pages
+[    0.670979] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.671914] Huawei Secure C library init
+[    0.671940] cms cbb init
+[    0.672275] modsign: create major 252 for module crl devs
+[    0.675371] Key type asymmetric registered
+[    0.675396] Asymmetric key parser 'x509' registered
+[    0.675830] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    0.676061] io scheduler noop registered
+[    0.676082] io scheduler deadline registered
+[    0.676413] io scheduler cfq registered (default)
+[    0.760729] kworker/u8:2 (886) used greatest stack depth: 13104 bytes left
+[    0.778699] create /sys/kernel/tty_status_trace succ.
+[    0.778759] did not found ttyname.
+[    0.778769] default tty_suspend_mode is 0.
+[    0.778779] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.778947] Serial: 8250/16550 suspend register ok.
+[    0.778960] get_tty_suspend_info: mode is 0
+[    0.780973] ERROR: could not get clock /soc/uart@08710000:apb_pclk(0)
+[    0.781869] console [ttyS0] disabled
+[    0.781922] 8710000.uart: ttyS0 at MMIO 0x8710000 (irq = 8, base_baud = 6250000) is a 16550A
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x411fd050]
+[    0.000000] Initializing cgroup subsys cpuset
+[    0.000000] Initializing cgroup subsys cpu
+[    0.000000] Initializing cgroup subsys cpuacct
+[    0.000000] Linux version 4.4.263 (oe-user@oe-host) (gcc version 7.3.0 (Compiler CPU V200R007C00B011) ) #1 SMP PREEMPT Tue Nov 15 02:15:00 CST 2022
+[    0.000000] Machine model: Hisilicon Hi1711 ASIC
+[    0.000000] efi: Getting EFI parameters from FDT:
+[    0.000000] efi: UEFI not found.
+[    0.000000] NUMA: No NUMA configuration found
+[    0.000000] NUMA: Faking a node at [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] NUMA: Adding memblock [0x87200000 - 0xbfffffff] on node 0
+[    0.000000] NUMA: Initmem setup node 0 [mem 0x87200000-0xbfffffff]
+[    0.000000] NUMA: NODE_DATA [mem 0xbffe9300-0xbffeacbf]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] On node 0 totalpages: 232960
+[    0.000000]   DMA zone: 3640 pages used for memmap
+[    0.000000]   DMA zone: 0 pages reserved
+[    0.000000]   DMA zone: 232960 pages, LIFO batch:31
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] [dts]:cpu type is 1711
+[    0.000000] can't find led ctrl node, please check it
+[    0.000000] PERCPU: Embedded 20 pages/cpu s44904 r8192 d28824 u81920
+[    0.000000] pcpu-alloc: s44904 r8192 d28824 u81920 alloc=20*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000] Detected VIPT I-cache on CPU0
+[    0.000000] Built 1 zonelists in Node order, mobility grouping on.  Total pages: 229320
+[    0.000000] Policy zone: DMA
+[    0.000000] Kernel command line: console=ttyS0,115200n8N earlycon=uart8250,mmio32,0x08710000 initrd=${initrd_load_addr},${initrd_size} rdinit=/sbin/init rw ekbox=0x20000$0x84be0000 kbox_mem=0x2e0000@0x84900000 swift_irqsoff_enable
+[    0.000000] log_buf_len individual max cpu contribution: 4096 bytes
+[    0.000000] log_buf_len total cpu_extra contributions: 12288 bytes
+[    0.000000] log_buf_len min size: 16384 bytes
+[    0.000000] log_buf_len: 32768 bytes
+[    0.000000] early log buf free: 13772(84%)
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] software IO TLB: mapped [mem 0xbabe8000-0xbebe8000] (64MB)
+[    0.000000] Memory: 825836K/931840K available (6144K kernel code, 644K rwdata, 3252K rodata, 4096K init, 1349K bss, 106004K reserved, 0K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU restricting CPUs from NR_CPUS=128 to nr_cpu_ids=4.
+[    0.000000] RCU: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: GIC: Using split EOI/Deactivate mode
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000024040000
+[    0.000000] Architected cp15 timer(s) running at 25.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x5c40939b5, max_idle_ns: 440795202646 ns
+[    0.000005] sched_clock: 56 bits at 25MHz, resolution 40ns, wraps every 4398046511100ns
+[    0.000130] can't find led node, please check it
+[    0.000138] Can't find led info in dtb,make sure there is no led on board
+[    0.000357] Console: colour dummy device 80x25
+[    0.000383] kmemleak: Kernel memory leak detector disabled
+[    0.001032] Calibrating delay loop (skipped), value calculated using timer frequency.. 50.00 BogoMIPS (lpj=250000)
+[    0.001062] pid_max: default: 32768 minimum: 301
+[    0.001220] Security Framework initialized
+[    0.001234] Yama: becoming mindful.
+[    0.001261] AppArmor: AppArmor disabled by boot time parameter
+[    0.001667] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.002683] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.003160] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.003181] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.004136] Initializing cgroup subsys io
+[    0.004178] Initializing cgroup subsys memory
+[    0.004227] Initializing cgroup subsys devices
+[    0.004247] Initializing cgroup subsys freezer
+[    0.004265] Initializing cgroup subsys net_cls
+[    0.004280] Initializing cgroup subsys perf_event
+[    0.004296] Initializing cgroup subsys net_prio
+[    0.004337] Initializing cgroup subsys hugetlb
+[    0.004350] Initializing cgroup subsys pids
+[    0.004366] Initializing cgroup subsys debug
+[    0.004466] ftrace: allocating 21368 entries in 84 pages
+[    0.051474] ASID allocator initialised with 65536 entries
+[    0.101560] EFI services will not be available.
+[    0.111445] smp: Bringing up secondary CPUs ...
+[    0.141551] Detected VIPT I-cache on CPU1
+[    0.141589] GICv3: CPU1: found redistributor 100 region 0:0x0000000024060000
+[    0.141631] CPU1: Booted secondary processor 0x0000000100 [0x411fd050]
+[    0.171642] Detected VIPT I-cache on CPU2
+[    0.171673] GICv3: CPU2: found redistributor 200 region 0:0x0000000024080000
+[    0.171709] CPU2: Booted secondary processor 0x0000000200 [0x411fd050]
+[    0.201726] Detected VIPT I-cache on CPU3
+[    0.201756] GICv3: CPU3: found redistributor 300 region 0:0x00000000240a0000
+[    0.201791] CPU3: Booted secondary processor 0x0000000300 [0x411fd050]
+[    0.201908] smp: Brought up 1 node, 4 CPUs
+[    0.201963] SMP: Total of 4 processors activated.
+[    0.201974] CPU features: detected feature: GIC system register CPU interface
+[    0.201982] CPU features: detected feature: Privileged Access Never
+[    0.201990] CPU features: detected feature: LSE atomic instructions
+[    0.201998] CPU features: detected feature: 32-bit EL0 Support
+[    0.202005] CPU features: detected feature: User Access Override
+[    0.202081] CPU: All CPU(s) started at EL2
+[    0.202107] alternatives: patching kernel code
+[    0.205215] devtmpfs: initialized
+[    0.214754] DMI not present or invalid.
+[    0.215270] kworker/u8:0 (30) used greatest stack depth: 13408 bytes left
+[    0.215358] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.215422] futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.216089] pinctrl core: initialized pinctrl subsystem
+[    0.217294] softdog_kthread_create
+[    0.217947] NET: Registered protocol family 16
+[    0.241689] cpuidle: using governor ladder
+[    0.271722] cpuidle: using governor menu
+[    0.271888] vdso: 2 pages (1 code @ ffff25dd63206000, 1 data @ ffff25dd63a04000)
+[    0.271927] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.272099] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.272866] Serial: AMBA PL011 UART driver
+[    0.373887] ACPI: Interpreter disabled.
+[    0.375049] NetLabel: Initializing
+[    0.375068] NetLabel:  domain hash size = 128
+[    0.375076] NetLabel:  protocols = UNLABELED CIPSOv4
+[    0.375158] NetLabel:  unlabeled traffic allowed by default
+[    0.376162] clocksource: Switched to clocksource arch_sys_counter
+[    0.391463] VFS: Disk quotas dquot_6.6.0
+[    0.391574] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.391855] pnp: PnP ACPI: disabled
+[    0.407519] NET: Registered protocol family 2
+[    0.407722] IP idents hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.408712] TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.408872] TCP bind hash table entries: 8192 (order: 6, 262144 bytes)
+[    0.409071] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.409208] UDP hash table entries: 512 (order: 3, 49152 bytes)
+[    0.409302] UDP-Lite hash table entries: 512 (order: 3, 49152 bytes)
+[    0.409664] NET: Registered protocol family 1
+[    0.409728] PCI: CLS 0 bytes, default 64
+[    0.409984] Trying to unpack rootfs image as initramfs...
+[    0.603981] Freeing initrd memory: 5120K
+[    0.604533] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.645606] modsign: cannot find certification file
+[    0.647033] audit: initializing netlink subsys (disabled)
+[    0.647271] audit: type=2000 audit(0.610:1): initialized
+[    0.648170] Initialise system trusted keyring
+[    0.658755] HugeTLB registered 2 MB page size, pre-allocated 0 pages
+[    0.670979] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.671914] Huawei Secure C library init
+[    0.671940] cms cbb init
+[    0.672275] modsign: create major 252 for module crl devs
+[    0.675371] Key type asymmetric registered
+[    0.675396] Asymmetric key parser 'x509' registered
+[    0.675830] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    0.676061] io scheduler noop registered
+[    0.676082] io scheduler deadline registered
+[    0.676413] io scheduler cfq registered (default)
+[    0.760729] kworker/u8:2 (886) used greatest stack depth: 13104 bytes left
+[    0.778699] create /sys/kernel/tty_status_trace succ.
+[    0.778759] did not found ttyname.
+[    0.778769] default tty_suspend_mode is 0.
+[    0.778779] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.778947] Serial: 8250/16550 suspend register ok.
+[    0.778960] get_tty_suspend_info: mode is 0
+[    0.780973] ERROR: could not get clock /soc/uart@08710000:apb_pclk(0)
+[    0.781869] console [ttyS0] disabled
+[    0.781922] 8710000.uart: ttyS0 at MMIO 0x8710000 (irq = 8, base_baud = 6250000) is a 16550A
+[    0.789577] console [ttyS0] enabled
+[    0.791735] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    0.828885] brd: module loaded
+[    0.847937] loop: module loaded
+[    0.848146] fiq_glue_parse_source fiq source is 1!
+[    0.848161] fiq_glue_parse_type fiq type is 0!
+[    0.848171] fiq_glue_parse_buffer_offset_type fiq get cpu id type is default!
+[    0.848183] fiq_glue_parse_clean_wdt fiq clean-wdt is 0!
+[    0.848193] fiq_glue_parse_dead_loop fiq dead-loop is 1!
+[    0.848202] fiq_glue_parse_invalid_cache fiq invalid-cache is 1!
+[    0.848211] fiq_glue_no_info_init fiq_num is 1, fiq_num_max is 16
+[    0.848221] fiq_glue_no_info_init i 0 fiq-no 141
+[    0.848722] NET: Registered protocol family 17
+[    0.849129] kbox:create region panic, size=65536
+EKbox: ------------------starting reboot !------------------
+EKbox: [UTC][2025.10.14 17:02:14-846580][Clock][8932092060152400]
+EKbox: [SYSC_reboot:328]
+EKbox: [kernel_restart:219]
+EKbox: [kernel_restart_prepare:72]
+EKbox: [kernel_restart_prepare:76]
+EKbox: [machine_restart:166]
+
+EKbox head info:phyaddr=0x84be0000, physize=0x1fffc, msgno=4
+EKbox show message[3, 0x4962]:
+                                                                                                                                                                                                                                                                
+EKbox: kernel init success!
+EKbox: memory init success!
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU restricting CPUs from NR_CPUS=128 to nr_cpu_ids=4.
+[    0.000000] RCU: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: GIC: Using split EOI/Deactivate mode
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000024040000
+EKbox: irq init success!
+[    0.000000] Architected cp15 timer(s) running at 25.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x5c40939b5, max_idle_ns: 440795202646 ns
+[    0.000005] sched_clock: 56 bits at 25MHz, resolution 40ns, wraps every 4398046511100ns
+[    0.000130] can't find led node, please check it
+[    0.000138] Can't find led info in dtb,make sure there is no led on board
+[    0.000360] Console: colour dummy device 80x25
+EKbox: console init success!
+[    0.000387] kmemleak: Kernel memory leak detector disabled
+[    0.001065] Calibrating delay loop (skipped), value calculated using timer frequency.. 50.00 BogoMIPS (lpj=250000)
+[    0.001094] pid_max: default: 32768 minimum: 301
+[    0.001256] Security Framework initialized
+[    0.001272] Yama: becoming mindful.
+[    0.001299] AppArmor: AppArmor disabled by boot time parameter
+[    0.001706] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.002726] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.003197] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.003219] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.004128] Initializing cgroup subsys io
+[    0.004164] Initializing cgroup subsys memory
+[    0.004208] Initializing cgroup subsys devices
+[    0.004228] Initializing cgroup subsys freezer
+[    0.004244] Initializing cgroup subsys net_cls
+[    0.004259] Initializing cgroup subsys perf_event
+[    0.004274] Initializing cgroup subsys net_prio
+[    0.004312] Initializing cgroup subsys hugetlb
+[    0.004326] Initializing cgroup subsys pids
+[    0.004339] Initializing cgroup subsys debug
+[    0.004427] ftrace: allocating 21368 entries in 84 pages
+EKbox: SVN Last Changed Rev: 20221115021500
+EKbox: mastercore load success!
+[    0.051398] ASID allocator initialised with 65536 entries
+[    0.101496] EFI services will not be available.
+[    0.111382] smp: Bringing up secondary CPUs ...
+EKbox: slavecore1 load success!
+EKbox: slavecore2 load success!
+EKbox: slavecore3 load success!
+[    0.141491] Detected VIPT I-cache on CPU1
+[    0.141529] GICv3: CPU1: found redistributor 100 region 0:0x0000000024060000
+[    0.141572] CPU1: Booted secondary processor 0x0000000100 [0x411fd050]
+[    0.171568] Detected VIPT I-cache on CPU2
+[    0.171597] GICv3: CPU2: found redistributor 200 region 0:0x0000000024080000
+[    0.171632] CPU2: Booted secondary processor 0x0000000200 [0x411fd050]
+[    0.201661] Detected VIPT I-cache on CPU3
+[    0.201691] GICv3: CPU3: found redistributor 300 region 0:0x00000000240a0000
+[    0.201726] CPU3: Booted secondary processor 0x0000000300 [0x411fd050]
+[    0.201843] smp: Brought up 1 node, 4 CPUs
+[    0.201898] SMP: Total of 4 processors activated.
+[    0.201909] CPU features: detected feature: GIC system register CPU interface
+[    0.201917] CPU features: detected feature: Privileged Access Never
+[    0.201925] CPU features: detected feature: LSE atomic instructions
+[    0.201932] CPU features: detected feature: 32-bit EL0 Support
+[    0.201939] CPU features: detected feature: User Access Override
+[    0.202016] CPU: All CPU(s) started at EL2
+[    0.202043] alternatives: patching kernel code
+[    0.205079] devtmpfs: initialized
+[    0.214608] DMI not present or invalid.
+[    0.215100] kworker/u8:0 (30) used greatest stack depth: 13856 bytes left
+[    0.215219] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.215283] futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.215961] pinctrl core: initialized pinctrl subsystem
+[    0.216090] kworker/u8:0 (32) used greatest stack depth: 13408 bytes left
+[    0.217166] softdog_kthread_create
+[    0.217809] NET: Registered protocol family 16
+[    0.241624] cpuidle: using governor ladder
+[    0.271653] cpuidle: using governor menu
+[    0.271815] vdso: 2 pages (1 code @ ffff21bfdf206000, 1 data @ ffff21bfdfa04000)
+[    0.271853] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.272033] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.272824] Serial: AMBA PL011 UART driver
+[    0.372526] ACPI: Interpreter disabled.
+[    0.373701] NetLabel: Initializing
+[    0.373721] NetLabel:  domain hash size = 128
+[    0.373729] NetLabel:  protocols = UNLABELED CIPSOv4
+[    0.373787] NetLabel:  unlabeled traffic allowed by default
+[    0.375059] clocksource: Switched to clocksource arch_sys_counter
+[    0.390251] VFS: Disk quotas dquot_6.6.0
+[    0.390354] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.390653] pnp: PnP ACPI: disabled
+[    0.415911] NET: Registered protocol family 2
+[    0.416107] IP idents hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.417259] TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.417418] TCP bind hash table entries: 8192 (order: 6, 262144 bytes)
+[    0.417616] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.417757] UDP hash table entries: 512 (order: 3, 49152 bytes)
+[    0.417837] UDP-Lite hash table entries: 512 (order: 3, 49152 bytes)
+[    0.418201] NET: Registered protocol family 1
+[    0.418265] PCI: CLS 0 bytes, default 64
+[    0.418513] Trying to unpack rootfs image as initramfs...
+[    0.612181] Freeing initrd memory: 5120K
+[    0.612673] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.634299] modsign: cannot find certification file
+[    0.635671] audit: initializing netlink subsys (disabled)
+[    0.636292] audit: type=2000 audit(0.600:1): initialized
+[    0.637219] Initialise system trusted keyring
+[    0.648132] HugeTLB registered 2 MB page size, pre-allocated 0 pages
+[    0.665171] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.666257] Huawei Secure C library init
+[    0.666281] cms cbb init
+[    0.666587] modsign: create major 252 for module crl devs
+[    0.669568] Key type asymmetric registered
+[    0.669593] Asymmetric key parser 'x509' registered
+[    0.669965] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    0.670203] io scheduler noop registered
+[    0.670225] io scheduler deadline registered
+[    0.670564] io scheduler cfq registered (default)
+[    0.779230] create /sys/kernel/tty_status_trace succ.
+[    0.779286] did not found ttyname.
+[    0.779298] default tty_suspend_mode is 0.
+[    0.779308] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.779510] Serial: 8250/16550 suspend register ok.
+[    0.779525] get_tty_suspend_info: mode is 0
+[    0.781409] ERROR: could not get clock /soc/uart@08710000:apb_pclk(0)
+[    0.782305] console [ttyS0] disabled
+[    0.782358] 8710000.uart: ttyS0 at MMIO 0x8710000 (irq = 8, base_baud = 6250000) is a 16550A
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x411fd050]
+[    0.000000] Initializing cgroup subsys cpuset
+[    0.000000] Initializing cgroup subsys cpu
+[    0.000000] Initializing cgroup subsys cpuacct
+[    0.000000] Linux version 4.4.263 (oe-user@oe-host) (gcc version 7.3.0 (Compiler CPU V200R007C00B011) ) #1 SMP PREEMPT Tue Nov 15 02:15:00 CST 2022
+[    0.000000] Machine model: Hisilicon Hi1711 ASIC
+[    0.000000] efi: Getting EFI parameters from FDT:
+[    0.000000] efi: UEFI not found.
+[    0.000000] NUMA: No NUMA configuration found
+[    0.000000] NUMA: Faking a node at [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] NUMA: Adding memblock [0x87200000 - 0xbfffffff] on node 0
+[    0.000000] NUMA: Initmem setup node 0 [mem 0x87200000-0xbfffffff]
+[    0.000000] NUMA: NODE_DATA [mem 0xbffe9300-0xbffeacbf]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] On node 0 totalpages: 232960
+[    0.000000]   DMA zone: 3640 pages used for memmap
+[    0.000000]   DMA zone: 0 pages reserved
+[    0.000000]   DMA zone: 232960 pages, LIFO batch:31
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] [dts]:cpu type is 1711
+[    0.000000] can't find led ctrl node, please check it
+[    0.000000] PERCPU: Embedded 20 pages/cpu s44904 r8192 d28824 u81920
+[    0.000000] pcpu-alloc: s44904 r8192 d28824 u81920 alloc=20*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000] Detected VIPT I-cache on CPU0
+[    0.000000] Built 1 zonelists in Node order, mobility grouping on.  Total pages: 229320
+[    0.000000] Policy zone: DMA
+[    0.000000] Kernel command line: console=ttyS0,115200n8N earlycon=uart8250,mmio32,0x08710000 initrd=${initrd_load_addr},${initrd_size} rdinit=/sbin/init rw ekbox=0x20000$0x84be0000 kbox_mem=0x2e0000@0x84900000 swift_irqsoff_enable
+[    0.000000] log_buf_len individual max cpu contribution: 4096 bytes
+[    0.000000] log_buf_len total cpu_extra contributions: 12288 bytes
+[    0.000000] log_buf_len min size: 16384 bytes
+[    0.000000] log_buf_len: 32768 bytes
+[    0.000000] early log buf free: 13772(84%)
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] software IO TLB: mapped [mem 0xbabe8000-0xbebe8000] (64MB)
+[    0.000000] Memory: 825836K/931840K available (6144K kernel code, 644K rwdata, 3252K rodata, 4096K init, 1349K bss, 106004K reserved, 0K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU restricting CPUs from NR_CPUS=128 to nr_cpu_ids=4.
+[    0.000000] RCU: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: GIC: Using split EOI/Deactivate mode
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000024040000
+[    0.000000] Architected cp15 timer(s) running at 25.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x5c40939b5, max_idle_ns: 440795202646 ns
+[    0.000005] sched_clock: 56 bits at 25MHz, resolution 40ns, wraps every 4398046511100ns
+[    0.000130] can't find led node, please check it
+[    0.000138] Can't find led info in dtb,make sure there is no led on board
+[    0.000360] Console: colour dummy device 80x25
+[    0.000387] kmemleak: Kernel memory leak detector disabled
+[    0.001065] Calibrating delay loop (skipped), value calculated using timer frequency.. 50.00 BogoMIPS (lpj=250000)
+[    0.001094] pid_max: default: 32768 minimum: 301
+[    0.001256] Security Framework initialized
+[    0.001272] Yama: becoming mindful.
+[    0.001299] AppArmor: AppArmor disabled by boot time parameter
+[    0.001706] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.002726] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.003197] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.003219] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.004128] Initializing cgroup subsys io
+[    0.004164] Initializing cgroup subsys memory
+[    0.004208] Initializing cgroup subsys devices
+[    0.004228] Initializing cgroup subsys freezer
+[    0.004244] Initializing cgroup subsys net_cls
+[    0.004259] Initializing cgroup subsys perf_event
+[    0.004274] Initializing cgroup subsys net_prio
+[    0.004312] Initializing cgroup subsys hugetlb
+[    0.004326] Initializing cgroup subsys pids
+[    0.004339] Initializing cgroup subsys debug
+[    0.004427] ftrace: allocating 21368 entries in 84 pages
+[    0.051398] ASID allocator initialised with 65536 entries
+[    0.101496] EFI services will not be available.
+[    0.111382] smp: Bringing up secondary CPUs ...
+[    0.141491] Detected VIPT I-cache on CPU1
+[    0.141529] GICv3: CPU1: found redistributor 100 region 0:0x0000000024060000
+[    0.141572] CPU1: Booted secondary processor 0x0000000100 [0x411fd050]
+[    0.171568] Detected VIPT I-cache on CPU2
+[    0.171597] GICv3: CPU2: found redistributor 200 region 0:0x0000000024080000
+[    0.171632] CPU2: Booted secondary processor 0x0000000200 [0x411fd050]
+[    0.201661] Detected VIPT I-cache on CPU3
+[    0.201691] GICv3: CPU3: found redistributor 300 region 0:0x00000000240a0000
+[    0.201726] CPU3: Booted secondary processor 0x0000000300 [0x411fd050]
+[    0.201843] smp: Brought up 1 node, 4 CPUs
+[    0.201898] SMP: Total of 4 processors activated.
+[    0.201909] CPU features: detected feature: GIC system register CPU interface
+[    0.201917] CPU features: detected feature: Privileged Access Never
+[    0.201925] CPU features: detected feature: LSE atomic instructions
+[    0.201932] CPU features: detected feature: 32-bit EL0 Support
+[    0.201939] CPU features: detected feature: User Access Override
+[    0.202016] CPU: All CPU(s) started at EL2
+[    0.202043] alternatives: patching kernel code
+[    0.205079] devtmpfs: initialized
+[    0.214608] DMI not present or invalid.
+[    0.215100] kworker/u8:0 (30) used greatest stack depth: 13856 bytes left
+[    0.215219] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.215283] futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.215961] pinctrl core: initialized pinctrl subsystem
+[    0.216090] kworker/u8:0 (32) used greatest stack depth: 13408 bytes left
+[    0.217166] softdog_kthread_create
+[    0.217809] NET: Registered protocol family 16
+[    0.241624] cpuidle: using governor ladder
+[    0.271653] cpuidle: using governor menu
+[    0.271815] vdso: 2 pages (1 code @ ffff21bfdf206000, 1 data @ ffff21bfdfa04000)
+[    0.271853] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.272033] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.272824] Serial: AMBA PL011 UART driver
+[    0.372526] ACPI: Interpreter disabled.
+[    0.373701] NetLabel: Initializing
+[    0.373721] NetLabel:  domain hash size = 128
+[    0.373729] NetLabel:  protocols = UNLABELED CIPSOv4
+[    0.373787] NetLabel:  unlabeled traffic allowed by default
+[    0.375059] clocksource: Switched to clocksource arch_sys_counter
+[    0.390251] VFS: Disk quotas dquot_6.6.0
+[    0.390354] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.390653] pnp: PnP ACPI: disabled
+[    0.415911] NET: Registered protocol family 2
+[    0.416107] IP idents hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.417259] TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.417418] TCP bind hash table entries: 8192 (order: 6, 262144 bytes)
+[    0.417616] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.417757] UDP hash table entries: 512 (order: 3, 49152 bytes)
+[    0.417837] UDP-Lite hash table entries: 512 (order: 3, 49152 bytes)
+[    0.418201] NET: Registered protocol family 1
+[    0.418265] PCI: CLS 0 bytes, default 64
+[    0.418513] Trying to unpack rootfs image as initramfs...
+[    0.612181] Freeing initrd memory: 5120K
+[    0.612673] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.634299] modsign: cannot find certification file
+[    0.635671] audit: initializing netlink subsys (disabled)
+[    0.636292] audit: type=2000 audit(0.600:1): initialized
+[    0.637219] Initialise system trusted keyring
+[    0.648132] HugeTLB registered 2 MB page size, pre-allocated 0 pages
+[    0.665171] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.666257] Huawei Secure C library init
+[    0.666281] cms cbb init
+[    0.666587] modsign: create major 252 for module crl devs
+[    0.669568] Key type asymmetric registered
+[    0.669593] Asymmetric key parser 'x509' registered
+[    0.669965] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    0.670203] io scheduler noop registered
+[    0.670225] io scheduler deadline registered
+[    0.670564] io scheduler cfq registered (default)
+[    0.779230] create /sys/kernel/tty_status_trace succ.
+[    0.779286] did not found ttyname.
+[    0.779298] default tty_suspend_mode is 0.
+[    0.779308] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.779510] Serial: 8250/16550 suspend register ok.
+[    0.779525] get_tty_suspend_info: mode is 0
+[    0.781409] ERROR: could not get clock /soc/uart@08710000:apb_pclk(0)
+[    0.782305] console [ttyS0] disabled
+[    0.782358] 8710000.uart: ttyS0 at MMIO 0x8710000 (irq = 8, base_baud = 6250000) is a 16550A
+[    0.790181] console [ttyS0] enabled
+[    0.791980] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    0.808826] brd: module loaded
+[    0.818006] loop: module loaded
+[    0.818213] fiq_glue_parse_source fiq source is 1!
+[    0.818229] fiq_glue_parse_type fiq type is 0!
+[    0.818239] fiq_glue_parse_buffer_offset_type fiq get cpu id type is default!
+[    0.818251] fiq_glue_parse_clean_wdt fiq clean-wdt is 0!
+[    0.818260] fiq_glue_parse_dead_loop fiq dead-loop is 1!
+[    0.818269] fiq_glue_parse_invalid_cache fiq invalid-cache is 1!
+[    0.818279] fiq_glue_no_info_init fiq_num is 1, fiq_num_max is 16
+[    0.818288] fiq_glue_no_info_init i 0 fiq-no 141
+[    0.818793] NET: Registered protocol family 17
+[    0.819185] kbox:create region panic, size=65536
+EKbox: ------------------starting reboot !------------------
+EKbox: [UTC][2026.01.29 12:27:48-914210][Clock][9228235488660200]
+EKbox: [SYSC_reboot:328]
+EKbox: [kernel_restart:219]
+EKbox: [kernel_restart_prepare:72]
+EKbox: [kernel_restart_prepare:76]
+EKbox: [machine_restart:166]
+
+EKbox head info:phyaddr=0x84be0000, physize=0x1fffc, msgno=4
+EKbox show message[4, 0x484b]:
+                                                                                                                                                                                                                                                                
+EKbox: kernel init success!
+EKbox: memory init success!
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU restricting CPUs from NR_CPUS=128 to nr_cpu_ids=4.
+[    0.000000] RCU: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: GIC: Using split EOI/Deactivate mode
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000024040000
+EKbox: irq init success!
+[    0.000000] Architected cp15 timer(s) running at 25.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x5c40939b5, max_idle_ns: 440795202646 ns
+[    0.000005] sched_clock: 56 bits at 25MHz, resolution 40ns, wraps every 4398046511100ns
+[    0.000129] can't find led node, please check it
+[    0.000138] Can't find led info in dtb,make sure there is no led on board
+[    0.000356] Console: colour dummy device 80x25
+EKbox: console init success!
+[    0.000381] kmemleak: Kernel memory leak detector disabled
+[    0.001007] Calibrating delay loop (skipped), value calculated using timer frequency.. 50.00 BogoMIPS (lpj=250000)
+[    0.001036] pid_max: default: 32768 minimum: 301
+[    0.001193] Security Framework initialized
+[    0.001208] Yama: becoming mindful.
+[    0.001236] AppArmor: AppArmor disabled by boot time parameter
+[    0.001647] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.002662] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.003137] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.003157] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.004044] Initializing cgroup subsys io
+[    0.004080] Initializing cgroup subsys memory
+[    0.004125] Initializing cgroup subsys devices
+[    0.004143] Initializing cgroup subsys freezer
+[    0.004159] Initializing cgroup subsys net_cls
+[    0.004175] Initializing cgroup subsys perf_event
+[    0.004189] Initializing cgroup subsys net_prio
+[    0.004225] Initializing cgroup subsys hugetlb
+[    0.004238] Initializing cgroup subsys pids
+[    0.004253] Initializing cgroup subsys debug
+[    0.004337] ftrace: allocating 21368 entries in 84 pages
+EKbox: SVN Last Changed Rev: 20221115021500
+EKbox: mastercore load success!
+[    0.051485] ASID allocator initialised with 65536 entries
+[    0.101496] EFI services will not be available.
+[    0.111385] smp: Bringing up secondary CPUs ...
+EKbox: slavecore1 load success!
+EKbox: slavecore2 load success!
+EKbox: slavecore3 load success!
+[    0.141498] Detected VIPT I-cache on CPU1
+[    0.141536] GICv3: CPU1: found redistributor 100 region 0:0x0000000024060000
+[    0.141579] CPU1: Booted secondary processor 0x0000000100 [0x411fd050]
+[    0.171580] Detected VIPT I-cache on CPU2
+[    0.171610] GICv3: CPU2: found redistributor 200 region 0:0x0000000024080000
+[    0.171645] CPU2: Booted secondary processor 0x0000000200 [0x411fd050]
+[    0.201675] Detected VIPT I-cache on CPU3
+[    0.201705] GICv3: CPU3: found redistributor 300 region 0:0x00000000240a0000
+[    0.201739] CPU3: Booted secondary processor 0x0000000300 [0x411fd050]
+[    0.201854] smp: Brought up 1 node, 4 CPUs
+[    0.201906] SMP: Total of 4 processors activated.
+[    0.201917] CPU features: detected feature: GIC system register CPU interface
+[    0.201925] CPU features: detected feature: Privileged Access Never
+[    0.201933] CPU features: detected feature: LSE atomic instructions
+[    0.201941] CPU features: detected feature: 32-bit EL0 Support
+[    0.201948] CPU features: detected feature: User Access Override
+[    0.202023] CPU: All CPU(s) started at EL2
+[    0.202049] alternatives: patching kernel code
+[    0.205047] devtmpfs: initialized
+[    0.214573] DMI not present or invalid.
+[    0.215066] kworker/u8:0 (30) used greatest stack depth: 13856 bytes left
+[    0.215182] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.215249] futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.215934] pinctrl core: initialized pinctrl subsystem
+[    0.216062] kworker/u8:0 (32) used greatest stack depth: 13408 bytes left
+[    0.217150] softdog_kthread_create
+[    0.217834] NET: Registered protocol family 16
+[    0.241636] cpuidle: using governor ladder
+[    0.271668] cpuidle: using governor menu
+[    0.271824] vdso: 2 pages (1 code @ ffff140375006000, 1 data @ ffff140375804000)
+[    0.271863] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.272033] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.272807] Serial: AMBA PL011 UART driver
+[    0.373823] ACPI: Interpreter disabled.
+[    0.376615] NetLabel: Initializing
+[    0.376635] NetLabel:  domain hash size = 128
+[    0.376642] NetLabel:  protocols = UNLABELED CIPSOv4
+[    0.376700] NetLabel:  unlabeled traffic allowed by default
+[    0.377232] clocksource: Switched to clocksource arch_sys_counter
+[    0.392396] VFS: Disk quotas dquot_6.6.0
+[    0.392500] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.392944] pnp: PnP ACPI: disabled
+[    0.418220] NET: Registered protocol family 2
+[    0.418445] IP idents hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.419754] TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.419915] TCP bind hash table entries: 8192 (order: 6, 262144 bytes)
+[    0.420116] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.420271] UDP hash table entries: 512 (order: 3, 49152 bytes)
+[    0.420353] UDP-Lite hash table entries: 512 (order: 3, 49152 bytes)
+[    0.420712] NET: Registered protocol family 1
+[    0.420773] PCI: CLS 0 bytes, default 64
+[    0.421021] Trying to unpack rootfs image as initramfs...
+[    0.614176] Freeing initrd memory: 5120K
+[    0.614674] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.637310] modsign: cannot find certification file
+[    0.640061] audit: initializing netlink subsys (disabled)
+[    0.640284] audit: type=2000 audit(0.600:1): initialized
+[    0.641862] Initialise system trusted keyring
+[    0.642420] HugeTLB registered 2 MB page size, pre-allocated 0 pages
+[    0.663238] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.664456] Huawei Secure C library init
+[    0.664481] cms cbb init
+[    0.665084] modsign: create major 252 for module crl devs
+[    0.668245] Key type asymmetric registered
+[    0.668270] Asymmetric key parser 'x509' registered
+[    0.668895] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    0.669099] io scheduler noop registered
+[    0.669122] io scheduler deadline registered
+[    0.669600] io scheduler cfq registered (default)
+[    0.837908] create /sys/kernel/tty_status_trace succ.
+[    0.837967] did not found ttyname.
+[    0.837977] default tty_suspend_mode is 0.
+[    0.837987] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.838298] Serial: 8250/16550 suspend register ok.
+[    0.838318] get_tty_suspend_info: mode is 0
+[    0.840905] ERROR: could not get clock /soc/uart@08710000:apb_pclk(0)
+[    0.841901] console [ttyS0] disabled
+[    0.841976] 8710000.uart: ttyS0 at MMIO 0x8710000 (irq = 8, base_baud = 6250000) is a 16550A
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x411fd050]
+[    0.000000] Initializing cgroup subsys cpuset
+[    0.000000] Initializing cgroup subsys cpu
+[    0.000000] Initializing cgroup subsys cpuacct
+[    0.000000] Linux version 4.4.263 (oe-user@oe-host) (gcc version 7.3.0 (Compiler CPU V200R007C00B011) ) #1 SMP PREEMPT Tue Nov 15 02:15:00 CST 2022
+[    0.000000] Machine model: Hisilicon Hi1711 ASIC
+[    0.000000] efi: Getting EFI parameters from FDT:
+[    0.000000] efi: UEFI not found.
+[    0.000000] NUMA: No NUMA configuration found
+[    0.000000] NUMA: Faking a node at [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] NUMA: Adding memblock [0x87200000 - 0xbfffffff] on node 0
+[    0.000000] NUMA: Initmem setup node 0 [mem 0x87200000-0xbfffffff]
+[    0.000000] NUMA: NODE_DATA [mem 0xbffe9300-0xbffeacbf]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000087200000-0x00000000bfffffff]
+[    0.000000] On node 0 totalpages: 232960
+[    0.000000]   DMA zone: 3640 pages used for memmap
+[    0.000000]   DMA zone: 0 pages reserved
+[    0.000000]   DMA zone: 232960 pages, LIFO batch:31
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] [dts]:cpu type is 1711
+[    0.000000] can't find led ctrl node, please check it
+[    0.000000] PERCPU: Embedded 20 pages/cpu s44904 r8192 d28824 u81920
+[    0.000000] pcpu-alloc: s44904 r8192 d28824 u81920 alloc=20*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000] Detected VIPT I-cache on CPU0
+[    0.000000] Built 1 zonelists in Node order, mobility grouping on.  Total pages: 229320
+[    0.000000] Policy zone: DMA
+[    0.000000] Kernel command line: console=ttyS0,115200n8N earlycon=uart8250,mmio32,0x08710000 initrd=${initrd_load_addr},${initrd_size} rdinit=/sbin/init rw ekbox=0x20000$0x84be0000 kbox_mem=0x2e0000@0x84900000 swift_irqsoff_enable
+[    0.000000] log_buf_len individual max cpu contribution: 4096 bytes
+[    0.000000] log_buf_len total cpu_extra contributions: 12288 bytes
+[    0.000000] log_buf_len min size: 16384 bytes
+[    0.000000] log_buf_len: 32768 bytes
+[    0.000000] early log buf free: 13772(84%)
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] software IO TLB: mapped [mem 0xbabe8000-0xbebe8000] (64MB)
+[    0.000000] Memory: 825836K/931840K available (6144K kernel code, 644K rwdata, 3252K rodata, 4096K init, 1349K bss, 106004K reserved, 0K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU restricting CPUs from NR_CPUS=128 to nr_cpu_ids=4.
+[    0.000000] RCU: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: GIC: Using split EOI/Deactivate mode
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000024040000
+[    0.000000] Architected cp15 timer(s) running at 25.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x5c40939b5, max_idle_ns: 440795202646 ns
+[    0.000005] sched_clock: 56 bits at 25MHz, resolution 40ns, wraps every 4398046511100ns
+[    0.000129] can't find led node, please check it
+[    0.000138] Can't find led info in dtb,make sure there is no led on board
+[    0.000356] Console: colour dummy device 80x25
+[    0.000381] kmemleak: Kernel memory leak detector disabled
+[    0.001007] Calibrating delay loop (skipped), value calculated using timer frequency.. 50.00 BogoMIPS (lpj=250000)
+[    0.001036] pid_max: default: 32768 minimum: 301
+[    0.001193] Security Framework initialized
+[    0.001208] Yama: becoming mindful.
+[    0.001236] AppArmor: AppArmor disabled by boot time parameter
+[    0.001647] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.002662] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.003137] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.003157] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.004044] Initializing cgroup subsys io
+[    0.004080] Initializing cgroup subsys memory
+[    0.004125] Initializing cgroup subsys devices
+[    0.004143] Initializing cgroup subsys freezer
+[    0.004159] Initializing cgroup subsys net_cls
+[    0.004175] Initializing cgroup subsys perf_event
+[    0.004189] Initializing cgroup subsys net_prio
+[    0.004225] Initializing cgroup subsys hugetlb
+[    0.004238] Initializing cgroup subsys pids
+[    0.004253] Initializing cgroup subsys debug
+[    0.004337] ftrace: allocating 21368 entries in 84 pages
+[    0.051485] ASID allocator initialised with 65536 entries
+[    0.101496] EFI services will not be available.
+[    0.111385] smp: Bringing up secondary CPUs ...
+[    0.141498] Detected VIPT I-cache on CPU1
+[    0.141536] GICv3: CPU1: found redistributor 100 region 0:0x0000000024060000
+[    0.141579] CPU1: Booted secondary processor 0x0000000100 [0x411fd050]
+[    0.171580] Detected VIPT I-cache on CPU2
+[    0.171610] GICv3: CPU2: found redistributor 200 region 0:0x0000000024080000
+[    0.171645] CPU2: Booted secondary processor 0x0000000200 [0x411fd050]
+[    0.201675] Detected VIPT I-cache on CPU3
+[    0.201705] GICv3: CPU3: found redistributor 300 region 0:0x00000000240a0000
+[    0.201739] CPU3: Booted secondary processor 0x0000000300 [0x411fd050]
+[    0.201854] smp: Brought up 1 node, 4 CPUs
+[    0.201906] SMP: Total of 4 processors activated.
+[    0.201917] CPU features: detected feature: GIC system register CPU interface
+[    0.201925] CPU features: detected feature: Privileged Access Never
+[    0.201933] CPU features: detected feature: LSE atomic instructions
+[    0.201941] CPU features: detected feature: 32-bit EL0 Support
+[    0.201948] CPU features: detected feature: User Access Override
+[    0.202023] CPU: All CPU(s) started at EL2
+[    0.202049] alternatives: patching kernel code
+[    0.205047] devtmpfs: initialized
+[    0.214573] DMI not present or invalid.
+[    0.215066] kworker/u8:0 (30) used greatest stack depth: 13856 bytes left
+[    0.215182] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.215249] futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.215934] pinctrl core: initialized pinctrl subsystem
+[    0.216062] kworker/u8:0 (32) used greatest stack depth: 13408 bytes left
+[    0.217150] softdog_kthread_create
+[    0.217834] NET: Registered protocol family 16
+[    0.241636] cpuidle: using governor ladder
+[    0.271668] cpuidle: using governor menu
+[    0.271824] vdso: 2 pages (1 code @ ffff140375006000, 1 data @ ffff140375804000)
+[    0.271863] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.272033] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.272807] Serial: AMBA PL011 UART driver
+[    0.373823] ACPI: Interpreter disabled.
+[    0.376615] NetLabel: Initializing
+[    0.376635] NetLabel:  domain hash size = 128
+[    0.376642] NetLabel:  protocols = UNLABELED CIPSOv4
+[    0.376700] NetLabel:  unlabeled traffic allowed by default
+[    0.377232] clocksource: Switched to clocksource arch_sys_counter
+[    0.392396] VFS: Disk quotas dquot_6.6.0
+[    0.392500] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.392944] pnp: PnP ACPI: disabled
+[    0.418220] NET: Registered protocol family 2
+[    0.418445] IP idents hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.419754] TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.419915] TCP bind hash table entries: 8192 (order: 6, 262144 bytes)
+[    0.420116] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.420271] UDP hash table entries: 512 (order: 3, 49152 bytes)
+[    0.420353] UDP-Lite hash table entries: 512 (order: 3, 49152 bytes)
+[    0.420712] NET: Registered protocol family 1
+[    0.420773] PCI: CLS 0 bytes, default 64
+[    0.421021] Trying to unpack rootfs image as initramfs...
+[    0.614176] Freeing initrd memory: 5120K
+[    0.614674] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.637310] modsign: cannot find certification file
+[    0.640061] audit: initializing netlink subsys (disabled)
+[    0.640284] audit: type=2000 audit(0.600:1): initialized
+[    0.641862] Initialise system trusted keyring
+[    0.642420] HugeTLB registered 2 MB page size, pre-allocated 0 pages
+[    0.663238] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.664456] Huawei Secure C library init
+[    0.664481] cms cbb init
+[    0.665084] modsign: create major 252 for module crl devs
+[    0.668245] Key type asymmetric registered
+[    0.668270] Asymmetric key parser 'x509' registered
+[    0.668895] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    0.669099] io scheduler noop registered
+[    0.669122] io scheduler deadline registered
+[    0.669600] io scheduler cfq registered (default)
+[    0.837908] create /sys/kernel/tty_status_trace succ.
+[    0.837967] did not found ttyname.
+[    0.837977] default tty_suspend_mode is 0.
+[    0.837987] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.838298] Serial: 8250/16550 suspend register ok.
+[    0.838318] get_tty_suspend_info: mode is 0
+[    0.840905] ERROR: could not get clock /soc/uart@08710000:apb_pclk(0)
+[    0.841901] console [ttyS0] disabled
+[    0.841976] 8710000.uart: ttyS0 at MMIO 0x8710000 (irq = 8, base_baud = 6250000) is a 16550A
+[    0.849171] console [ttyS0] enabled
+[    0.851779] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    0.882564] brd: module loaded
+[    0.894184] loop: module loaded
+[    0.894394] fiq_glue_parse_source fiq source is 1!
+[    0.894407] fiq_glue_parse_type fiq type is 0!
+[    0.894417] fiq_glue_parse_buffer_offset_type fiq get cpu id type is default!
+[    0.894429] fiq_glue_parse_clean_wdt fiq clean-wdt is 0!
+[    0.894437] fiq_glue_parse_dead_loop fiq dead-loop is 1!
+[    0.894445] fiq_glue_parse_invalid_cache fiq invalid-cache is 1!
+[    0.894454] fiq_glue_no_info_init fiq_num is 1, fiq_num_max is 16
+[    0.894464] fiq_glue_no_info_init i 0 fiq-no 141
+[    0.895108] NET: Registered protocol family 17
+[    0.895522] kbox:create region panic, size=65536
+
+cat /proc/kbox/regions/panic
+usb device-0: Mouse disabled 
+usb device-0: gadget unbind 
+dwc3 8800000.dwc3: request ffffbcfee7ba6b00 was not queued to ep1in
+dwc3 8800000.dwc3: request ffffbcfee7ba6d00 was not queued to ep2in
+usb device-0: command connect. function count 3 
+usb device-0: detach driver 
+usb device-0: attach driver 
+usb device-0: gadget bind 
+usb device-0: Bind speed 2.0 
+usb device-0: gadget suspend 
+usb device-0: command disconnect 
+usb device-0: detach driver 
+usb device-0: gadget disconnect 
+usb device-0: reset configuration. gadget state <8> 
+usb device-0: gadget unbind 
+dwc3 8800000.dwc3: request ffffbcfef9d1a400 was not queued to ep1in
+dwc3 8800000.dwc3: request ffffbcfef9d1a600 was not queued to ep2in
+dwc3 8800000.dwc3: request ffffbcfef9d1ad00 was not queued to ep3in
+dwc3 8800000.dwc3: request ffffbcfef9d1a800 was not queued to ep1out
+usb device-0: command connect. function count 4 
+usb device-0: detach driver 
+usb device-0: attach driver 
+usb device-0: gadget bind 
+usb device-0: Bind speed 2.0 
+usb device-0: gadget suspend 
+160,2025-11-13 17:22:17,2672,bspveth_cut_tx_packet_send,170,veth_cdev_tx failed, ret = -1
+161,2025-11-13 17:22:17,2672,cdev_write,430,veth_cdev_tx failed!
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+usb device-0: gadget reset 
+usb device-0: reset configuration. gadget state <8> 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x08 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x12 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x09 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x69 0x00 
+usb device-0: setup-request[T:8][0]:0x00 0x09 0x01 0x00 0x00 0x00 0x00 0x00 
+usb device-0: setup configuration. gadget state <6> 
+usb device-0: Keyboard configured 
+usb device-0: Mouse configured 
+usb device-0: USB STORAGE configured 
+usb device-0: USB STORAGE configured 
+usb device-0: setup-request[T:8][0]:0xa1 0x03 0x00 0x00 0x00 0x00 0x01 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x0b 0x00 0x00 0x00 0x00 0x00 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x00 0x00 0x00 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x09 0x00 0x02 0x00 0x00 0x01 0x00 
+usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x01 0x00 0x3c 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x01 0x00 0x00 0x00 
+usb device-0: setup-request[T:8][0]:0xa1 0xfe 0x00 0x00 0x02 0x00 0x01 0x00 
+usb device-0: setup-request[T:8][0]:0xa1 0xfe 0x00 0x00 0x03 0x00 0x01 0x00 
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+162,2025-11-13 17:23:04,2696,mctp_reset,1557,reset mctp ok!
+163,2025-11-13 17:23:04,2696,mctp_dereset,1581,dereset mctp ok!
+164,2025-11-13 17:23:06,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2041), process_tag(734253250), msgtype(2)
+165,2025-11-13 17:23:06,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2041), process_tag(734253250), msgtype(1)
+166,2025-11-13 17:23:06,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2041), process_tag(734253250), msgtype(126)
+167,2025-11-13 17:23:06,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2041), process_tag(734253250), msgtype(2)
+168,2025-11-13 17:23:06,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2041), process_tag(734253250), msgtype(1)
+169,2025-11-13 17:23:06,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2041), process_tag(734253250), msgtype(126)
+FAT-fs (mmcblk0p5): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+170,2025-11-13 17:23:17,2672,bspveth_cut_tx_packet_send,170,veth_cdev_tx failed, ret = -1
+171,2025-11-13 17:23:17,2672,cdev_write,430,veth_cdev_tx failed!
+usb device-0: gadget suspend 
+usb device-0: command disconnect 
+usb device-0: detach driver 
+usb device-0: gadget disconnect 
+usb device-0: reset configuration. gadget state <8> 
+usb device-0: Keyboard disabled 
+usb device-0: Mouse disabled 
+usb device-0: USB STORAGE disabled 
+usb device-0: USB STORAGE disabled 
+usb device-0: gadget unbind 
+dwc3 8800000.dwc3: request ffffbcfeec0c4800 was not queued to ep1in
+dwc3 8800000.dwc3: request ffffbcfef9282500 was not queued to ep2in
+dwc3 8800000.dwc3: request ffffbcfef9282400 was not queued to ep3in
+dwc3 8800000.dwc3: request ffffbcfef9282800 was not queued to ep1out
+dwc3 8800000.dwc3: request ffffbcfee0b76a00 was not queued to ep4in
+dwc3 8800000.dwc3: request ffffbcfee0b76300 was not queued to ep2out
+usb device-0: command connect. function count 2 
+usb device-0: detach driver 
+usb device-0: attach driver 
+usb device-0: gadget bind 
+usb device-0: Bind speed 2.0 
+usb device-0: gadget suspend 
+usb device-0: gadget reset 
+usb device-0: reset configuration. gadget state <8> 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x40 0x00 
+usb device-0: gadget reset 
+usb device-0: reset configuration. gadget state <5> 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x12 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x09 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x3b 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x03 0x00 0x00 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x01 0x03 0x09 0x04 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x00 0x09 0x01 0x00 0x00 0x00 0x00 0x00 
+usb device-0: setup configuration. gadget state <6> 
+usb device-0: Keyboard configured 
+usb device-0: Mouse configured 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x00 0x00 0x00 0x00 
+usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x00 0x00 0x3f 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x01 0x00 0x00 0x00 
+usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x01 0x00 0x3c 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x09 0x00 0x02 0x00 0x00 0x01 0x00 
+edma: 1679, host is registered.
+172,2025-11-14 04:37:54,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+173,2025-11-14 04:37:55,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+174,2025-11-14 13:54:59,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+175,2025-11-14 13:54:59,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+176,2025-11-14 17:31:13,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+177,2025-11-14 17:31:14,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+178,2025-11-14 21:56:43,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+179,2025-11-14 21:56:43,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+180,2025-11-15 16:26:53,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+181,2025-11-15 16:26:53,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+182,2025-11-16 13:24:42,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+183,2025-11-16 13:24:43,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+184,2025-11-17 04:50:48,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+185,2025-11-17 04:50:48,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+186,2025-11-17 06:29:38,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+187,2025-11-17 06:29:39,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+188,2025-11-19 10:18:20,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+189,2025-11-19 10:18:20,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+190,2025-11-19 11:23:34,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+191,2025-11-19 11:23:34,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+192,2025-11-19 18:13:29,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+193,2025-11-19 18:13:30,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+194,2025-11-19 21:42:52,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+195,2025-11-19 21:42:52,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+196,2025-11-20 06:08:23,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+197,2025-11-20 06:08:24,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+198,2025-11-20 07:31:27,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+199,2025-11-20 07:31:28,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+200,2025-11-20 18:55:43,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+201,2025-11-20 18:55:44,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+202,2025-11-21 04:26:17,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+203,2025-11-21 04:26:17,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+204,2025-11-22 00:59:44,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+205,2025-11-22 00:59:45,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+206,2025-11-22 05:53:16,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+207,2025-11-22 05:53:16,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+208,2025-11-22 15:46:31,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+209,2025-11-22 15:46:32,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+210,2025-11-22 23:07:10,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+211,2025-11-22 23:07:10,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+212,2025-11-23 04:47:36,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+213,2025-11-23 04:47:37,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+214,2025-11-24 01:26:43,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+215,2025-11-24 01:26:43,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+216,2025-11-24 03:01:43,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+217,2025-11-24 03:01:43,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+218,2025-11-24 17:58:56,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+219,2025-11-24 17:58:56,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+220,2025-11-25 15:26:44,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+221,2025-11-25 15:26:45,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+222,2025-11-29 15:31:12,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+223,2025-11-29 15:31:12,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+224,2025-11-30 11:19:01,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+225,2025-11-30 11:19:01,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+226,2025-12-01 01:52:52,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+227,2025-12-01 01:52:52,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+228,2025-12-01 08:22:12,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+229,2025-12-01 08:22:12,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+230,2025-12-01 11:18:44,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+231,2025-12-01 11:18:45,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+232,2025-12-01 19:51:54,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+233,2025-12-01 19:51:54,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+234,2025-12-02 00:09:16,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+235,2025-12-02 00:09:16,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+236,2025-12-02 01:57:09,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+237,2025-12-02 01:57:10,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+238,2025-12-02 09:30:19,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+239,2025-12-02 09:30:19,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+240,2025-12-04 03:04:29,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+241,2025-12-04 03:04:29,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+242,2025-12-04 04:25:18,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+243,2025-12-04 04:25:18,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+244,2025-12-04 15:42:25,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+245,2025-12-04 15:42:25,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+246,2025-12-05 11:21:29,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+247,2025-12-05 11:21:29,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+248,2025-12-05 17:02:02,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+249,2025-12-05 17:02:03,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+250,2025-12-05 17:32:41,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+251,2025-12-05 17:32:41,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+252,2025-12-06 01:30:40,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+253,2025-12-06 01:30:40,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+254,2025-12-06 10:53:11,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+255,2025-12-06 10:53:11,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+256,2025-12-08 14:56:01,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+257,2025-12-08 14:56:02,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+258,2025-12-10 11:12:49,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+259,2025-12-10 11:12:50,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+260,2025-12-10 22:58:39,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+261,2025-12-10 22:58:40,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+262,2025-12-11 04:12:13,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+263,2025-12-11 04:12:13,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+264,2025-12-11 05:21:44,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+265,2025-12-11 05:21:44,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+net_nat (8397) used greatest stack depth: 10608 bytes left
+266,2025-12-11 11:05:52,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+267,2025-12-11 11:05:52,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+268,2025-12-12 20:55:23,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+269,2025-12-12 20:55:24,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+270,2025-12-14 06:34:06,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+271,2025-12-14 06:34:07,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+272,2025-12-14 06:41:06,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+273,2025-12-14 06:41:06,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+274,2025-12-15 00:11:04,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+275,2025-12-15 00:11:04,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+276,2025-12-16 02:37:20,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+277,2025-12-16 02:37:20,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+278,2025-12-19 14:06:12,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+279,2025-12-19 14:06:13,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+280,2025-12-19 15:11:19,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+281,2025-12-19 15:11:20,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+282,2025-12-19 16:59:48,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x8
+283,2025-12-19 16:59:48,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+284,2025-12-20 13:12:34,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+285,2025-12-20 13:12:34,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+286,2025-12-20 14:56:50,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+287,2025-12-20 14:56:50,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+288,2025-12-20 20:16:19,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+289,2025-12-20 20:16:20,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+290,2025-12-21 16:45:28,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+291,2025-12-21 16:45:28,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+292,2025-12-21 19:16:00,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+293,2025-12-21 19:16:00,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+294,2025-12-22 16:38:53,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+295,2025-12-22 16:38:53,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+296,2025-12-23 01:07:41,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+297,2025-12-23 01:07:41,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+298,2025-12-23 17:46:04,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+299,2025-12-23 17:46:04,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+300,2025-12-23 22:01:49,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+301,2025-12-23 22:01:49,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+302,2025-12-25 10:08:34,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+303,2025-12-25 10:08:34,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+304,2025-12-26 00:40:13,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+305,2025-12-26 00:40:13,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+306,2025-12-26 10:47:25,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+307,2025-12-26 10:47:25,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+308,2025-12-26 18:25:38,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+309,2025-12-26 18:25:38,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+310,2025-12-27 00:08:48,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+311,2025-12-27 00:08:48,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+312,2025-12-27 17:00:59,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+313,2025-12-27 17:00:59,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+314,2025-12-29 11:32:10,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+315,2025-12-29 11:32:10,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+316,2025-12-29 17:47:34,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+317,2025-12-29 17:47:34,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+318,2025-12-30 19:48:18,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+319,2025-12-30 19:48:18,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+320,2025-12-31 00:37:34,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+321,2025-12-31 00:37:34,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+322,2026-01-02 05:15:28,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+323,2026-01-02 05:15:29,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+324,2026-01-02 19:19:51,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+325,2026-01-02 19:19:52,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+326,2026-01-03 04:47:10,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+327,2026-01-03 04:47:10,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+328,2026-01-03 13:13:20,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+329,2026-01-03 13:13:20,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+330,2026-01-04 00:16:51,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+331,2026-01-04 00:16:52,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+332,2026-01-05 06:05:43,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+333,2026-01-05 06:05:43,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+334,2026-01-05 08:00:30,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+335,2026-01-05 08:00:30,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+336,2026-01-06 01:17:17,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+337,2026-01-06 01:17:17,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+338,2026-01-08 07:35:22,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+339,2026-01-08 07:35:23,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+340,2026-01-08 13:31:25,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+341,2026-01-08 13:31:25,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+342,2026-01-09 22:04:21,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+343,2026-01-09 22:04:21,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+344,2026-01-10 15:09:20,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+345,2026-01-10 15:09:21,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+346,2026-01-10 18:23:29,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+347,2026-01-10 18:23:30,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+348,2026-01-11 02:34:27,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+349,2026-01-11 02:34:27,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+350,2026-01-11 17:03:16,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+351,2026-01-11 17:03:16,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+352,2026-01-12 02:02:32,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+353,2026-01-12 02:02:33,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+354,2026-01-13 21:24:46,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+355,2026-01-13 21:24:47,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+356,2026-01-14 06:33:34,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+357,2026-01-14 06:33:34,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+358,2026-01-14 18:37:45,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+359,2026-01-14 18:37:45,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+360,2026-01-14 20:21:50,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+361,2026-01-14 20:21:50,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+362,2026-01-14 22:17:15,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+363,2026-01-14 22:17:15,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+364,2026-01-15 07:17:05,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+365,2026-01-15 07:17:05,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+366,2026-01-15 10:13:49,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+367,2026-01-15 10:13:49,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+368,2026-01-15 10:54:21,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+369,2026-01-15 10:54:21,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+370,2026-01-15 20:24:25,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+371,2026-01-15 20:24:26,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+372,2026-01-16 17:06:07,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+373,2026-01-16 17:06:07,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+374,2026-01-16 18:32:32,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+375,2026-01-16 18:32:32,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+376,2026-01-16 18:37:06,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+377,2026-01-16 18:37:06,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+378,2026-01-17 00:49:02,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+379,2026-01-17 00:49:03,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+380,2026-01-18 21:07:20,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+381,2026-01-18 21:07:20,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+382,2026-01-19 08:55:20,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+383,2026-01-19 08:55:20,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+384,2026-01-19 15:56:17,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+385,2026-01-19 15:56:17,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+386,2026-01-20 00:56:53,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+387,2026-01-20 00:56:53,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+388,2026-01-20 09:51:27,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+389,2026-01-20 09:51:27,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+390,2026-01-21 01:13:57,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+391,2026-01-21 01:13:58,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+392,2026-01-21 07:52:45,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+393,2026-01-21 07:52:45,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+394,2026-01-21 11:13:20,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+395,2026-01-21 11:13:20,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+396,2026-01-22 10:18:37,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+397,2026-01-22 10:18:37,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+398,2026-01-22 11:28:40,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+399,2026-01-22 11:28:41,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+400,2026-01-22 20:49:32,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+401,2026-01-22 20:49:32,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+402,2026-01-23 05:20:28,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+403,2026-01-23 05:20:28,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+404,2026-01-23 08:13:55,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+405,2026-01-23 08:13:55,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+406,2026-01-24 02:35:30,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+407,2026-01-24 02:35:31,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+408,2026-01-24 03:24:33,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+409,2026-01-24 03:24:33,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+410,2026-01-24 19:34:44,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+411,2026-01-24 19:34:44,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+412,2026-01-25 00:16:18,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+413,2026-01-25 00:16:18,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+414,2026-01-25 02:08:47,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+415,2026-01-25 02:08:47,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+416,2026-01-25 14:02:26,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+417,2026-01-25 14:02:26,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+418,2026-01-28 13:18:29,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+419,2026-01-28 13:18:29,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+420,2026-01-29 08:59:33,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+421,2026-01-29 08:59:33,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+422,2026-01-29 12:27:40,24270,edma_cdev_exit,294,edma_cdev_exit EXIT ok!
+pool (3995) used greatest stack depth: 10448 bytes left
+usb device-0: detach driver 
+usb device-0: gadget disconnect 
+usb device-0: reset configuration. gadget state <7> 
+usb device-0: Keyboard disabled 
+usb device-0: Mouse disabled 
+usb device-0: gadget unbind 
+dwc3 8800000.dwc3: request ffffbcfef9d1ad00 was not queued to ep1in
+dwc3 8800000.dwc3: request ffffbcfef9d1ab00 was not queued to ep2in
+usb device-1: detach driver 
+usb device-2: detach driver 
+usb device-3: detach driver 
+423,2026-01-29 12:27:42,2799,gpio_cmd_get_int_event,1233,gpio_get_int_event errs(-4)
+424,2026-01-29 12:27:42,2250,bt_recv_data,434,bt(0) recv req msg ERESTARTSYS, bt_state(0).
+425,2026-01-29 12:27:42,2266,ipmb_cmd_check_data_readable,1346,ipmb check read was interrupted, ret = -4
+CacheFiles: File cache on mmcblk0p1 unregistering
+FS-Cache: Withdrawing cache "bmccache"
+reboot: Restarting system
+------------------kbox restart:[    0.895601]----------------
+kbox: load OK
+lock-task: major[249] minor[0]
+lock-task: sched_ctrl created.
+registered taskstats version 1
+Loading compiled-in X.509 certificates
+ima: Allocated hash algorithm: sha256
+hctosys: unable to open rtc device (rtc0)
+ttyS0 - failed to request DMA
+Freeing unused kernel memory: 4096K
+**** Total Boot time: 902 ms, uncompress initrd cost 193 ms ****
+modprobe (1085) used greatest stack depth: 13264 bytes left
+modprobe (1092) used greatest stack depth: 13184 bytes left
+rtos_snapshot: loading out-of-tree module taints kernel.
+hisi_request_fiq num is 1
+[RTOS fiq]@@ register fiq
+[RTOS fiq] FIQ register mem:ffff140375805600, FIQ dfx addr: ffff140375815600[RTOS fiq] FIQ reserved memory for reigsters: 0000000088405600
+[RTOS fiq]smc register: a0:83000004, a1:ffff140374e74a34, a2:0000000088405600
+[request_fiq] succeed to register fiq-no 141  first func hook_for_fiq+0x0/0x2c [rtos_snapshot]
+hisi_request_fiq success to request the 0 fiq 141
+1,1970-01-01 00:00:01,1115,bdinfo_boot_cfg_init,2296,board_type:0x0, platform_id:0x1, board_id:0x17, pcb_ver:0x1.
+2,1970-01-01 00:00:01,1115,bdinfo_boot_cfg_init,2299,ddr_size:0x2, ddr_bits:0x0, ddr_ecc:0x0.
+3,1970-01-01 00:00:01,1115,bdinfo_boot_cfg_init,2303,single_chip:0x0, debug_gmac:0x1, vga_type:0x0, is_espi:0x0.
+4,1970-01-01 00:00:01,1115,comm_probe,958,comm_probe success!
+insmod (1115) used greatest stack depth: 12368 bytes left
+5,1970-01-01 00:00:01,1125,watchdog_probe,830,watchdog init ok!
+6,1970-01-01 00:00:01,29,hi_mci_cmd_done,543,TIMEOUT: (RTO)Response timeout
+7,1970-01-01 00:00:01,29,hi_mci_cmd_done,543,TIMEOUT: (RTO)Response timeout
+8,1970-01-01 00:00:01,29,hi_mci_cmd_done,543,TIMEOUT: (RTO)Response timeout
+9,1970-01-01 00:00:01,29,hi_mci_cmd_done,543,TIMEOUT: (RTO)Response timeout
+10,1970-01-01 00:00:01,29,hi_mci_cmd_done,543,TIMEOUT: (RTO)Response timeout
+11,1970-01-01 00:00:01,29,hi_mci_cmd_done,543,TIMEOUT: (RTO)Response timeout
+12,1970-01-01 00:00:01,29,hi_mci_cmd_done,543,TIMEOUT: (RTO)Response timeout
+13,1970-01-01 00:00:01,29,hi_mci_cmd_done,543,TIMEOUT: (RTO)Response timeout
+14,1970-01-01 00:00:01,29,hi_mci_cmd_done,543,TIMEOUT: (RTO)Response timeout
+15,1970-01-01 00:00:01,29,hi_mci_cmd_done,543,TIMEOUT: (RTO)Response timeout
+16,1970-01-01 00:00:01,29,hi_mci_cmd_done,543,TIMEOUT: (RTO)Response timeout
+mmc0: new HS200 MMC card at address 0001
+mmcblk0: mmc0:0001 008GB0 6.03 GiB 
+mmcblk0boot0: mmc0:0001 008GB0 partition 1 4.00 MiB
+mmcblk0boot1: mmc0:0001 008GB0 partition 2 4.00 MiB
+mmcblk0gp0: mmc0:0001 008GB0 partition 4 384 MiB
+mmcblk0gp1: mmc0:0001 008GB0 partition 5 384 MiB
+mmcblk0gp2: mmc0:0001 008GB0 partition 6 384 MiB
+mmcblk0gp3: mmc0:0001 008GB0 partition 7 128 MiB
+ mmcblk0: p1 p2 p3 < p5 p6 p7 p8 >
+EXT4-fs (mmcblk0gp0): mounted filesystem with ordered data mode. Opts: (null)
+mount (1209) used greatest stack depth: 12208 bytes left
+rc.sysinit (1226) used greatest stack depth: 12096 bytes left
+random: nonblocking pool is initialized
+Unsafe core_pattern used with suid_dumpable=2. Pipe handler or fully qualified core dump path required.
+NET: Registered protocol family 10
+8021q: 802.1Q VLAN Support v1.8
+SCSI subsystem initialized
+usbcore: registered new interface driver usbfs
+usbcore: registered new interface driver hub
+usbcore: registered new device driver usb
+usbcore: registered new interface driver usb-storage
+gpio1711 874a000.gpio: 874a000.gpio GPIO driver registered.
+17,1970-01-01 00:00:03,1284,gpio_probe,1557,gpio init ok!.
+18,1970-01-01 00:00:03,1295,gmac_phy_init,1087,mac(0) not used phy.
+19,1970-01-01 00:00:03,1295,gmac_phy_init,1087,mac(1) not used phy.
+20,1970-01-01 00:00:03,1295,gmac_phy_init,1085,mac(2)'s phy_addr is 3.
+21,1970-01-01 00:00:03,1295,gmac_phy_init,1087,mac(3) not used phy.
+22,1970-01-01 00:00:03,1295,gmac_probe,1442,gmac init ok!
+23,1970-01-01 00:00:04,1312,sys_info_probe,1943,sys_info init ok!
+24,1970-01-01 00:00:04,1326,p80_probe,221,p80 use LPC!
+25,1970-01-01 00:00:04,1331,bt_probe,787,bt use LPC!
+26,1970-01-01 00:00:04,1331,bt_probe,812,bt init ok!
+27,1970-01-01 00:00:04,1336,sol_probe,915,SOL use LPC!
+28,1970-01-01 00:00:04,1336,sol_ddrinfo_update,823,SOL[0] Init Rx-start 0x86000000, Rx-size 0x3, Tx-start 0x86200000, Tx-size 0x3.
+29,1970-01-01 00:00:04,1336,sol_ddrinfo_update,823,SOL[1] Init Rx-start 0x86400000, Rx-size 0x1, Tx-start 0x86480000, Tx-size 0x4.
+30,1970-01-01 00:00:04,1336,sol_ddrinfo_update,823,SOL[2] Init Rx-start 0x86880000, Rx-size 0x3, Tx-start 0x86a80000, Tx-size 0x1.
+31,1970-01-01 00:00:04,1336,sol_ddrinfo_update,823,SOL[3] Init Rx-start 0x86c00000, Rx-size 0x3, Tx-start 0x86b00000, Tx-size 0x2.
+32,1970-01-01 00:00:04,1336,sol_probe,944,uart sol init ok!
+33,1970-01-01 00:00:04,1341,dboot_probe,518,dboot probe start.
+34,1970-01-01 00:00:04,1341,dboot_probe_info,492,boot from uboot 0
+35,1970-01-01 00:00:04,1341,dboot_probe_info,493,BMC reset count: 0
+36,1970-01-01 00:00:04,1341,dboot_probe_info,494,BMC unsec reset count: 9
+37,1970-01-01 00:00:04,1341,dboot_probe_info,495,HOST reset count: 15
+38,1970-01-01 00:00:04,1341,dboot_probe_info,496,CHIP reset count: 0
+39,1970-01-01 00:00:04,1341,dboot_probe,540,dboot init ok!
+40,1970-01-01 00:00:04,1355,bmcrtc_of_probe,189,BMCRTC Device Registered.
+8711000.uart: ttySS3 at MMIO 0x8711000 (irq = 9, base_baud = 0) is a AMBA/ttySS
+8743000.uart: ttySS4 at MMIO 0x8743000 (irq = 10, base_baud = 0) is a AMBA/ttySS
+8744000.uart: ttySS5 at MMIO 0x8744000 (irq = 11, base_baud = 0) is a AMBA/ttySS
+875d000.uart: ttySS6 at MMIO 0x875d000 (irq = 12, base_baud = 0) is a AMBA/ttySS
+875e000.uart: ttySS7 at MMIO 0x875e000 (irq = 13, base_baud = 0) is a AMBA/ttySS
+41,1970-01-01 00:00:04,1375,peci_probe,429,peci is 1 mode!
+42,1970-01-01 00:00:04,1375,peci_probe,456,peci init ok!
+43,1970-01-01 00:00:04,1390,hispi_setup_device,869,hispi_setup_device id 0x0!
+44,1970-01-01 00:00:04,1390,hispi_setup_device,869,hispi_setup_device id 0x1!
+45,1970-01-01 00:00:04,1417,pci_fix_ker_probe,531,probe OK
+46,1970-01-01 00:00:04,1420,deal_with_ext_addr,278,g_mctp_ext_mode:0 [0 Normal,1 Offset,2 Hi]
+47,1970-01-01 00:00:04,1420,mctp_reset,1557,reset mctp ok!
+48,1970-01-01 00:00:05,1420,mctp_dereset,1581,dereset mctp ok!
+49,1970-01-01 00:00:05,1431,sgpio_probe,1354,sgpio init ok!
+50,1970-01-01 00:00:06,1457,vce_dac_param_set,244,dac param register is: 0x801861f
+51,1970-01-01 00:00:06,1457,vce_driver_probe,295,irq_mask 0xd80
+[request_fiq] succeed to register fiq-no 141 more func dfx_dying_saying+0x0/0x20 [dfx_drv]
+insmod_drv.sh (1236) used greatest stack depth: 11968 bytes left
+edma: 717, CHECK SUM MATCH ,RETURN 
+EXT4-fs (mmcblk0p1): mounted filesystem with ordered data mode. Opts: (null)
+EXT4-fs (mmcblk0gp3): mounted filesystem with ordered data mode. Opts: (null)
+pramdisk: registered block device major 254
+starting add gendisk!
+add gendisk done!
+pramdisk: module loaded
+edma: 1679, host is registered.
+52,1970-01-01 00:00:07,1077,gmac_link_handle,413,eth2 link up!
+IPv6: eth2: IPv6 duplicate address fe80::a02:8ff:fe08:808 detected!
+EXT4-fs (loop0): mounted filesystem without journal. Opts: (null)
+EXT4-fs (loop1): mounted filesystem without journal. Opts: (null)
+EXT4-fs (loop1): re-mounted. Opts: (null)
+EXT4-fs (loop0): re-mounted. Opts: (null)
+FS-Cache: Loaded
+CacheFiles: Loaded
+RPC: Registered named UNIX socket transport module.
+RPC: Registered udp transport module.
+RPC: Registered tcp transport module.
+RPC: Registered tcp NFSv4.1 backchannel transport module.
+FS-Cache: Netfs 'nfs' registered for caching
+FS-Cache: Netfs 'cifs' registered for caching
+device-mapper: ioctl: 4.34.0-ioctl (2015-10-28) initialised: dm-devel@redhat.com
+ip6_tables: (C) 2000-2006 Netfilter Core Team
+53,1970-01-01 00:00:11,1795,peci_probe,429,peci is 0 mode!
+54,1970-01-01 00:00:11,1795,peci_probe,456,peci init ok!
+bash (1895): drop_caches: 4
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-01-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-01-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-01-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-01-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-01-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+55,1970-01-01 00:00:20,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x8
+IPv6: ADDRCONF(NETDEV_UP): eth0: link is not ready
+IPv6: ADDRCONF(NETDEV_UP): eth1: link is not ready
+56,1970-01-01 00:00:21,1164,hw_get_hard_lock,74,hw_lock(0x2) is locked by M3
+57,1970-01-01 00:00:21,1164,hw_acquire_hard_lock,136,hardware lock(2) is't locked by A55(-1)
+[I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+EXT4-fs (mmcblk0gp1): mounted filesystem with ordered data mode. Opts: (null)
+[I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+usb device-0: command connect. function count 2 
+usb device-0: detach driver 
+58,2026-01-29 12:28:25,2786,dump_vethinfo,44,==========================VETH INFO======================
+59,2026-01-29 12:28:25,2786,dump_vethinfo,46,[bspveth_dev]:pshmpool_p  :0x84820000            pshmpool_v    :0xffff00000d480000     shmpoolsize     :0x40000           
+usb device-0: attach driver 
+usb device-0: gadget bind 
+usb device-0: Bind speed 2.0 
+[I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+usb device-0: gadget suspend 
+60,2026-01-29 12:28:25,2786,edma_cdev_init,264,edma_cdev_init INIT ok!
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x40 0x00 
+usb device-0: gadget reset 
+usb device-0: reset configuration. gadget state <0> 
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x12 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x09 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x3b 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x03 0x00 0x00 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x01 0x03 0x09 0x04 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x00 0x09 0x01 0x00 0x00 0x00 0x00 0x00 
+usb device-0: setup configuration. gadget state <6> 
+usb device-0: Keyboard configured 
+usb device-0: Mouse configured 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x00 0x00 0x00 0x00 
+usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x00 0x00 0x3f 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x09 0x00 0x02 0x00 0x00 0x01 0x00 
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x510|0x0>
+ip_tables: (C) 2000-2006 Netfilter Core Team
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x01 0x00 0x00 0x00 
+usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x01 0x00 0x3c 0x00 
+[I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+EXT4-fs (mmcblk0gp2): mounted filesystem with ordered data mode. Opts: (null)
+FAT-fs (mmcblk0p5): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+FS-Cache: Cache "bmccache" added (type cachefiles)
+CacheFiles: File cache on mmcblk0p1 registered
+[I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+EXT4-fs (mmcblk0gp2): mounted filesystem with ordered data mode. Opts: (null)
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+UpdateCiphertex (2536) used greatest stack depth: 11264 bytes left
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x1|0x0|3|15> L<2|1|0> C<2|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x1|0x0|3|15> L<2|1|0> C<2|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x1|0x0|3|15> L<2|1|0> C<2|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x1|0x0|3|15> L<2|1|0> C<2|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+61,2026-01-29 12:28:34,2265,ipmb_cmd_check_data_readable,1346,ipmb check read was interrupted, ret = -4
+62,2026-01-29 12:28:34,2254,bt_recv_data,434,bt(0) recv req msg ERESTARTSYS, bt_state(0).
+63,2026-01-29 12:28:34,2254,bt_recv_data,434,bt(0) recv req msg ERESTARTSYS, bt_state(0).
+[I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+EXT4-fs (mmcblk0gp2): mounted filesystem with ordered data mode. Opts: (null)
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-04-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+net_nat (3358) used greatest stack depth: 10960 bytes left
+nginx (3082) used greatest stack depth: 10848 bytes left
+net_nat (3824) used greatest stack depth: 10624 bytes left
+64,2026-01-29 19:38:44,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+65,2026-01-29 19:38:45,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+66,2026-01-29 20:44:43,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+67,2026-01-29 20:44:44,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+68,2026-01-30 22:02:33,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+69,2026-01-30 22:02:33,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+70,2026-01-31 11:26:30,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+71,2026-01-31 11:26:30,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+usb device-0: gadget suspend 
+72,2026-02-02 18:03:09,ISR,sysctrl_rst_int_handle,450,Receive subsys_rst_irq(27), int_reg(0x13c) int_sts(0x407f)!
+[I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<4|0|0> C<4|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<4|0|0> C<4|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<4|0|0> C<4|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<32|0|0> C<32|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<32|0|0> C<32|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<32|0|0> C<32|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+73,2026-02-02 18:03:10,ISR,sysctrl_rst_int_handle,450,Receive subsys_rst_irq(26), int_reg(0x13c) int_sts(0x477b)!
+[I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<32|0|0> C<32|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<32|0|0> C<32|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<32|0|0> C<32|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+edma: 1690, host is lost.
+usb device-0: command disconnect 
+usb device-0: detach driver 
+usb device-0: gadget disconnect 
+usb device-0: reset configuration. gadget state <8> 
+usb device-0: Keyboard disabled 
+usb device-0: Mouse disabled 
+usb device-0: gadget unbind 
+dwc3 8800000.dwc3: request ffffbb956a4f8400 was not queued to ep1in
+usb device-0: command connect. function count 3 
+usb device-0: detach driver 
+usb device-0: attach driver 
+usb device-0: gadget bind 
+usb device-0: Bind speed 2.0 
+usb device-0: gadget suspend 
+usb device-0: command disconnect 
+usb device-0: detach driver 
+usb device-0: gadget disconnect 
+usb device-0: reset configuration. gadget state <8> 
+usb device-0: gadget unbind 
+dwc3 8800000.dwc3: request ffffbb955f041500 was not queued to ep1in
+dwc3 8800000.dwc3: request ffffbb955f041400 was not queued to ep2in
+dwc3 8800000.dwc3: request ffffbb955f041900 was not queued to ep3in
+dwc3 8800000.dwc3: request ffffbb955f041100 was not queued to ep1out
+usb device-0: command connect. function count 4 
+usb device-0: detach driver 
+usb device-0: attach driver 
+usb device-0: gadget bind 
+usb device-0: Bind speed 2.0 
+usb device-0: gadget suspend 
+74,2026-02-02 18:04:20,2661,bspveth_cut_tx_packet_send,170,veth_cdev_tx failed, ret = -1
+75,2026-02-02 18:04:20,2661,cdev_write,430,veth_cdev_tx failed!
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+usb device-0: gadget reset 
+usb device-0: reset configuration. gadget state <8> 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x08 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x12 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x09 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x69 0x00 
+usb device-0: setup-request[T:8][0]:0x00 0x09 0x01 0x00 0x00 0x00 0x00 0x00 
+usb device-0: setup configuration. gadget state <6> 
+usb device-0: Keyboard configured 
+usb device-0: Mouse configured 
+usb device-0: USB STORAGE configured 
+usb device-0: USB STORAGE configured 
+usb device-0: setup-request[T:8][0]:0xa1 0x03 0x00 0x00 0x00 0x00 0x01 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x0b 0x00 0x00 0x00 0x00 0x00 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x00 0x00 0x00 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x09 0x00 0x02 0x00 0x00 0x01 0x00 
+usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x01 0x00 0x3c 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x01 0x00 0x00 0x00 
+usb device-0: setup-request[T:8][0]:0xa1 0xfe 0x00 0x00 0x02 0x00 0x01 0x00 
+usb device-0: setup-request[T:8][0]:0xa1 0xfe 0x00 0x00 0x03 0x00 0x01 0x00 
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+76,2026-02-02 18:05:01,2615,mctp_reset,1557,reset mctp ok!
+77,2026-02-02 18:05:01,2615,mctp_dereset,1581,dereset mctp ok!
+78,2026-02-02 18:05:04,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2039), process_tag(734253250), msgtype(2)
+79,2026-02-02 18:05:04,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2039), process_tag(734253250), msgtype(1)
+80,2026-02-02 18:05:04,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2039), process_tag(734253250), msgtype(126)
+81,2026-02-02 18:05:05,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2039), process_tag(734253250), msgtype(2)
+82,2026-02-02 18:05:05,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2039), process_tag(734253250), msgtype(1)
+83,2026-02-02 18:05:05,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2039), process_tag(734253250), msgtype(126)
+84,2026-02-02 18:05:20,2661,bspveth_cut_tx_packet_send,170,veth_cdev_tx failed, ret = -1
+85,2026-02-02 18:05:20,2661,cdev_write,430,veth_cdev_tx failed!
+FAT-fs (mmcblk0p5): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+usb device-0: gadget suspend 
+usb device-0: gadget reset 
+usb device-0: reset configuration. gadget state <8> 
+usb device-0: Keyboard disabled 
+usb device-0: Mouse disabled 
+usb device-0: USB STORAGE disabled 
+usb device-0: USB STORAGE disabled 
+usb device-0: command disconnect 
+usb device-0: detach driver 
+usb device-0: gadget disconnect 
+usb device-0: reset configuration. gadget state <5> 
+usb device-0: gadget unbind 
+dwc3 8800000.dwc3: request ffffbb955f041300 was not queued to ep1in
+dwc3 8800000.dwc3: request ffffbb955f041600 was not queued to ep2in
+dwc3 8800000.dwc3: request ffffbb955f041800 was not queued to ep3in
+dwc3 8800000.dwc3: request ffffbb955f041f00 was not queued to ep1out
+dwc3 8800000.dwc3: request ffffbb955f041200 was not queued to ep4in
+dwc3 8800000.dwc3: request ffffbb955f041b00 was not queued to ep2out
+usb device-0: command connect. function count 2 
+usb device-0: detach driver 
+usb device-0: attach driver 
+usb device-0: gadget bind 
+usb device-0: Bind speed 2.0 
+usb device-0: gadget suspend 
+usb device-0: gadget reset 
+usb device-0: reset configuration. gadget state <8> 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x40 0x00 
+usb device-0: gadget reset 
+usb device-0: reset configuration. gadget state <5> 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x12 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x09 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x3b 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x03 0x00 0x00 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x01 0x03 0x09 0x04 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x00 0x09 0x01 0x00 0x00 0x00 0x00 0x00 
+usb device-0: setup configuration. gadget state <6> 
+usb device-0: Keyboard configured 
+usb device-0: Mouse configured 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x00 0x00 0x00 0x00 
+usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x00 0x00 0x3f 0x00 
+usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x01 0x00 0x00 0x00 
+usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x01 0x00 0x3c 0x00 
+usb device-0: setup-request[T:8][0]:0x21 0x09 0x00 0x02 0x00 0x00 0x01 0x00 
+edma: 1679, host is registered.
+86,2026-02-02 23:09:59,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+87,2026-02-02 23:09:59,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+88,2026-02-03 04:38:49,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+89,2026-02-03 04:38:50,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+90,2026-02-03 23:54:50,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+91,2026-02-03 23:54:50,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+92,2026-02-04 03:02:53,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+93,2026-02-04 03:02:54,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+94,2026-02-04 05:41:29,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+95,2026-02-04 05:41:29,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+96,2026-02-04 06:17:23,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+97,2026-02-04 06:17:23,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+98,2026-02-04 10:21:52,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+99,2026-02-04 10:21:52,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+100,2026-02-04 21:23:36,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+101,2026-02-04 21:23:37,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+102,2026-02-04 22:38:49,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+103,2026-02-04 22:38:50,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+104,2026-02-05 08:23:31,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+105,2026-02-05 08:23:31,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+106,2026-02-05 16:43:53,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+107,2026-02-05 16:43:53,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+108,2026-02-05 17:02:05,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+109,2026-02-05 17:02:05,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+110,2026-02-05 20:24:58,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+111,2026-02-05 20:24:58,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+112,2026-02-05 22:38:35,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+113,2026-02-05 22:38:35,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+114,2026-02-06 02:55:05,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+115,2026-02-06 02:55:06,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+116,2026-02-06 10:10:06,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+117,2026-02-06 10:10:06,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+118,2026-02-06 10:51:28,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+119,2026-02-06 10:51:28,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-01-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-04-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[I2C-01-RT<-5|-5>] M<0x26|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+
+cat /proc/kbox/regions/dying
+cat /proc/kbox/regions/ks_0
+
+cat /proc/kbox/regions/ks_1
+
+cat /proc/kbox/regions/ks_2
+
+cat /proc/kbox/regions/ks_3
+
+cat /proc/kbox/regions/ks_main
+

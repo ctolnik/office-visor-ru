@@ -1,0 +1,31 @@
+RaidCard Name                            : PCIe Card 3 (9460-8i)
+ID                                       : 1
+Device Name                              : Disk1
+Manufacturer                             : SAMSUNG
+Serial Number                            : S5G1NC0TC14292
+Model                                    : MZILT960HBHQ/007
+Firmware Version                         : GXA0
+Health Status                            : Normal
+Firmware State                           : ONLINE(EPD)
+Power State                              : Spun Up
+Media Type                               : SSD
+Interface Type                           : SAS
+Capable Speed                            : 12.0 Gbps
+Negotiated Speed                         : 12.0 Gbps
+Drive Temperature                        : 24
+Capacity                                 : 893.750 GB
+Hot Spare                                : None
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 100%
+Power-On Hours                           : 10268
+SAS Address(0)                           : 5002538b72cd87d2
+SAS Address(1)                           : 0000000000000000
+Location State                           : Off
+
+Media Error Count                        : 0
+Prefail Error Count                      : 0
+Other Error Count                        : 0
+
+
+

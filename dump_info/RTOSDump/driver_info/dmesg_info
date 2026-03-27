@@ -1,0 +1,352 @@
+[    6.078238] 50,1970-01-01 00:00:06,1457,vce_dac_param_set,244,dac param register is: 0x801861f
+[    6.086959] 51,1970-01-01 00:00:06,1457,vce_driver_probe,295,irq_mask 0xd80
+[    6.123433] [request_fiq] succeed to register fiq-no 141 more func dfx_dying_saying+0x0/0x20 [dfx_drv]
+[    6.196270] insmod_drv.sh (1236) used greatest stack depth: 11968 bytes left
+[    6.208765] edma: 717, CHECK SUM MATCH ,RETURN 
+[    6.372021] EXT4-fs (mmcblk0p1): mounted filesystem with ordered data mode. Opts: (null)
+[    6.439049] EXT4-fs (mmcblk0gp3): mounted filesystem with ordered data mode. Opts: (null)
+[    7.041423] pramdisk: registered block device major 254
+[    7.051791] starting add gendisk!
+[    7.052547] add gendisk done!
+[    7.052567] pramdisk: module loaded
+[    7.207243] edma: 1679, host is registered.
+[    7.537442] 52,1970-01-01 00:00:07,1077,gmac_link_handle,413,eth2 link up!
+[    7.818209] IPv6: eth2: IPv6 duplicate address fe80::a02:8ff:fe08:808 detected!
+[   10.417965] EXT4-fs (loop0): mounted filesystem without journal. Opts: (null)
+[   10.666401] EXT4-fs (loop1): mounted filesystem without journal. Opts: (null)
+[   10.781223] EXT4-fs (loop1): re-mounted. Opts: (null)
+[   10.798857] EXT4-fs (loop0): re-mounted. Opts: (null)
+[   10.833203] FS-Cache: Loaded
+[   10.850754] CacheFiles: Loaded
+[   10.928979] RPC: Registered named UNIX socket transport module.
+[   10.928999] RPC: Registered udp transport module.
+[   10.929007] RPC: Registered tcp transport module.
+[   10.929016] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[   10.992553] FS-Cache: Netfs 'nfs' registered for caching
+[   11.071264] FS-Cache: Netfs 'cifs' registered for caching
+[   11.121509] device-mapper: ioctl: 4.34.0-ioctl (2015-10-28) initialised: dm-devel@redhat.com
+[   11.154954] ip6_tables: (C) 2000-2006 Netfilter Core Team
+[   11.226391] 53,1970-01-01 00:00:11,1795,peci_probe,429,peci is 0 mode!
+[   11.233125] 54,1970-01-01 00:00:11,1795,peci_probe,456,peci init ok!
+[   11.862541] bash (1895): drop_caches: 4
+[   16.623662] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   16.647924] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   19.108460] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   19.137517] [I2C-01-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   19.152379] [I2C-01-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   19.154627] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   19.194821] [I2C-01-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   19.208603] [I2C-01-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   19.221262] [I2C-01-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   20.191437] 55,1970-01-01 00:00:20,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x8
+[   21.851915] IPv6: ADDRCONF(NETDEV_UP): eth0: link is not ready
+[   21.858826] IPv6: ADDRCONF(NETDEV_UP): eth1: link is not ready
+[   21.970615] 56,1970-01-01 00:00:21,1164,hw_get_hard_lock,74,hw_lock(0x2) is locked by M3
+[   21.979687] 57,1970-01-01 00:00:21,1164,hw_acquire_hard_lock,136,hardware lock(2) is't locked by A55(-1)
+[   23.617339] [I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   23.977303] [I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   24.277265] [I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   24.757260] [I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   25.064445] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   25.094452] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   25.177353] [I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   25.364019] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   25.394177] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   25.412260] EXT4-fs (mmcblk0gp1): mounted filesystem with ordered data mode. Opts: (null)
+[   25.450057] [I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   25.750224] usb device-0: command connect. function count 2 
+[   25.750247] usb device-0: detach driver 
+[   25.864319] 58,2026-01-29 12:28:25,2786,dump_vethinfo,44,==========================VETH INFO======================
+[   25.916723] 59,2026-01-29 12:28:25,2786,dump_vethinfo,46,[bspveth_dev]:pshmpool_p  :0x84820000            pshmpool_v    :0xffff00000d480000     shmpoolsize     :0x40000           
+[   25.957418] usb device-0: attach driver 
+[   25.957459] usb device-0: gadget bind 
+[   25.957471] usb device-0: Bind speed 2.0 
+[   25.968149] [I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   25.981923] usb device-0: gadget suspend 
+[   25.994373] 60,2026-01-29 12:28:25,2786,edma_cdev_init,264,edma_cdev_init INIT ok!
+[   26.215703] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x40 0x00 
+[   26.219509] usb device-0: gadget reset 
+[   26.219533] usb device-0: reset configuration. gadget state <0> 
+[   26.357373] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   26.371688] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x12 0x00 
+[   26.371910] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x09 0x00 
+[   26.372098] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x3b 0x00 
+[   26.372271] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x03 0x00 0x00 0xff 0x00 
+[   26.372456] usb device-0: setup-request[T:8][0]:0x80 0x06 0x01 0x03 0x09 0x04 0xff 0x00 
+[   26.372629] usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+[   26.373476] usb device-0: setup-request[T:8][0]:0x00 0x09 0x01 0x00 0x00 0x00 0x00 0x00 
+[   26.373499] usb device-0: setup configuration. gadget state <6> 
+[   26.373510] usb device-0: Keyboard configured 
+[   26.373528] usb device-0: Mouse configured 
+[   26.373673] usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+[   26.373868] usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x00 0x00 0x00 0x00 
+[   26.373953] usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x00 0x00 0x3f 0x00 
+[   26.374311] usb device-0: setup-request[T:8][0]:0x21 0x09 0x00 0x02 0x00 0x00 0x01 0x00 
+[   26.428373] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x510|0x0>
+[   26.511155] ip_tables: (C) 2000-2006 Netfilter Core Team
+[   26.607873] usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+[   26.608196] usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x01 0x00 0x00 0x00 
+[   26.608347] usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x01 0x00 0x3c 0x00 
+[   27.318406] [I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   27.506536] EXT4-fs (mmcblk0gp2): mounted filesystem with ordered data mode. Opts: (null)
+[   27.639250] FAT-fs (mmcblk0p5): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[   28.179709] FS-Cache: Cache "bmccache" added (type cachefiles)
+[   28.207053] CacheFiles: File cache on mmcblk0p1 registered
+[   28.537893] [I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   28.688781] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   28.911219] EXT4-fs (mmcblk0gp2): mounted filesystem with ordered data mode. Opts: (null)
+[   29.244332] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   29.640201] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   29.671765] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   29.847372] [I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   29.921372] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   29.950737] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   30.261282] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   30.281414] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   30.416793] UpdateCiphertex (2536) used greatest stack depth: 11264 bytes left
+[   30.537126] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   30.563207] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   30.814437] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   30.840034] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   31.047277] [I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   31.094816] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   31.117558] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   31.358907] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   31.384245] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   31.631062] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   31.651491] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   31.888847] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   31.907363] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   32.143899] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   32.162456] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   32.398699] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   32.418338] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   32.654015] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   32.672488] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   33.162223] [I2C-02-RT<-5|-5>] M<0x56|0x1|0x0|3|15> L<2|1|0> C<2|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   33.304263] [I2C-02-RT<-5|-5>] M<0x56|0x1|0x0|3|15> L<2|1|0> C<2|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   33.417288] [I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   33.548235] [I2C-02-RT<-5|-5>] M<0x56|0x1|0x0|3|15> L<2|1|0> C<2|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   33.708514] [I2C-02-RT<-5|-5>] M<0x56|0x1|0x0|3|15> L<2|1|0> C<2|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   33.730514] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   33.748700] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   33.993489] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   34.012664] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   34.259642] [I2C-05-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   34.278876] [I2C-06-RT<-5|-5>] M<0x21|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   34.617312] [I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   34.759655] 61,2026-01-29 12:28:34,2265,ipmb_cmd_check_data_readable,1346,ipmb check read was interrupted, ret = -4
+[   34.760010] 62,2026-01-29 12:28:34,2254,bt_recv_data,434,bt(0) recv req msg ERESTARTSYS, bt_state(0).
+[   34.782360] 63,2026-01-29 12:28:34,2254,bt_recv_data,434,bt(0) recv req msg ERESTARTSYS, bt_state(0).
+[   36.787504] [I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|3|0> C<1|0|3> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[   45.961503] EXT4-fs (mmcblk0gp2): mounted filesystem with ordered data mode. Opts: (null)
+[   50.180658] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   50.693239] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   51.205976] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   51.718844] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   52.231236] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   52.748523] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   53.261231] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   53.775293] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   54.290745] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   54.802768] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   55.317515] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   55.830746] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   56.343047] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   56.854750] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   57.367818] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   57.915102] [I2C-02-RT<-5|-5>] M<0x56|0x0|0x0|3|15> L<10|0|0> C<10|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   58.223608] [I2C-04-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[   65.687088] net_nat (3358) used greatest stack depth: 10960 bytes left
+[  111.553666] nginx (3082) used greatest stack depth: 10848 bytes left
+[  124.539508] net_nat (3824) used greatest stack depth: 10624 bytes left
+[25843.930095] 64,2026-01-29 19:38:44,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[25844.177317] 65,2026-01-29 19:38:45,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[29802.857931] 66,2026-01-29 20:44:43,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[29803.097303] 67,2026-01-29 20:44:44,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[120871.423704] 68,2026-01-30 22:02:33,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[120871.667305] 69,2026-01-30 22:02:33,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[169108.343789] 70,2026-01-31 11:26:30,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[169108.587310] 71,2026-01-31 11:26:30,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[365704.846212] usb device-0: gadget suspend 
+[365704.903111] 72,2026-02-02 18:03:09,ISR,sysctrl_rst_int_handle,450,Receive subsys_rst_irq(27), int_reg(0x13c) int_sts(0x407f)!
+[365705.016493] [I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<4|0|0> C<4|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365705.027186] [I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<4|0|0> C<4|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365705.039642] [I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<4|0|0> C<4|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365705.512541] [I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<32|0|0> C<32|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365705.524179] [I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<32|0|0> C<32|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365705.535498] [I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<32|0|0> C<32|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365705.555767] 73,2026-02-02 18:03:10,ISR,sysctrl_rst_int_handle,450,Receive subsys_rst_irq(26), int_reg(0x13c) int_sts(0x477b)!
+[365705.782864] [I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<32|0|0> C<32|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365705.793731] [I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<32|0|0> C<32|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365705.805822] [I2C-05-RT<-5|-5>] M<0x1|0x0|0x0|3|10> L<32|0|0> C<32|0|0> E<0x1|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365710.211897] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365710.224587] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365710.237021] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365710.289648] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365710.302805] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365710.316612] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365715.757261] edma: 1690, host is lost.
+[365769.960692] usb device-0: command disconnect 
+[365769.960714] usb device-0: detach driver 
+[365769.960773] usb device-0: gadget disconnect 
+[365769.960786] usb device-0: reset configuration. gadget state <8> 
+[365769.960797] usb device-0: Keyboard disabled 
+[365769.960805] usb device-0: Mouse disabled 
+[365769.960814] usb device-0: gadget unbind 
+[365769.960834] dwc3 8800000.dwc3: request ffffbb956a4f8400 was not queued to ep1in
+[365770.177345] usb device-0: command connect. function count 3 
+[365770.177365] usb device-0: detach driver 
+[365770.387281] usb device-0: attach driver 
+[365770.387309] usb device-0: gadget bind 
+[365770.387321] usb device-0: Bind speed 2.0 
+[365770.393876] usb device-0: gadget suspend 
+[365771.300148] usb device-0: command disconnect 
+[365771.300169] usb device-0: detach driver 
+[365771.300229] usb device-0: gadget disconnect 
+[365771.300241] usb device-0: reset configuration. gadget state <8> 
+[365771.300253] usb device-0: gadget unbind 
+[365771.300274] dwc3 8800000.dwc3: request ffffbb955f041500 was not queued to ep1in
+[365771.307655] dwc3 8800000.dwc3: request ffffbb955f041400 was not queued to ep2in
+[365771.315024] dwc3 8800000.dwc3: request ffffbb955f041900 was not queued to ep3in
+[365771.322392] dwc3 8800000.dwc3: request ffffbb955f041100 was not queued to ep1out
+[365771.537473] usb device-0: command connect. function count 4 
+[365771.537494] usb device-0: detach driver 
+[365771.747273] usb device-0: attach driver 
+[365771.747305] usb device-0: gadget bind 
+[365771.747317] usb device-0: Bind speed 2.0 
+[365771.753836] usb device-0: gadget suspend 
+[365776.667647] 74,2026-02-02 18:04:20,2661,bspveth_cut_tx_packet_send,170,veth_cdev_tx failed, ret = -1
+[365776.677091] 75,2026-02-02 18:04:20,2661,cdev_write,430,veth_cdev_tx failed!
+[365787.698404] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365787.711551] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365787.724782] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365788.706446] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365788.722087] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365788.742425] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365800.749906] usb device-0: gadget reset 
+[365800.749929] usb device-0: reset configuration. gadget state <8> 
+[365801.683344] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x08 0x00 
+[365801.694728] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x12 0x00 
+[365801.695997] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x09 0x00 
+[365801.697178] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x69 0x00 
+[365801.698546] usb device-0: setup-request[T:8][0]:0x00 0x09 0x01 0x00 0x00 0x00 0x00 0x00 
+[365801.698567] usb device-0: setup configuration. gadget state <6> 
+[365801.698577] usb device-0: Keyboard configured 
+[365801.698598] usb device-0: Mouse configured 
+[365801.698615] usb device-0: USB STORAGE configured 
+[365801.698634] usb device-0: USB STORAGE configured 
+[365801.699490] usb device-0: setup-request[T:8][0]:0xa1 0x03 0x00 0x00 0x00 0x00 0x01 0x00 
+[365801.701676] usb device-0: setup-request[T:8][0]:0x21 0x0b 0x00 0x00 0x00 0x00 0x00 0x00 
+[365801.701781] usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x00 0x00 0x00 0x00 
+[365801.701903] usb device-0: setup-request[T:8][0]:0x21 0x09 0x00 0x02 0x00 0x00 0x01 0x00 
+[365801.702859] usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x01 0x00 0x3c 0x00 
+[365801.703105] usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x01 0x00 0x00 0x00 
+[365808.278916] usb device-0: setup-request[T:8][0]:0xa1 0xfe 0x00 0x00 0x02 0x00 0x01 0x00 
+[365808.692456] usb device-0: setup-request[T:8][0]:0xa1 0xfe 0x00 0x00 0x03 0x00 0x01 0x00 
+[365812.225634] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365812.241604] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365812.254435] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365812.583311] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365812.596963] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365812.609556] [I2C-02-RT<-5|-5>] M<0x27|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[365818.066750] 76,2026-02-02 18:05:01,2615,mctp_reset,1557,reset mctp ok!
+[365818.076260] 77,2026-02-02 18:05:01,2615,mctp_dereset,1581,dereset mctp ok!
+[365821.451104] 78,2026-02-02 18:05:04,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2039), process_tag(734253250), msgtype(2)
+[365821.466484] 79,2026-02-02 18:05:04,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2039), process_tag(734253250), msgtype(1)
+[365821.480872] 80,2026-02-02 18:05:04,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2039), process_tag(734253250), msgtype(126)
+[365821.571107] 81,2026-02-02 18:05:05,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2039), process_tag(734253250), msgtype(2)
+[365821.585341] 82,2026-02-02 18:05:05,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2039), process_tag(734253250), msgtype(1)
+[365821.600059] 83,2026-02-02 18:05:05,ISR,traverse_and_change_config_table,1206,mctp table is configured again! pid(2039), process_tag(734253250), msgtype(126)
+[365836.687010] 84,2026-02-02 18:05:20,2661,bspveth_cut_tx_packet_send,170,veth_cdev_tx failed, ret = -1
+[365836.696878] 85,2026-02-02 18:05:20,2661,cdev_write,430,veth_cdev_tx failed!
+[365855.081507] FAT-fs (mmcblk0p5): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[365858.986915] usb device-0: gadget suspend 
+[365861.686297] usb device-0: gadget reset 
+[365861.686323] usb device-0: reset configuration. gadget state <8> 
+[365861.686335] usb device-0: Keyboard disabled 
+[365861.686345] usb device-0: Mouse disabled 
+[365861.686353] usb device-0: USB STORAGE disabled 
+[365861.686362] usb device-0: USB STORAGE disabled 
+[365861.806288] usb device-0: command disconnect 
+[365861.806309] usb device-0: detach driver 
+[365861.806370] usb device-0: gadget disconnect 
+[365861.806384] usb device-0: reset configuration. gadget state <5> 
+[365861.806398] usb device-0: gadget unbind 
+[365861.806421] dwc3 8800000.dwc3: request ffffbb955f041300 was not queued to ep1in
+[365861.813799] dwc3 8800000.dwc3: request ffffbb955f041600 was not queued to ep2in
+[365861.821169] dwc3 8800000.dwc3: request ffffbb955f041800 was not queued to ep3in
+[365861.828537] dwc3 8800000.dwc3: request ffffbb955f041f00 was not queued to ep1out
+[365861.835992] dwc3 8800000.dwc3: request ffffbb955f041200 was not queued to ep4in
+[365861.843360] dwc3 8800000.dwc3: request ffffbb955f041b00 was not queued to ep2out
+[365862.078105] usb device-0: command connect. function count 2 
+[365862.078128] usb device-0: detach driver 
+[365862.287327] usb device-0: attach driver 
+[365862.287358] usb device-0: gadget bind 
+[365862.287369] usb device-0: Bind speed 2.0 
+[365862.294526] usb device-0: gadget suspend 
+[365862.365831] usb device-0: gadget reset 
+[365862.365854] usb device-0: reset configuration. gadget state <8> 
+[365862.745701] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x40 0x00 
+[365862.749471] usb device-0: gadget reset 
+[365862.749504] usb device-0: reset configuration. gadget state <5> 
+[365862.893699] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x01 0x00 0x00 0x12 0x00 
+[365862.893909] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x09 0x00 
+[365862.894089] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x02 0x00 0x00 0x3b 0x00 
+[365862.894269] usb device-0: setup-request[T:8][0]:0x80 0x06 0x00 0x03 0x00 0x00 0xff 0x00 
+[365862.894466] usb device-0: setup-request[T:8][0]:0x80 0x06 0x01 0x03 0x09 0x04 0xff 0x00 
+[365862.894642] usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+[365862.914539] usb device-0: setup-request[T:8][0]:0x00 0x09 0x01 0x00 0x00 0x00 0x00 0x00 
+[365862.914563] usb device-0: setup configuration. gadget state <6> 
+[365862.914573] usb device-0: Keyboard configured 
+[365862.914596] usb device-0: Mouse configured 
+[365865.856300] usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+[365865.857166] usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x00 0x00 0x00 0x00 
+[365865.857453] usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x00 0x00 0x3f 0x00 
+[365865.858762] usb device-0: setup-request[T:8][0]:0x80 0x06 0x02 0x03 0x09 0x04 0xff 0x00 
+[365865.859107] usb device-0: setup-request[T:8][0]:0x21 0x0a 0x00 0x00 0x01 0x00 0x00 0x00 
+[365865.859443] usb device-0: setup-request[T:8][0]:0x81 0x06 0x00 0x22 0x01 0x00 0x3c 0x00 
+[365866.854292] usb device-0: setup-request[T:8][0]:0x21 0x09 0x00 0x02 0x00 0x00 0x01 0x00 
+[365875.757268] edma: 1679, host is registered.
+[384114.727182] 86,2026-02-02 23:09:59,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[384114.967297] 87,2026-02-02 23:09:59,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[403845.369211] 88,2026-02-03 04:38:49,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[403845.617317] 89,2026-02-03 04:38:50,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[473206.352028] 90,2026-02-03 23:54:50,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[473206.597333] 91,2026-02-03 23:54:50,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[484488.541038] 92,2026-02-04 03:02:53,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[484488.787347] 93,2026-02-04 03:02:54,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[494003.768711] 94,2026-02-04 05:41:29,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[494004.017308] 95,2026-02-04 05:41:29,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[496158.728877] 96,2026-02-04 06:17:23,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[496158.977309] 97,2026-02-04 06:17:23,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[510827.480103] 98,2026-02-04 10:21:52,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[510827.727305] 99,2026-02-04 10:21:52,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[550531.776014] 100,2026-02-04 21:23:36,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[550532.017329] 101,2026-02-04 21:23:37,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[555043.692659] 102,2026-02-04 22:38:49,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[555043.937309] 103,2026-02-04 22:38:50,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[590125.049426] 104,2026-02-05 08:23:31,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[590125.297317] 105,2026-02-05 08:23:31,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[620147.121231] 106,2026-02-05 16:43:53,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[620147.367299] 107,2026-02-05 16:43:53,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[621239.499474] 108,2026-02-05 17:02:05,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[621239.747342] 109,2026-02-05 17:02:05,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[633412.274929] 110,2026-02-05 20:24:58,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[633412.517298] 111,2026-02-05 20:24:58,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[641428.128285] 112,2026-02-05 22:38:35,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[641428.377315] 113,2026-02-05 22:38:35,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[656819.849219] 114,2026-02-06 02:55:05,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[656820.097306] 115,2026-02-06 02:55:06,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[682919.389148] 116,2026-02-06 10:10:06,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[682919.637308] 117,2026-02-06 10:10:06,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[685401.348091] 118,2026-02-06 10:51:28,ISR,ipmb_except_handle,297,ipmb bus[0] err sta 0x48
+[685401.587318] 119,2026-02-06 10:51:28,2264,ipmb_write,962,ipmb wait write data completed fail(-62).
+[711791.597313] [I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[711791.957284] [I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[711792.287270] [I2C-03-RT<-11|-11>] M<0x5c|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[711792.815227] [I2C-01-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[711792.924942] [I2C-04-RT<-5|-5>] M<0x20|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>
+[711792.937322] [I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[711793.167268] [I2C-03-RT<-11|-11>] M<0x5d|0x1|0x0|3|15> L<1|2|0> C<1|0|2> E<0x801|0x0|0x0|0x1000> I<0x0|0x510|0x0>
+[711794.409788] [I2C-01-RT<-5|-5>] M<0x26|0x1|0x0|3|10> L<1|1|0> C<1|0|1> E<0x801|0x0|0x0|0x1> I<0x0|0x710|0x0>

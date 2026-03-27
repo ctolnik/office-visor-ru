@@ -1,0 +1,74 @@
+EthGroup ID               :  1
+Net Mode                  :  Manual
+Net Type                  :  Dedicated
+IPv4 Information          :
+IP Mode                   :  static
+IP Address                :  10.77.232.2
+Subnet Mask               :  255.255.255.0
+Default Gateway           :  10.77.232.254
+Backup IP Address     :  192.168.2.100 (Deactivated)
+Backup Subnet Mask    :  255.255.255.0 (Deactivated)
+MAC Address               :  34:73:79:2d:9f:0f
+IPv6 Information          :
+IPv6 Mode                 :  static
+IPv6 Address 1            :  
+Default Gateway IPv6      :  
+Link-Local Address        :  fe80::3673:79ff:fe2d:9f0f/64
+IPv6 Address 2        :  2a02:5501:0:2005:3673:79ff:fe2d:9f0f/64
+VLAN Information          :
+NCSI Port VLAN State      :  disabled
+Dedicated Port VLAN State :  disabled
+
+EthGroup ID               :  3
+Net Mode                  :  Manual
+Net Type                  :  PCIE
+Net Port                     :  2
+IPv4 Information          :
+IP Mode                   :  static
+IP Address                :  
+Subnet Mask               :  255.255.255.0
+Default Gateway           :  
+MAC Address               :  
+IPv6 Information          :
+IPv6 Mode                 :  static
+IPv6 Address 1            :  
+Default Gateway IPv6      :  
+Link-Local Address        :  fe80::9e7d:a3ff:fe28:6ffa/64
+
+eth0      Link encap:Ethernet  HWaddr 34:73:79:2D:9F:0F  
+          UP BROADCAST RUNNING  MTU:1500  Metric:1
+          RX packets:7590674 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:7590675 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:576890518 (550.1 MiB)  TX bytes:485803226 (463.2 MiB)
+          Base address:0xa000 Memory:cd00000-0 
+
+eth1      Link encap:Ethernet  HWaddr 34:73:79:2D:9F:0F  
+          UP BROADCAST RUNNING  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:1 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:90 (90.0 B)
+          Base address:0xe000 Memory:cd01000-0 
+
+eth2      Link encap:Ethernet  HWaddr 34:73:79:2D:9F:0F  
+          inet addr:10.77.232.2  Bcast:10.77.232.255  Mask:255.255.255.0
+          inet6 addr: fe80::3673:79ff:fe2d:9f0f/64 Scope:Link
+          inet6 addr: 2a02:5501:0:2005:3673:79ff:fe2d:9f0f/64 Scope:Global
+          UP BROADCAST RUNNING  MTU:1500  Metric:1
+          RX packets:4797894 errors:0 dropped:23725 overruns:0 frame:0
+          TX packets:3216608 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:547601116 (522.2 MiB)  TX bytes:682895267 (651.2 MiB)
+          Base address:0xc000 Memory:cd02000-0 
+
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:65536  Metric:1
+          RX packets:8750723 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:8750723 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:2227483894 (2.0 GiB)  TX bytes:2227483894 (2.0 GiB)
+
+"ncsi Port0: 34:73:79:2D:9F:12""ncsi Port1: 34:73:79:2D:9F:13""ncsi Port2: 34:73:79:2D:9F:14""ncsi Port3: 34:73:79:2D:9F:15"PHY Model                 :  RTL8211

@@ -1,0 +1,15 @@
+RAID Card Information:
+Component Name       : PCIe Card 3 (9460-8i)
+Product Name         : 
+Board Serial Number  : 
+
+PHY error statistics :
+PHY#,     Timestamp,               InvalidDwordCount,       LossDwordSynchCount,     PhyResetProblemCount,    RunningDisparityErrorCount
+0,        2026-02-02 18:06:42,     0,                       0,                       0,                       0,
+1,        2026-02-02 18:06:42,     0,                       0,                       0,                       0,
+2,        2026-02-02 18:06:42,     0,                       0,                       0,                       0,
+3,        2026-02-02 18:06:42,     0,                       0,                       0,                       0,
+4,        2026-02-02 18:06:42,     0,                       0,                       0,                       0,
+5,        2026-02-02 18:06:42,     0,                       0,                       0,                       0,
+6,        2026-02-02 18:06:42,     0,                       0,                       0,                       0,
+7,        2026-02-02 18:06:42,     0,                       0,                       0,                       0,

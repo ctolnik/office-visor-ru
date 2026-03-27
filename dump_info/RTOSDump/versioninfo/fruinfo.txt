@@ -1,0 +1,29 @@
+FRU Device Description : Builtin FRU Device (ID 0, Mainboard)
+ Chassis Type          : Unspecified
+ Board Mfg. Date       : 2023/01/13 Fri 01:52:00
+ Board Manufacturer    : Sitronics group JSC
+ Board Product Name    : BC11SPSC
+ Board Serial Number   : X522B7003387
+ Board Part Number     : 0302021706
+ Board FRU File ID     : 3.07.01.77
+ Extend label          : Description=Rack Server Complete Appliance,2288H V5-(2*32GB,2*4214R,1*BC1M40RISE,1*1200GB-SAS,1*XR450C-MX,2*2000W,1*XR230-M,1*480GB-SATA),H22H-05-0798
+                         IssueNumber=00
+                         CLEICode=Null
+                         BOM=Null
+                         Model=H22H-05-079865
+ Product Manufacturer  : Sitronics group JSC
+ Product Name          : 2288H V5
+ Product Part Number   : 06195UCY
+ Product Serial Number : 2106195UCYXDP1000070
+ Product Asset Tag     : 77r2288-mws-02
+ Product FRU File ID   : 3.07.01.77
+
+FRU Device Description : Builtin FRU Device (ID 9, BC11RHBC)
+ Board Mfg. Date       : 2022/02/09 Wed 15:04:00
+ Board Manufacturer    : Huawei
+ Board Product Name    : 5104-00066
+ Board Serial Number   : 2106410434FSN2000719
+ Board FRU File ID     : 5.13
+ Product Manufacturer  : Huawei
+ Product FRU File ID   : 5.13
+

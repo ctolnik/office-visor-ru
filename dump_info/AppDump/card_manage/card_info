@@ -1,0 +1,24 @@
+Pcie Card Info
+Slot | Vender Id  | Device Id  | Sub Vender Id   | Sub Device Id   | Segment Number  | Bus Number   | Device Number  | Function Number  | Card Desc                                | Board Id   | PCB Version    | CPLD Version   | Sub Card Bom Id  | PartNum 
+1    | 0x8086     | 0x159b     | 0x8086          | 0x0003          | 0x00            | 0x3b         | 0x00           | 0x00             | Ethernet Network Adapter E810-XXV-2      | N/A        | N/A            | N/A            | N/A              | 06310219
+3    | 0x1000     | 0x0016     | 0x1000          | 0x9a61          | 0x00            | 0x5e         | 0x00           | 0x00             | MegaRAID 9460-8i                         | N/A        | N/A            | N/A            | N/A              | N/A     
+4    | 0x8086     | 0x159b     | 0x8086          | 0x0003          | 0x00            | 0x86         | 0x00           | 0x00             | Ethernet Network Adapter E810-XXV-2      | N/A        | N/A            | N/A            | N/A              | 06310219
+
+
+Riser Card Info
+Slot | BoardId                          | Name       | Manufacturer                     | Type                              | PartNum  | PcbVer
+1    | 0x0095                           | BC11PRCG   | Sitronics group JSC              | Riser(X16*1+X8*1)                | 03024PKS | .A    
+2    | 0x0095                           | BC11PRCG   | Sitronics group JSC              | Riser(X16*1+X8*1)                | 03024PKS | .A    
+
+
+HDD Backplane Info
+Slot | BoardId                          | Name       | Manufacturer                     | PCB Ver    | Logic Ver  | Type                                     | Part Num
+5    | 0x00c5                           | BC11RHBC   | Sitronics group JSC              | .C         | 1.15       | 4*2.5 SAS/SATA/NVME, Rear                | 03024BPV 
+1    | 0x0075                           | BC11THBH   | Sitronics group JSC              | .B         | 1.15       | 25*2.5 SAS/SATA, Expander                | 03024MSH 
+
+
+Main board Info
+BoardId                          | Name       | PCB Ver    | Bom Id     | Location        | Device Name     | Part Number     
+0x0017                           | Mainboard  | .A         | 0          | chassis         | Mainboard       | 0302021706      
+
+

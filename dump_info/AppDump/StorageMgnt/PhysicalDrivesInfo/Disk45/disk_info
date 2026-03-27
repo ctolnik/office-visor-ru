@@ -1,0 +1,31 @@
+RaidCard Name                            : N/A
+ID                                       : 45
+Device Name                              : Disk45
+Manufacturer                             : YunHight
+Serial Number                            : S02U10A23900015C
+Model                                    : YPCB1D004T1KT0S00
+Firmware Version                         : YHT0101
+Health Status                            : Normal
+Firmware State                           : N/A
+Power State                              : N/A
+Media Type                               : SSD
+Interface Type                           : PCIe
+Capable Speed                            : 64.0 Gbps
+Negotiated Speed                         : N/A
+Drive Temperature                        : 31
+Capacity                                 : 3.493 TB
+Hot Spare                                : N/A
+Rebuild in Progress                      : No
+Patrol Read in Progress                  : No
+Remnant Media Wearout                    : 100%
+Power-On Hours                           : N/A
+SAS Address(0)                           : N/A
+SAS Address(1)                           : N/A
+Location State                           : Off
+
+Media Error Count                        : N/A
+Prefail Error Count                      : N/A
+Other Error Count                        : N/A
+
+
+

@@ -1,0 +1,59 @@
+cat /sys/module/bmc_cdev_drv/parameters/statistics
+============================CDEV_DRIVER_INFO=======================
+version      :11.11.12
+running_time :8D 05:43:48
+===================================================
+name      :hwibmc0
+dev_id    :0d500000
+type      :2
+status    :open
+send_pkgs :141065
+send_bytes:1135293
+send_failed_count:0
+recv_pkgs :141066
+recv_bytes:5218442
+recv_failed_count:0
+===================================================
+name      :hwibmc1
+dev_id    :0d400000
+type      :3
+status    :open
+send_pkgs :0
+send_bytes:0
+send_failed_count:0
+recv_pkgs :0
+recv_bytes:0
+recv_failed_count:0
+===================================================
+name      :hwibmc2
+dev_id    :0d300000
+type      :4
+status    :open
+send_pkgs :0
+send_bytes:0
+send_failed_count:0
+recv_pkgs :0
+recv_bytes:0
+recv_failed_count:0
+===================================================
+name      :hwibmc3
+dev_id    :0d200000
+type      :5
+status    :open
+send_pkgs :0
+send_bytes:0
+send_failed_count:0
+recv_pkgs :0
+recv_bytes:0
+recv_failed_count:0
+===================================================
+name      :hwibmc2bios
+dev_id    :0d100000
+type      :2
+status    :open
+send_pkgs :0
+send_bytes:0
+send_failed_count:0
+recv_pkgs :0
+recv_bytes:0
+recv_failed_count:0
